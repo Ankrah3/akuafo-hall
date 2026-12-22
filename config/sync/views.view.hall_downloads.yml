@@ -1,0 +1,161 @@
+uuid: b70d04d9-71b5-44eb-b40f-91c36223b56b
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.card
+    - node.type.download
+  module:
+    - node
+    - user
+id: hall_downloads
+label: 'Hall downloads'
+module: node
+description: ''
+tag: Hall
+base_table: node_field_data
+base_field: nid
+display:
+  default:
+    id: default
+    display_title: Default
+    display_plugin: default
+    position: 0
+    display_options:
+      pager:
+        type: none
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: none
+      arguments:
+        field_category_target_id:
+          id: field_category_target_id
+          table: node__field_category
+          field: field_category_target_id
+          relationship: none
+          plugin_id: numeric
+          default_action: ignore
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          relationship: none
+          plugin_id: boolean
+          value: '1'
+          group: 1
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          relationship: none
+          plugin_id: bundle
+          value:
+            download: download
+          group: 1
+      style:
+        type: default
+      row:
+        type: 'entity:node'
+        options:
+          view_mode: card
+      query:
+        type: views_query
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }
+  all:
+    id: all
+    display_title: All
+    display_plugin: block
+    position: 1
+    display_options:
+      pager:
+        type: none
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: none
+      sorts:
+        field_category_target_id:
+          id: field_category_target_id
+          table: node__field_category
+          field: field_category_target_id
+          relationship: none
+          plugin_id: standard
+          order: ASC
+        field_weight_value:
+          id: field_weight_value
+          table: node__field_weight
+          field: field_weight_value
+          relationship: none
+          plugin_id: standard
+          order: ASC
+        nid:
+          id: nid
+          table: node_field_data
+          field: nid
+          relationship: none
+          plugin_id: standard
+          order: ASC
+      arguments:
+        field_category_target_id:
+          id: field_category_target_id
+          table: node__field_category
+          field: field_category_target_id
+          relationship: none
+          plugin_id: entity_target_id
+          default_action: ignore
+          target_entity_type_id: taxonomy_term
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          relationship: none
+          plugin_id: boolean
+          value: '1'
+          group: 1
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          relationship: none
+          plugin_id: bundle
+          value:
+            download: download
+          group: 1
+      style:
+        type: default
+      row:
+        type: 'entity:node'
+        options:
+          view_mode: card
+      query:
+        type: views_query
+      defaults:
+        pager: false
+        sorts: false
+        arguments: false
+        filters: false
+        filter_groups: false
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }

@@ -27,3 +27,7 @@ Added three reusable blocks. Corrected the inherited Article field collision by 
 ## Phase 2.6: populate eight editable menus
 
 Created menus and reproducible menu links, sharing the social menu between header and footer. Destinations will resolve after import. Next, Views.
+
+## Phase 2.7: build nine reusable Views
+
+Added block displays for landing pages, related items and rosters. The event cutoff is dynamic. Result counts will be checked after import. Next, URL patterns.

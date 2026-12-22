@@ -1,0 +1,448 @@
+uuid: 50934441-c93d-484a-92f3-d19acbfb2645
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.card
+    - node.type.event
+  module:
+    - datetime
+    - node
+    - user
+id: hall_events
+label: 'Hall events'
+module: node
+description: ''
+tag: Hall
+base_table: node_field_data
+base_field: nid
+display:
+  default:
+    id: default
+    display_title: Default
+    display_plugin: default
+    position: 0
+    display_options:
+      pager:
+        type: none
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: none
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          relationship: none
+          plugin_id: boolean
+          value: '1'
+          group: 1
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          relationship: none
+          plugin_id: bundle
+          value:
+            event: event
+          group: 1
+      style:
+        type: default
+      row:
+        type: 'entity:node'
+        options:
+          view_mode: card
+      query:
+        type: views_query
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }
+  all:
+    id: all
+    display_title: All
+    display_plugin: block
+    position: 3
+    display_options:
+      pager:
+        type: none
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: none
+      sorts:
+        field_start_value:
+          id: field_start_value
+          table: node__field_start
+          field: field_start_value
+          relationship: none
+          plugin_id: standard
+          order: DESC
+        nid:
+          id: nid
+          table: node_field_data
+          field: nid
+          relationship: none
+          plugin_id: standard
+          order: ASC
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          relationship: none
+          plugin_id: boolean
+          value: '1'
+          group: 1
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          relationship: none
+          plugin_id: bundle
+          value:
+            event: event
+          group: 1
+      style:
+        type: default
+      row:
+        type: 'entity:node'
+        options:
+          view_mode: card
+      query:
+        type: views_query
+      defaults:
+        pager: false
+        sorts: false
+        arguments: false
+        filters: false
+        filter_groups: false
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }
+  combined:
+    id: combined
+    display_title: Combined
+    display_plugin: block
+    position: 5
+    display_options:
+      pager:
+        type: none
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: none
+      sorts:
+        field_start_value:
+          id: field_start_value
+          table: node__field_start
+          field: field_start_value
+          relationship: none
+          plugin_id: standard
+          order: DESC
+        nid:
+          id: nid
+          table: node_field_data
+          field: nid
+          relationship: none
+          plugin_id: standard
+          order: ASC
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          relationship: none
+          plugin_id: boolean
+          value: '1'
+          group: 1
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          relationship: none
+          plugin_id: bundle
+          value:
+            event: event
+          group: 1
+      style:
+        type: default
+      row:
+        type: 'entity:node'
+        options:
+          view_mode: card
+      query:
+        type: views_query
+      defaults:
+        pager: false
+        sorts: false
+        arguments: false
+        filters: false
+        filter_groups: false
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }
+  past:
+    id: past
+    display_title: Past
+    display_plugin: block
+    position: 2
+    display_options:
+      pager:
+        type: none
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: none
+      sorts:
+        field_start_value:
+          id: field_start_value
+          table: node__field_start
+          field: field_start_value
+          relationship: none
+          plugin_id: standard
+          order: DESC
+        nid:
+          id: nid
+          table: node_field_data
+          field: nid
+          relationship: none
+          plugin_id: standard
+          order: ASC
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          relationship: none
+          plugin_id: boolean
+          value: '1'
+          group: 1
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          relationship: none
+          plugin_id: bundle
+          value:
+            event: event
+          group: 1
+        field_start_value:
+          id: field_start_value
+          table: node__field_start
+          field: field_start_value
+          relationship: none
+          plugin_id: datetime
+          operator: '<'
+          value:
+            value: today
+            type: offset
+          group: 1
+      style:
+        type: default
+      row:
+        type: 'entity:node'
+        options:
+          view_mode: card
+      query:
+        type: views_query
+      defaults:
+        pager: false
+        sorts: false
+        arguments: false
+        filters: false
+        filter_groups: false
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }
+  related:
+    id: related
+    display_title: Related
+    display_plugin: block
+    position: 4
+    display_options:
+      pager:
+        type: some
+        options:
+          items_per_page: 3
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: none
+      sorts:
+        field_start_value:
+          id: field_start_value
+          table: node__field_start
+          field: field_start_value
+          relationship: none
+          plugin_id: standard
+          order: DESC
+        nid:
+          id: nid
+          table: node_field_data
+          field: nid
+          relationship: none
+          plugin_id: standard
+          order: ASC
+      arguments:
+        nid:
+          id: nid
+          table: node_field_data
+          field: nid
+          relationship: none
+          plugin_id: node_nid
+          default_action: 'not found'
+          not: true
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          relationship: none
+          plugin_id: boolean
+          value: '1'
+          group: 1
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          relationship: none
+          plugin_id: bundle
+          value:
+            event: event
+          group: 1
+      style:
+        type: default
+      row:
+        type: 'entity:node'
+        options:
+          view_mode: card
+      query:
+        type: views_query
+      defaults:
+        pager: false
+        sorts: false
+        arguments: false
+        filters: false
+        filter_groups: false
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }
+  upcoming:
+    id: upcoming
+    display_title: Upcoming
+    display_plugin: block
+    position: 1
+    display_options:
+      pager:
+        type: some
+        options:
+          items_per_page: 3
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: none
+      sorts:
+        field_start_value:
+          id: field_start_value
+          table: node__field_start
+          field: field_start_value
+          relationship: none
+          plugin_id: standard
+          order: ASC
+        nid:
+          id: nid
+          table: node_field_data
+          field: nid
+          relationship: none
+          plugin_id: standard
+          order: ASC
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          relationship: none
+          plugin_id: boolean
+          value: '1'
+          group: 1
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          relationship: none
+          plugin_id: bundle
+          value:
+            event: event
+          group: 1
+        field_start_value:
+          id: field_start_value
+          table: node__field_start
+          field: field_start_value
+          relationship: none
+          plugin_id: datetime
+          operator: '>='
+          value:
+            value: today
+            type: offset
+          group: 1
+      style:
+        type: default
+      row:
+        type: 'entity:node'
+        options:
+          view_mode: card
+      query:
+        type: views_query
+      defaults:
+        pager: false
+        sorts: false
+        arguments: false
+        filters: false
+        filter_groups: false
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }

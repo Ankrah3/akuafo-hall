@@ -1,0 +1,288 @@
+uuid: 8c2b9ccc-511d-4a1d-b7fc-d17e5555f6e3
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.card
+    - node.type.newsletter
+  module:
+    - datetime
+    - node
+    - user
+id: hall_newsletters
+label: 'Hall newsletters'
+module: node
+description: ''
+tag: Hall
+base_table: node_field_data
+base_field: nid
+display:
+  default:
+    id: default
+    display_title: Default
+    display_plugin: default
+    position: 0
+    display_options:
+      pager:
+        type: none
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: none
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          relationship: none
+          plugin_id: boolean
+          value: '1'
+          group: 1
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          relationship: none
+          plugin_id: bundle
+          value:
+            newsletter: newsletter
+          group: 1
+      style:
+        type: default
+      row:
+        type: 'entity:node'
+        options:
+          view_mode: card
+      query:
+        type: views_query
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }
+  all:
+    id: all
+    display_title: All
+    display_plugin: block
+    position: 2
+    display_options:
+      pager:
+        type: none
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: none
+      sorts:
+        field_issue_value:
+          id: field_issue_value
+          table: node__field_issue
+          field: field_issue_value
+          relationship: none
+          plugin_id: standard
+          order: DESC
+        nid:
+          id: nid
+          table: node_field_data
+          field: nid
+          relationship: none
+          plugin_id: standard
+          order: ASC
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          relationship: none
+          plugin_id: boolean
+          value: '1'
+          group: 1
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          relationship: none
+          plugin_id: bundle
+          value:
+            newsletter: newsletter
+          group: 1
+      style:
+        type: default
+      row:
+        type: 'entity:node'
+        options:
+          view_mode: card
+      query:
+        type: views_query
+      defaults:
+        pager: false
+        sorts: false
+        arguments: false
+        filters: false
+        filter_groups: false
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }
+  latest:
+    id: latest
+    display_title: Latest
+    display_plugin: block
+    position: 1
+    display_options:
+      pager:
+        type: some
+        options:
+          items_per_page: 1
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: none
+      sorts:
+        field_issue_value:
+          id: field_issue_value
+          table: node__field_issue
+          field: field_issue_value
+          relationship: none
+          plugin_id: standard
+          order: DESC
+        nid:
+          id: nid
+          table: node_field_data
+          field: nid
+          relationship: none
+          plugin_id: standard
+          order: ASC
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          relationship: none
+          plugin_id: boolean
+          value: '1'
+          group: 1
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          relationship: none
+          plugin_id: bundle
+          value:
+            newsletter: newsletter
+          group: 1
+      style:
+        type: default
+      row:
+        type: 'entity:node'
+        options:
+          view_mode: card
+      query:
+        type: views_query
+      defaults:
+        pager: false
+        sorts: false
+        arguments: false
+        filters: false
+        filter_groups: false
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }
+  related:
+    id: related
+    display_title: Related
+    display_plugin: block
+    position: 3
+    display_options:
+      pager:
+        type: some
+        options:
+          items_per_page: 3
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: none
+      sorts:
+        field_issue_value:
+          id: field_issue_value
+          table: node__field_issue
+          field: field_issue_value
+          relationship: none
+          plugin_id: standard
+          order: DESC
+        nid:
+          id: nid
+          table: node_field_data
+          field: nid
+          relationship: none
+          plugin_id: standard
+          order: ASC
+      arguments:
+        nid:
+          id: nid
+          table: node_field_data
+          field: nid
+          relationship: none
+          plugin_id: node_nid
+          default_action: 'not found'
+          not: true
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          relationship: none
+          plugin_id: boolean
+          value: '1'
+          group: 1
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          relationship: none
+          plugin_id: bundle
+          value:
+            newsletter: newsletter
+          group: 1
+      style:
+        type: default
+      row:
+        type: 'entity:node'
+        options:
+          view_mode: card
+      query:
+        type: views_query
+      defaults:
+        pager: false
+        sorts: false
+        arguments: false
+        filters: false
+        filter_groups: false
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }
