@@ -8,8 +8,8 @@ dependencies:
     - field.field.node.event.field_end
     - field.field.node.event.field_event_type
     - field.field.node.event.field_gallery
-    - field.field.node.event.field_image
     - field.field.node.event.field_needs_review
+    - field.field.node.event.field_photo
     - field.field.node.event.field_registration
     - field.field.node.event.field_source_key
     - field.field.node.event.field_start
@@ -47,11 +47,11 @@ content:
     third_party_settings: {  }
     weight: 6
     region: content
-  field_image:
+  field_photo:
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 5
+    weight: 0
     region: content
   field_registration:
     label: hidden

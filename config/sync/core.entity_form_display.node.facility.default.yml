@@ -5,8 +5,8 @@ dependencies:
   config:
     - field.field.node.facility.field_copy
     - field.field.node.facility.field_facility_type
-    - field.field.node.facility.field_image
     - field.field.node.facility.field_needs_review
+    - field.field.node.facility.field_photo
     - field.field.node.facility.field_source_key
     - field.field.node.facility.field_summary
     - field.field.node.facility.field_weight
@@ -52,14 +52,14 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_image:
-    type: media_library_widget
-    weight: 2
+  field_needs_review:
+    weight: 8
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_needs_review:
-    weight: 8
+  field_photo:
+    type: media_library_widget
+    weight: 2
     region: content
     settings: {  }
     third_party_settings: {  }

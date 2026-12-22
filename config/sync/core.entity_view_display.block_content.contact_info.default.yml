@@ -1,0 +1,42 @@
+uuid: 17fd8b5f-a399-460b-aa97-2ad971d1fb0b
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.contact_info
+    - field.field.block_content.contact_info.field_address
+    - field.field.block_content.contact_info.field_email
+    - field.field.block_content.contact_info.field_map
+    - field.field.block_content.contact_info.field_needs_review
+    - field.field.block_content.contact_info.field_phone
+id: block_content.contact_info.default
+targetEntityType: block_content
+bundle: contact_info
+mode: default
+content:
+  field_address:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_email:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_map:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_phone:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  field_needs_review: true

@@ -25,4 +25,4 @@ foreach ($types as $id => $spec) {
 }
 $allowed = implode(',', array_slice(array_keys($types), 2));
 hallFields('node', 'landing_page', "summary:string_long sections:paragraph/$allowed* needs_review:boolean");
-hallFields('node', 'person', 'image:media/image summary:string_long bio:text_long appointments:paragraph/appointment* needs_review:boolean');
+hallFields('node', 'person', 'photo:media/image summary:string_long bio:text_long appointments:paragraph/appointment* needs_review:boolean');

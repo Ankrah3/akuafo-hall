@@ -1,0 +1,8 @@
+uuid: 06094be1-5958-4416-9fc2-10c7f7ea949d
+langcode: en
+status: true
+dependencies: {  }
+id: brand_tagline
+label: 'Brand tagline'
+revision: true
+description: null

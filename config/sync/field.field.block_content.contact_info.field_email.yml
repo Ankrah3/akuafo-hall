@@ -1,0 +1,19 @@
+uuid: 02d073cc-553e-4fff-8812-1268fab75029
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.contact_info
+    - field.storage.block_content.field_email
+id: block_content.contact_info.field_email
+field_name: field_email
+entity_type: block_content
+bundle: contact_info
+label: Email
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: email

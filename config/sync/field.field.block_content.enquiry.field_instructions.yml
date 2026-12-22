@@ -1,0 +1,19 @@
+uuid: 2643feaf-3482-4b31-ba7d-6da9349fa73d
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.enquiry
+    - field.storage.block_content.field_instructions
+id: block_content.enquiry.field_instructions
+field_name: field_instructions
+entity_type: block_content
+bundle: enquiry
+label: Instructions
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

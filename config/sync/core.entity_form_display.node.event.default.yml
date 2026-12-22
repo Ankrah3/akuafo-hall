@@ -7,8 +7,8 @@ dependencies:
     - field.field.node.event.field_end
     - field.field.node.event.field_event_type
     - field.field.node.event.field_gallery
-    - field.field.node.event.field_image
     - field.field.node.event.field_needs_review
+    - field.field.node.event.field_photo
     - field.field.node.event.field_registration
     - field.field.node.event.field_source_key
     - field.field.node.event.field_start
@@ -17,6 +17,7 @@ dependencies:
     - node.type.event
   module:
     - field_group
+    - media_library
     - path
 third_party_settings:
   field_group:
@@ -66,14 +67,14 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_image:
-    type: media_library_widget
-    weight: 7
+  field_needs_review:
+    weight: 12
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_needs_review:
-    weight: 12
+  field_photo:
+    type: media_library_widget
+    weight: 2
     region: content
     settings: {  }
     third_party_settings: {  }

@@ -4,16 +4,17 @@ status: true
 dependencies:
   config:
     - field.field.node.newsletter.field_copy
-    - field.field.node.newsletter.field_image
     - field.field.node.newsletter.field_issue
     - field.field.node.newsletter.field_needs_review
     - field.field.node.newsletter.field_pdf
+    - field.field.node.newsletter.field_photo
     - field.field.node.newsletter.field_series
     - field.field.node.newsletter.field_source_key
     - field.field.node.newsletter.field_summary
     - node.type.newsletter
   module:
     - field_group
+    - media_library
     - path
 third_party_settings:
   field_group:
@@ -46,12 +47,6 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_image:
-    type: media_library_widget
-    weight: 6
-    region: content
-    settings: {  }
-    third_party_settings: {  }
   field_issue:
     weight: 2
     region: content
@@ -65,6 +60,12 @@ content:
   field_pdf:
     type: media_library_widget
     weight: 7
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_photo:
+    type: media_library_widget
+    weight: 2
     region: content
     settings: {  }
     third_party_settings: {  }

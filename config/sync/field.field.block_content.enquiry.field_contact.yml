@@ -1,0 +1,24 @@
+uuid: 9dc68c40-aeb3-47e2-856a-d3577377e44c
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.contact_info
+    - block_content.type.enquiry
+    - field.storage.block_content.field_contact
+id: block_content.enquiry.field_contact
+field_name: field_contact
+entity_type: block_content
+bundle: enquiry
+label: Contact
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      contact_info: contact_info
+field_type: entity_reference

@@ -8,8 +8,8 @@ dependencies:
     - field.field.node.news.field_copy
     - field.field.node.news.field_featured
     - field.field.node.news.field_gallery
-    - field.field.node.news.field_image
     - field.field.node.news.field_needs_review
+    - field.field.node.news.field_photo
     - field.field.node.news.field_published
     - field.field.node.news.field_source_key
     - field.field.node.news.field_summary
@@ -39,11 +39,11 @@ content:
     third_party_settings: {  }
     weight: 4
     region: content
-  field_image:
+  field_photo:
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 3
+    weight: 0
     region: content
   field_published:
     label: hidden

@@ -1,0 +1,33 @@
+uuid: 22ff5cc8-930d-4345-9b8b-408a9e0226e9
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.brand_tagline
+    - field.field.block_content.brand_tagline.field_copyright
+    - field.field.block_content.brand_tagline.field_description
+    - field.field.block_content.brand_tagline.field_motto
+id: block_content.brand_tagline.default
+targetEntityType: block_content
+bundle: brand_tagline
+mode: default
+content:
+  field_copyright:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_description:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_motto:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

@@ -5,8 +5,8 @@ dependencies:
   config:
     - field.field.node.facility.field_copy
     - field.field.node.facility.field_facility_type
-    - field.field.node.facility.field_image
     - field.field.node.facility.field_needs_review
+    - field.field.node.facility.field_photo
     - field.field.node.facility.field_source_key
     - field.field.node.facility.field_summary
     - field.field.node.facility.field_weight
@@ -30,7 +30,7 @@ content:
     third_party_settings: {  }
     weight: 3
     region: content
-  field_image:
+  field_photo:
     label: hidden
     settings: {  }
     third_party_settings: {  }

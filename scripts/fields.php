@@ -103,7 +103,7 @@ function hallFields(string $entity, string $bundle, string $spec): void {
       }
     }
   }
-  if ($entity === 'node') {
+  if ($entity === 'node' && $group) {
     $form->setThirdPartySetting('field_group', 'group_listing', [
       'children' => $group, 'label' => 'Listing and review', 'region' => 'content',
       'parent_name' => '', 'weight' => 30, 'format_type' => 'details',

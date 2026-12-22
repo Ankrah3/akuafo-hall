@@ -1,0 +1,19 @@
+uuid: 5d861d3c-a89c-474c-a938-c3aca3543b81
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.brand_tagline
+    - field.storage.block_content.field_copyright
+id: block_content.brand_tagline.field_copyright
+field_name: field_copyright
+entity_type: block_content
+bundle: brand_tagline
+label: Copyright
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

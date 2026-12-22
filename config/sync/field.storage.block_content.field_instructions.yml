@@ -1,0 +1,19 @@
+uuid: f39976bb-1b51-4992-bcc2-30d3657ccda7
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+id: block_content.field_instructions
+field_name: field_instructions
+entity_type: block_content
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

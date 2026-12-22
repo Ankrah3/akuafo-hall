@@ -1,0 +1,19 @@
+uuid: 41249f1a-12c0-4f0d-8380-d827a6c4fc6a
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.brand_tagline
+    - field.storage.block_content.field_description
+id: block_content.brand_tagline.field_description
+field_name: field_description
+entity_type: block_content
+bundle: brand_tagline
+label: Description
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

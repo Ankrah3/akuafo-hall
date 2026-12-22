@@ -1,0 +1,40 @@
+uuid: 73a292ce-a206-447a-8120-0e9dd4f8a833
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.enquiry
+    - field.field.block_content.enquiry.field_button
+    - field.field.block_content.enquiry.field_contact
+    - field.field.block_content.enquiry.field_heading
+    - field.field.block_content.enquiry.field_instructions
+id: block_content.enquiry.default
+targetEntityType: block_content
+bundle: enquiry
+mode: default
+content:
+  field_button:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_contact:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_heading:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_instructions:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

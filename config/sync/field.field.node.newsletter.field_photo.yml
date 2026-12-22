@@ -1,0 +1,24 @@
+uuid: 9857ebfc-6de5-4ca5-a47c-0504380ab6f2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_photo
+    - media.type.image
+    - node.type.newsletter
+id: node.newsletter.field_photo
+field_name: field_photo
+entity_type: node
+bundle: newsletter
+label: Photo
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+field_type: entity_reference

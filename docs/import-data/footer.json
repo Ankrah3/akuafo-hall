@@ -1,0 +1,59 @@
+{
+  "description": "A community of purpose, discipline and excellence in the University of Ghana.",
+  "address": "University of Ghana\nLegon, Accra, Ghana",
+  "email": "akuafo@ug.edu.gh",
+  "phone": "+233 30 000 0000",
+  "motto": "More Than a Hall. A Home for Life.",
+  "explore_heading": "Explore",
+  "resources_heading": "Student Resources",
+  "connect_heading": "Connect",
+  "copyright": "Akuafo Hall, University of Ghana",
+  "explore_links": [
+    {
+      "title": "About",
+      "url": "/about"
+    },
+    {
+      "title": "Management",
+      "url": "/management"
+    },
+    {
+      "title": "JCR",
+      "url": "/jcr"
+    },
+    {
+      "title": "Facilities",
+      "url": "/facilities"
+    },
+    {
+      "title": "News",
+      "url": "/news"
+    }
+  ],
+  "resource_links": [
+    {
+      "title": "Hall Rules",
+      "url": "/hall-rules"
+    },
+    {
+      "title": "Forms & Downloads",
+      "url": "/forms-downloads"
+    },
+    {
+      "title": "Residential Information",
+      "url": "/residential-information"
+    },
+    {
+      "title": "Student Support",
+      "url": "/student-support"
+    },
+    {
+      "title": "FAQs",
+      "url": "/faqs"
+    }
+  ],
+  "legal_links": [],
+  "heading": "Send an enquiry",
+  "instructions": "This opens your email app with your message. You can review it before sending.",
+  "button": "Compose email"
+}

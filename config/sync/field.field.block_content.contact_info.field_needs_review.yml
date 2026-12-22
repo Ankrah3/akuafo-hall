@@ -1,0 +1,21 @@
+uuid: 7c81be48-36a4-45c8-b148-33bcebd79cf8
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.contact_info
+    - field.storage.block_content.field_needs_review
+id: block_content.contact_info.field_needs_review
+field_name: field_needs_review
+entity_type: block_content
+bundle: contact_info
+label: 'Needs review'
+description: 'Flag incomplete, provisional or conflicting source material.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

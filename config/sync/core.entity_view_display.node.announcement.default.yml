@@ -6,8 +6,8 @@ dependencies:
     - field.field.node.announcement.field_copy
     - field.field.node.announcement.field_display_start
     - field.field.node.announcement.field_expiry
-    - field.field.node.announcement.field_image
     - field.field.node.announcement.field_needs_review
+    - field.field.node.announcement.field_photo
     - field.field.node.announcement.field_pin
     - field.field.node.announcement.field_published
     - field.field.node.announcement.field_source_key
@@ -39,11 +39,11 @@ content:
     third_party_settings: {  }
     weight: 5
     region: content
-  field_image:
+  field_photo:
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 3
+    weight: 0
     region: content
   field_published:
     label: hidden

@@ -6,8 +6,8 @@ dependencies:
     - field.field.node.announcement.field_copy
     - field.field.node.announcement.field_display_start
     - field.field.node.announcement.field_expiry
-    - field.field.node.announcement.field_image
     - field.field.node.announcement.field_needs_review
+    - field.field.node.announcement.field_photo
     - field.field.node.announcement.field_pin
     - field.field.node.announcement.field_published
     - field.field.node.announcement.field_source_key
@@ -62,14 +62,14 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_image:
-    type: media_library_widget
-    weight: 5
+  field_needs_review:
+    weight: 11
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_needs_review:
-    weight: 11
+  field_photo:
+    type: media_library_widget
+    weight: 2
     region: content
     settings: {  }
     third_party_settings: {  }

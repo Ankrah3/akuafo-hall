@@ -1,0 +1,8 @@
+uuid: 9d59736f-895c-43ad-bae0-aca65a0a321a
+langcode: en
+status: true
+dependencies: {  }
+id: contact_info
+label: 'Contact info'
+revision: true
+description: null

@@ -5,14 +5,14 @@ dependencies:
   config:
     - field.field.node.person.field_appointments
     - field.field.node.person.field_bio
-    - field.field.node.person.field_image
     - field.field.node.person.field_needs_review
+    - field.field.node.person.field_photo
     - field.field.node.person.field_source_key
     - field.field.node.person.field_summary
     - node.type.person
   module:
     - field_group
-    - media_library
+    - paragraphs
     - path
     - text
 third_party_settings:
@@ -57,19 +57,18 @@ content:
       rows: 5
       placeholder: ''
     third_party_settings: {  }
-  field_image:
-    type: media_library_widget
-    weight: 2
-    region: content
-    settings:
-      media_types: {  }
-    third_party_settings: {  }
   field_needs_review:
     type: boolean_checkbox
     weight: 6
     region: content
     settings:
       display_label: true
+    third_party_settings: {  }
+  field_photo:
+    type: media_library_widget
+    weight: 2
+    region: content
+    settings: {  }
     third_party_settings: {  }
   field_summary:
     type: string_textarea
