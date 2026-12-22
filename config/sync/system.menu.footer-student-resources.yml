@@ -1,0 +1,8 @@
+uuid: 8fd3a29b-8681-44aa-b4db-97d4d6ddbe64
+langcode: en
+status: true
+dependencies: {  }
+id: footer-student-resources
+label: 'Footer student resources'
+description: null
+locked: false

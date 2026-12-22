@@ -1,0 +1,8 @@
+uuid: 24060bfd-7878-46ed-99f7-eb5c0395faca
+langcode: en
+status: true
+dependencies: {  }
+id: social
+label: Social
+description: null
+locked: false

@@ -23,3 +23,7 @@ Defined twelve paragraph types and restricted landing page sections, slides and 
 ## Phase 2.5: create shared blocks and isolate Media fields
 
 Added three reusable blocks. Corrected the inherited Article field collision by using field_photo on new node types. Placement follows the region audit. Next, menus.
+
+## Phase 2.6: populate eight editable menus
+
+Created menus and reproducible menu links, sharing the social menu between header and footer. Destinations will resolve after import. Next, Views.

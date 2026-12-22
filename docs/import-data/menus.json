@@ -1,0 +1,138 @@
+{
+  "university": [
+    [
+      "University of Ghana",
+      "https://www.ug.edu.gh/"
+    ]
+  ],
+  "social": [
+    [
+      "Twitter / X",
+      "https://x.com/"
+    ],
+    [
+      "Instagram",
+      "https://www.instagram.com/"
+    ],
+    [
+      "TikTok",
+      "https://www.tiktok.com/"
+    ],
+    [
+      "Facebook",
+      "https://www.facebook.com/"
+    ]
+  ],
+  "main": [
+    [
+      "About",
+      "/about"
+    ],
+    [
+      "Leadership",
+      "/management"
+    ],
+    [
+      "JCR",
+      "/jcr"
+    ],
+    [
+      "Upcoming Events",
+      "/events"
+    ],
+    [
+      "Latest News",
+      "/news"
+    ]
+  ],
+  "header-cta": [
+    [
+      "Newsletter",
+      "/newsletters"
+    ]
+  ],
+  "about": [
+    [
+      "Overview",
+      "/about"
+    ],
+    [
+      "Our Story",
+      "/about/our-story"
+    ],
+    [
+      "Facilities",
+      "/about/facilities"
+    ],
+    [
+      "Past Hall Masters",
+      "/about/past-hall-masters"
+    ]
+  ],
+  "leadership": [
+    [
+      "Overview",
+      "/management"
+    ],
+    [
+      "Organogram",
+      "/management/organogram"
+    ],
+    [
+      "Hall Council",
+      "/management/hall-council"
+    ],
+    [
+      "Management",
+      "/management/management"
+    ],
+    [
+      "Offices",
+      "/management/offices"
+    ]
+  ],
+  "footer-explore": [
+    [
+      "About",
+      "/about"
+    ],
+    [
+      "Management",
+      "/management"
+    ],
+    [
+      "JCR",
+      "/jcr"
+    ],
+    [
+      "Facilities",
+      "/facilities"
+    ],
+    [
+      "News",
+      "/news"
+    ]
+  ],
+  "footer-student-resources": [
+    [
+      "Hall Rules",
+      "/hall-rules"
+    ],
+    [
+      "Forms & Downloads",
+      "/forms-downloads"
+    ],
+    [
+      "Residential Information",
+      "/residential-information"
+    ],
+    [
+      "Student Support",
+      "/student-support"
+    ],
+    [
+      "FAQs",
+      "/faqs"
+    ]
+  ]
+}

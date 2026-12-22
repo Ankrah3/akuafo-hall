@@ -1,0 +1,8 @@
+uuid: 60af3921-401f-45ba-bfc9-d9c6a67d3224
+langcode: en
+status: true
+dependencies: {  }
+id: about
+label: About
+description: null
+locked: false

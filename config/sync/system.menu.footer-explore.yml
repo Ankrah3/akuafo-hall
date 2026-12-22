@@ -1,0 +1,8 @@
+uuid: c5c42cc0-7410-4459-9ea6-f4492558ee23
+langcode: en
+status: true
+dependencies: {  }
+id: footer-explore
+label: 'Footer explore'
+description: null
+locked: false

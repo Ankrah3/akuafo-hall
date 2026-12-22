@@ -1,0 +1,8 @@
+uuid: eedee7c5-90eb-45ae-a981-f3e8c109c140
+langcode: en
+status: true
+dependencies: {  }
+id: university
+label: University
+description: null
+locked: false
