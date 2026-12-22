@@ -169,3 +169,7 @@ The block pencil opens the message_spotlight edit form. Store the formatted Mess
 ### Hall Master welcome colours
 
 Use the theme’s green for the Hall Master role on both welcome placements. Scope the solid green button with white text and darker hover and focus states to the homepage Hall Master section so the shared JCR template keeps its existing styling.
+
+### Homepage Events listing
+
+Show the first three published events in the same descending start-date order as /events, including past dates. Use “Events” for the editable homepage heading so a past event is accurately described. Keep the original import key and UUID to update the existing block in place. Both homepage listing links share right alignment and responsive 16–18 px text.

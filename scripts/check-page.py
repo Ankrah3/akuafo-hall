@@ -32,11 +32,17 @@ if mirror.exists():
             assert item['title'] in html.unescape(card) and item['path'] in expected
             assert '<img' in card and '<p>' in card and 'hall-feed-card__date' in card
         source = news.sub('',source)
-        b = words(news.sub('',page))
-        # Archived events stay available via the archive link.
+        # The homepage uses the same events as the archive, rendered as cards.
+        events = re.compile(r'<section class="section (?:container )?events-section">.*?</section>', re.S)
+        current = events.search(page)[0]
+        assert 'View All Events' in current and 'href="/events"' in current
+        for item in json.loads(Path('docs/import-data/content.json').read_text())['items'].values():
+            if item['type'] == 'event':
+                assert item['path'] in current and item['title'] in html.unescape(current)
+        source = events.sub('', source)
+        b = words(events.sub('', news.sub('', page)))
         # The mirror has a separate pause button. Hall uses the active dot.
         a = words(re.sub(r'<button[^>]*aria-label="Pause slideshow"[^>]*>.*?</button>', '', source))
-        a = a[:a.index('10', a.index('Upcoming'))] + a[a.index('Latest', a.index('Upcoming')):]
     if a != b:
         print([(a[i:j][:10], b[k:l][:10]) for t,i,j,k,l in difflib.SequenceMatcher(None,a,b).get_opcodes() if t!='equal'][:6])
         raise SystemExit(1)

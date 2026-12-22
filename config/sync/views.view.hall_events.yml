@@ -144,7 +144,7 @@ display:
       tags: {  }
   block_1:
     id: block_1
-    display_title: Upcoming
+    display_title: 'Latest events'
     display_plugin: block
     position: 6
     display_options:
@@ -260,7 +260,7 @@ display:
           field: field_start_value
           relationship: none
           plugin_id: standard
-          order: ASC
+          order: DESC
         nid:
           id: nid
           table: node_field_data
@@ -285,17 +285,6 @@ display:
           plugin_id: bundle
           value:
             event: event
-          group: 1
-        field_start_value:
-          id: field_start_value
-          table: node__field_start
-          field: field_start_value
-          relationship: none
-          plugin_id: datetime
-          operator: '>='
-          value:
-            value: today
-            type: offset
           group: 1
       style:
         type: default

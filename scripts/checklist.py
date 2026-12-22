@@ -43,7 +43,7 @@ for key, node in (data["items"] | data["pages"]).items():
                         newsletter="issue introduction and sample PDF",
                         announcement="starter copy, two other notices and archive link")[kind]]
     notes = {
-        "/home":"three slides, both rotation controls, 2 equal news cards, 3 notices, archive link with no upcoming event cards, 1 issue, 4 facilities and 1955 badge",
+        "/home":"three slides, both rotation controls, 2 equal news cards, 3 notices, one event card and larger right-aligned News and Events links, 1 issue, 4 facilities and 1955 badge",
         "/about":"profile, Latin motto and logo instruction",
         "/about/facilities":"5 images, first two descriptions and order",
         "/about/past-hall-masters":"20 portraits, exact tenure ranges and links",

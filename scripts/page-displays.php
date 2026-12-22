@@ -27,3 +27,4 @@ Drupal::service('router.builder')->rebuild();
 
 // Restore display-specific field formatters after cloning list variants.
 require __DIR__ . '/homepage-cards.php';
+require __DIR__ . '/homepage-events.php';

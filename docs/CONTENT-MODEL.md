@@ -115,7 +115,7 @@ The Main content block renders each Views page or detail node. The other pages u
 | View | Displays, fields and selection |
 |---|---|
 | `news` | `latest` up to three, featured first then newest, equal cards using Views fields on block_1. `all` at /news newest first with pager and category filter when populated. `related` on stories and `combined` on /news-events. Image, title, date, excerpt and link by mode. |
-| `events` | `upcoming` up to three from today ascending using Views fields on block_1, `all` at /events includes past events, `past` newest past first, `combined` on /news-events. Title, image, date, venue, excerpt and link. Preserve the captured event in the archive after it passes. |
+| `events` | `block_1` shows the first three published events by descending start date using Views fields, `all` at /events includes past events, `past` newest past first, `combined` on /news-events. Title, image, date, venue, excerpt and link. Preserve the captured event in the archive after it passes. |
 | `announcements` | `home` pinned within optional start and expiry bounds, weight then newest. Mark the three displayed notices for home. `all` at /announcements, `related` and `combined` at /news-events use publication order. Title, date, excerpt, optional image and link. |
 | `newsletters` | `latest` one on home, `all` at /newsletters by descending issue date. Series, title, cover or branding, date, summary, detail and PDF links by mode. |
 | `facilities` | `home` first four by weight, `all` five at /about/facilities, `related` on details. Image, title and optional description. Keep grid cards unlinked. |

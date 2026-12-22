@@ -127,3 +127,13 @@ html { scroll-padding-top: var(--drupal-displace-offset-top, 0px); }
   border-color: var(--hall-green-dark);
   color: var(--white);
 }
+
+:is(.news-section, .events-section) .section-heading {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  row-gap: 8px;
+}
+:is(.news-section, .events-section) .section-heading > a {
+  margin-inline-start: auto;
+  font-size: clamp(1rem, 1.5vw, 1.125rem);
+}

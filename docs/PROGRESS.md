@@ -208,3 +208,7 @@ Migrated both live formatted welcomes to their respective blocks and updated the
 ## Hall Master welcome colours
 
 Verified the green role on the homepage and Management page and the green View full message button in Chromium at 360 and 1280 px, including hover and the /management destination. Cache rebuild, config export and status passed. Ready for review.
+
+## Homepage News and Events links and event visibility
+
+Verified the right edges and larger link text at 360, 768 and 1280 px. Both Views rendered the expected cards, two news articles and Christmas Around the Fountain. The event link matches /events. Homepage comparison, cache rebuild, configuration export and status passed. Ready for review.

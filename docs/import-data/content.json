@@ -1758,7 +1758,7 @@
         {
           "type": "section_heading",
           "fields": {
-            "heading": "Upcoming Events",
+            "heading": "Events",
             "link": {
               "uri": "internal:/events",
               "title": "View All Events"

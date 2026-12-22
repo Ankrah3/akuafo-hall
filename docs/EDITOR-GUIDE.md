@@ -7,7 +7,7 @@ Sign in as a Content editor and open **Content → Add content**. Use the releva
 | Choose | Fill in | Where it appears |
 |---|---|---|
 | News | Publication date, copy, photo and optional summary, category and gallery. Mark Featured for priority. | Latest News, /news and related articles |
-| Event | Start in Accra time, optional end, venue, copy, photo and registration link | /events and the upcoming section while eligible |
+| Event | Start in Accra time, optional end, venue, copy, photo and registration link | /events and the homepage Events section for the three latest start dates |
 | Newsletter | Issue date, series, summary, copy, optional cover and a PDF from Document Media | /newsletters and the newest issue on home |
 | Announcement | Publication date, copy and optional image. Pin to home and set optional start and expiry. | /announcements, related notices and the home carousel within the display window |
 | Facility | Photo, short description, optional copy and weight | The first four appear on home. All appear under About and /facilities. |
@@ -19,7 +19,7 @@ Lower weights come first. Reuse Media instead of uploading another copy of the s
 
 ### Homepage News and Events
 
-Publish **News** to enter the three-card list. Featured articles come first, then the newest publication dates. Publish an **Event** with a start date of today or later to appear in Upcoming Events. The next three appear in start order. Past events remain at /events. A missing summary falls back to a short excerpt of the text. The lists leave out unused slots.
+Publish **News** to enter the three-card list. Featured articles come first, then the newest publication dates. The homepage Events section shows the first three published events from /events, sorted by start date from latest to earliest. Past events remain eligible. A missing summary falls back to a short excerpt of the text. The lists leave out unused slots.
 
 Administrators can adjust the **Fields** on the Latest block of Hall news and the Upcoming block of Hall events. Keep changes scoped to the block display so the archive pages stay independent.
 
