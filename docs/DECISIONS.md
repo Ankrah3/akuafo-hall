@@ -57,3 +57,7 @@ Preserve the source order and time filter. Keep the second news item compact and
 ### Review B4: migrate About to reusable blocks
 
 Use two feature blocks and a motto callout with the page banner.
+
+### Review B5: migrate Our Story to reusable blocks
+
+Keep each illustrated chapter independently editable as a feature block.

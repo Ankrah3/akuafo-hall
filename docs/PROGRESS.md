@@ -92,3 +92,7 @@ Migrated nine homepage sections. Matched 353 words after excluding the elapsed e
 ## Review B4: migrate About to reusable blocks
 
 Checked About against the mirror. Next, Our Story.
+
+## Review B5: migrate Our Story to reusable blocks
+
+Compared all five chapters. Next, Management.
