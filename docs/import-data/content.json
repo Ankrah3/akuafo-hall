@@ -1747,11 +1747,17 @@
           "placement": "hall_home_05"
         },
         {
-          "type": "view",
-          "key": "hall_announcements-block_1",
+          "type": "homepage_announcements",
           "fields": {
-            "display": "announcements_home"
+            "interval": 7000,
+            "announcements": [
+              "node:79",
+              "node:80",
+              "node:81"
+            ]
           },
+          "key": "/home/homepage_announcements/1",
+          "uuid": "5de8dd4c-6607-5823-bc55-a27997fbd339",
           "region": "announcements",
           "placement": "hall_home_06"
         },

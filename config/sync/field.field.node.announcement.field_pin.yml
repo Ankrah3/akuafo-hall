@@ -10,7 +10,7 @@ field_name: field_pin
 entity_type: node
 bundle: announcement
 label: Pin
-description: 'Show in the homepage carousel during the display period.'
+description: 'Used only by the pinned announcements View. Select homepage notices in the Homepage announcements block.'
 required: false
 translatable: true
 default_value: {  }

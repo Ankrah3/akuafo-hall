@@ -1,0 +1,24 @@
+uuid: 19a7c1bc-9d4d-4261-89d8-f13b0ea28e37
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.homepage_announcements
+    - field.storage.block_content.field_announcements
+    - node.type.announcement
+id: block_content.homepage_announcements.field_announcements
+field_name: field_announcements
+entity_type: block_content
+bundle: homepage_announcements
+label: Announcements
+description: 'Drag notices into homepage order. Published notices appear during their display window. Removing a notice here keeps it in the archive.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      announcement: announcement
+field_type: entity_reference

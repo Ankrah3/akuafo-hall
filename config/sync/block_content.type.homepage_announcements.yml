@@ -1,0 +1,8 @@
+uuid: 8036991e-b2e5-4d9a-8deb-8c9695fad04c
+langcode: en
+status: true
+dependencies: {  }
+id: homepage_announcements
+label: 'Homepage announcements'
+revision: true
+description: null

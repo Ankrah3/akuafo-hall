@@ -1,19 +1,47 @@
 <?php
 
+use Drupal\Core\Cache\CacheableMetadata;
+use Drupal\Core\Render\Element;
 use Drupal\Core\Url;
 
-/** Route edits through the enclosing banner, without affecting other slide cards. */
+/** Route inline card edits through the enclosing homepage block. */
 function hall_layout_block_content_view_alter(&$build, $block, $display) {
-  if ($block->bundle() === 'homepage_banner' && isset($build['field_banner_slides'])) {
-    $slides = &$build['field_banner_slides'];
-    foreach (Drupal\Core\Render\Element::children($slides) as $delta) {
-      $slides[$delta]['#hall_banner_slide'] = TRUE;
-      // Keep the standalone card's contextual links in a separate cache entry.
-      if (isset($slides[$delta]['#cache']['keys'])) {
-        $slides[$delta]['#cache']['keys'][] = 'hall_banner';
+  $field = match ($block->bundle()) {
+    'homepage_banner' => 'field_banner_slides',
+    'homepage_announcements' => 'field_announcements',
+    default => NULL,
+  };
+  if (!$field || !isset($build[$field])) {
+    return;
+  }
+  $slides = &$build[$field];
+  $now = Drupal::time()->getRequestTime();
+  $cache = CacheableMetadata::createFromRenderArray($build);
+  foreach (Element::children($slides) as $delta) {
+    if ($field === 'field_announcements') {
+      $notice = $slides[$delta]['#node'];
+      $cache->addCacheableDependency($notice);
+      $start = $notice->field_display_start->date?->getTimestamp();
+      $end = $notice->field_expiry->date?->getTimestamp();
+      foreach ([$start, $end ? $end + 1 : NULL] as $change) {
+        if ($change > $now) {
+          $cache->addCacheableDependency((new CacheableMetadata())->setCacheMaxAge($change - $now));
+        }
       }
+      if (!$notice->isPublished() || $start > $now || ($end && $end < $now)) {
+        unset($slides[$delta]);
+        continue;
+      }
+      $slides[$delta]['#hall_notice'] = TRUE;
+    }
+    $slides[$delta]['#hall_banner_slide'] = TRUE;
+    if (isset($slides[$delta]['#cache']['keys'])) {
+      $slides[$delta]['#cache']['keys'][] = $block->bundle();
     }
   }
+  // Field preprocessing stops at the first gap, e.g. after a notice expires.
+  $slides = array_merge($slides);
+  $cache->applyTo($build);
 }
 
 /** Provide the edit link even when the node is the current canonical route. */

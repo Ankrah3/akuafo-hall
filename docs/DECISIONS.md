@@ -177,3 +177,7 @@ Show the first three published events in the same descending start-date order as
 ### News and Event detail pages
 
 Disable the two related lists and two archive link placements in Block layout. Keep the reusable Views and block content available. Homepage links, archives and related blocks for other types stay in place.
+
+### Homepage announcements
+
+Use one reusable Homepage announcements block in hall_home_06. The block references existing Announcement nodes so its inline editor and /announcements share the same text and links. Block order and selection replace automatic pinning on the homepage. Preserve publication and display date checks. Seed the block once by UUID so subsequent imports keep editorial selection and order.

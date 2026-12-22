@@ -2,11 +2,11 @@ uuid: c8f206db-9d54-4b0c-a1d3-08d2ec581da0
 langcode: en
 status: true
 dependencies:
-  config:
-    - views.view.hall_announcements
+  content:
+    - 'block_content:homepage_announcements:5de8dd4c-6607-5823-bc55-a27997fbd339'
   module:
+    - block_content
     - system
-    - views
   theme:
     - hall
 id: hall_home_06
@@ -14,14 +14,15 @@ theme: hall
 region: announcements
 weight: -25
 provider: null
-plugin: 'views_block:hall_announcements-block_1'
+plugin: 'block_content:5de8dd4c-6607-5823-bc55-a27997fbd339'
 settings:
-  id: 'views_block:hall_announcements-block_1'
-  label: hall_home_06
+  id: 'block_content:5de8dd4c-6607-5823-bc55-a27997fbd339'
+  label: 'Homepage announcements'
   label_display: '0'
-  provider: views
-  views_label: ''
-  items_per_page: none
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
 visibility:
   request_path:
     id: request_path

@@ -1,0 +1,23 @@
+uuid: e02c6d1a-0d3c-4cc5-9cfd-422a00618692
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.homepage_announcements
+    - field.storage.block_content.field_interval
+id: block_content.homepage_announcements.field_interval
+field_name: field_interval
+entity_type: block_content
+bundle: homepage_announcements
+label: Interval
+description: 'Time between slides in milliseconds.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

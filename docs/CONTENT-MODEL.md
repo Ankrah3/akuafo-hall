@@ -26,7 +26,7 @@ Fields are logical names. `?` means optional, `[]` means multiple in editorial o
 | `facility` | Title, image, summary?, body? (formatted), facility type? (term), weight | Grid and detail. Use a short body as the summary fallback. Only Library and IT Lab have copy. |
 | `news` | Publication date, summary?, body (formatted), lead image?, gallery[]?, news category? (term), featured (boolean) | Homepage cards, archive and full article. Derive excerpts when absent. |
 | `event` | Start, end? (date/time), venue?, summary?, body (formatted), image?, gallery[]?, event type? (term), registration link? | Event card and detail. Keep publication and occurrence dates independent. |
-| `announcement` | Publication date, summary?, body (formatted), image?, display start?, expiry?, pin to home (boolean), weight? | Rotating notice, archive and detail. Use Hall crest fallback for empty card images. |
+| `announcement` | Publication date, summary?, body (formatted), image?, display start?, expiry?, pin for the standalone View (boolean), weight? | Rotating notice, archive and detail. Use Hall crest fallback for empty card images. |
 | `newsletter` | Issue date, series label, summary?, body (formatted), cover?, PDF (document) | Home teaser, branded library card and issue detail use one document. |
 | `faq` | Title = question, answer (formatted), category? (term), weight | Two question and answer pairs displayed expanded. |
 | `download` | Title, document, description?, category? (term), updated date?, weight | Future resource rows. No form records in this mirror. |
@@ -45,6 +45,7 @@ All page blocks have an editor-facing description, an importer key and a review 
 
 | Type | Fields | Use |
 |---|---|---|
+| `homepage_announcements` | Announcements[] → announcement, interval in milliseconds | Ordered inline editing of shared notices. Only published notices within their display dates appear. |
 | `homepage_banner` | Banner slides[] → homepage_slide, interval in milliseconds | The hero region renders selected slides in block order using their card view mode. |
 | `page_hero` | Heading override?, intro?, banner image?, link? | Default to page title. Text-only variant for archives and resources. |
 | `cta_banner` | Heading, text, link | Home introduction and 404 recovery. |
@@ -100,7 +101,7 @@ Use responsive hero sizes, card, thumbnail, portrait and gallery derivatives. Ke
 | `university`, `networks`, `header`, `action` | University menu, shared Social links, main navigation and newsletter CTA |
 | `highlighted`, `section_nav` | Messages and tabs, About or Leadership menu |
 | `hero`, `welcome`, `news`, `master` | Homepage banner block, introduction CTA, News heading and View, shared Hall Master spotlight |
-| `announcements`, `events`, `newsletters`, `facilities`, `story` | Pinned notices, events, newsletters, facilities and illustrated story. Heading blocks carry archive links. |
+| `announcements`, `events`, `newsletters`, `facilities`, `story` | Selected notices, events, newsletters, facilities and illustrated story. Heading blocks carry archive links. |
 | `banner`, `content`, `sidebar`, `related` | Inner banner, page blocks and system main content, optional sidebar, staff or related View and return link |
 | `footer`, `explore`, `resources`, `connect`, `closing`, `copyright` | Identity and address, menu columns, social menu, motto and copyright |
 
@@ -108,7 +109,7 @@ The checkout contained no GRASAG config export. The [public GRASAG homepage](htt
 
 ## Views and route ownership
 
-Each View has the `hall_` prefix. The names below describe the underlying list variants. The five homepage lists use `block_1` and their archives use `page_1`. The slides View retains its standalone `page_1` at /homepage-slides. The homepage uses the `homepage_banner` custom block directly. People uses `block_1` for JCR and `page_1`, `page_2`, `page_3` for Management, Council and past Masters. Offices, FAQs and downloads use `page_1`. Related, combined and staff blocks retain descriptive IDs.
+Each View has the `hall_` prefix. The names below describe the underlying list variants. The four homepage Views use `block_1` and their archives use `page_1`. The slides View retains its standalone `page_1` at /homepage-slides. The homepage uses the `homepage_banner` custom block directly. People uses `block_1` for JCR and `page_1`, `page_2`, `page_3` for Management, Council and past Masters. Offices, FAQs and downloads use `page_1`. Related, combined and staff blocks retain descriptive IDs.
 
 The Main content block renders each Views page or detail node. The other pages use named routes in hall_layout.routing.yml with an empty controller. Former landing nodes and section blocks are unpublished. Historical field definitions remain for revision preservation. Clean imports create no legacy content. Only Person appointments are active paragraphs.
 
@@ -116,7 +117,7 @@ The Main content block renders each Views page or detail node. The other pages u
 |---|---|
 | `news` | `latest` up to three, featured first then newest, equal cards using Views fields on block_1. `all` at /news newest first with pager and category filter when populated. `combined` on /news-events. Image, title, date, excerpt and link by mode. |
 | `events` | `block_1` shows the first three published events by descending start date using Views fields, `all` at /events includes past events, `past` newest past first, `combined` on /news-events. Title, image, date, venue, excerpt and link. Preserve the captured event in the archive after it passes. |
-| `announcements` | `home` pinned within optional start and expiry bounds, weight then newest. Mark the three displayed notices for home. `all` at /announcements, `related` and `combined` at /news-events use publication order. Title, date, excerpt, optional image and link. |
+| `announcements` | `home` pinned within optional start and expiry bounds, weight then newest. This display is unplaced. The homepage uses a custom block. `all` at /announcements, `related` and `combined` at /news-events use publication order. Title, date, excerpt, optional image and link. |
 | `newsletters` | `latest` one on home, `all` at /newsletters by descending issue date. Series, title, cover or branding, date, summary, detail and PDF links by mode. |
 | `facilities` | `home` first four by weight, `all` five at /about/facilities, `related` on details. Image, title and optional description. Keep grid cards unlinked. |
 | `people` | Join published people to current appointment revisions. `management`, `council`, `jcr`, `past` filter by group. `staff` requires current office ID and Officers group. Sort each by appointment weight, past by start year then weight. Show contextual name, photo, role or tenure and allowed profile link. Exclude the spotlight president from the JCR grid. |

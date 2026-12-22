@@ -1,0 +1,9 @@
+{% if slide_count %}
+  {{ attach_library('hall/carousel') }}
+  <section class="announcement-carousel" aria-label="{{ 'Announcements'|t }}" data-slider="{{ record.field_interval.value|default(7000) }}">
+    <div class="announcement-carousel__slides">{{ content.field_announcements }}</div>
+    {% if slide_count > 1 %}
+      <div class="announcement-carousel__dots">{% include '@hall/components/controls.html.twig' with {total:slide_count} %}</div>
+    {% endif %}
+  </section>
+{% endif %}

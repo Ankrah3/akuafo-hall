@@ -1,0 +1,28 @@
+uuid: 45202999-50f8-461b-8ac1-aa59cf833436
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.homepage_announcements
+    - field.field.block_content.homepage_announcements.field_announcements
+    - field.field.block_content.homepage_announcements.field_interval
+    - field.field.block_content.homepage_announcements.field_needs_review
+    - field.field.block_content.homepage_announcements.field_source_key
+id: block_content.homepage_announcements.default
+targetEntityType: block_content
+bundle: homepage_announcements
+mode: default
+content:
+  field_announcements:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: card
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  field_interval: true
+  field_needs_review: true
+  field_source_key: true

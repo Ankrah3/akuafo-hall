@@ -15,10 +15,7 @@
   {{ page.welcome }}
   {% if page.news %}<section class="section section--muted news-section"><div class="container">{{ page.news }}</div></section>{% endif %}
   {{ page.master }}
-  {% if page.announcements %}
-    {{ attach_library('hall/carousel') }}
-    <section class="announcement-carousel" aria-label="{{ 'Announcements'|t }}" data-slider="7000">{{ page.announcements }}</section>
-  {% endif %}
+  {{ page.announcements }}
   {% if page.events %}<section class="section events-section"><div class="container">{{ page.events }}</div></section>{% endif %}
   {% if page.newsletters %}<section class="section section--muted home-newsletters"><div class="container">{{ page.newsletters }}</div></section>{% endif %}
   {% if page.facilities %}<section class="section facilities"><div class="container">{{ page.facilities }}</div></section>{% endif %}

@@ -10,6 +10,7 @@ dependencies:
     - block_content.type.enquiry
     - block_content.type.feature_split
     - block_content.type.figure
+    - block_content.type.homepage_announcements
     - block_content.type.homepage_banner
     - block_content.type.message_spotlight
     - block_content.type.page_hero
@@ -69,6 +70,7 @@ permissions:
   - 'create faq content'
   - 'create feature_split block content'
   - 'create figure block content'
+  - 'create homepage_announcements block content'
   - 'create homepage_banner block content'
   - 'create homepage_slide content'
   - 'create image media'
@@ -102,6 +104,7 @@ permissions:
   - 'edit any faq content'
   - 'edit any feature_split block content'
   - 'edit any figure block content'
+  - 'edit any homepage_announcements block content'
   - 'edit any homepage_banner block content'
   - 'edit any homepage_slide content'
   - 'edit any image media'

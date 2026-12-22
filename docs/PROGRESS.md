@@ -216,3 +216,7 @@ Verified the right edges and larger link text at 360, 768 and 1280 px. Both View
 ## News and Event detail pages
 
 Disabled the four More and View all placements and updated the placement script and review checklist. Clicked both news titles and the event title in Chromium and confirmed the detail pages omit those blocks. Homepage links and archive entries remain available. Cache rebuild, export and configuration status passed. Ready for review.
+
+## Editable homepage announcements
+
+Replaced the homepage View placement with one reusable block referencing all three notices. Confirmed carousel visibility at 360 and 1280 px and the first notice at 768 px without JavaScript. Both editor roles opened the block pencil and inline notice form. Checked the archive, homepage comparison, 25 routes and simulated expiry and future dates. Configuration export and status passed. Ready for review. The starter notice text still needs owner approval.

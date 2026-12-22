@@ -9,7 +9,7 @@ Sign in as a Content editor and open **Content → Add content**. Use the releva
 | News | Publication date, copy, photo and optional summary, category and gallery. Mark Featured for priority. | Latest News and /news |
 | Event | Start in Accra time, optional end, venue, copy, photo and registration link | /events and the homepage Events section for the three latest start dates |
 | Newsletter | Issue date, series, summary, copy, optional cover and a PDF from Document Media | /newsletters and the newest issue on home |
-| Announcement | Publication date, copy and optional image. Pin to home and set optional start and expiry. | /announcements, related notices and the home carousel within the display window |
+| Announcement | Publication date, copy and optional image. Set optional display start and expiry. Select homepage notices in the block. | /announcements, related notices and the home carousel within the display window |
 | Facility | Photo, short description, optional copy and weight | The first four appear on home. All appear under About and /facilities. |
 | FAQ | Use the question as the title. Enter an answer, choose Common questions and set the order. | /faqs |
 | Download | Choose a Document, add a description, optional category, updated date and weight. | /forms-downloads once published |
@@ -30,6 +30,7 @@ Search Content for the name before creating a Person. Enter the portrait and bio
 - Choose **Officers** and select the office to put a staff member on that office page.
 - Choose **Past Hall Masters** and enter the printed tenure plus numeric start and end years. Preserve single-year terms.
 - Use **Hall Council Members** for Council cards. A Council role can coexist with a management appointment.
+- On the homepage, hover over the announcements below the Hall Master and choose the pencil → **Edit**. You can also open **Content → Blocks → Homepage announcements**. Choose **Edit** beside a notice, update it, then **Save** the block. Changes to a notice also appear on its detail page. Drag to reorder, add existing notices or create new ones. Removing a row keeps the notice in the archive. The interval is in milliseconds. Only published notices within their display dates appear. The Pin checkbox belongs to the old View.
 - Hover over **Welcome from the Hall Master** on the homepage or Management page and select the pencil → **Edit**. Edit **Message** and save the block. Both pages use the same text. The Person and Group fields determine the portrait, name and role.
 - The JCR President has a separate welcome block with its own **Message**. The older Welcome field on the appointment still identifies the JCR president for the roster filter.
 

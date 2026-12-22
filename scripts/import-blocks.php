@@ -16,13 +16,17 @@ function importHallBlocks(array $pages, array $refs, bool $missingOnly = FALSE):
       if ($block && ($block->bundle() !== $type || $block->field_source_key->value !== $spec['key'])) {
         throw new RuntimeException("Unexpected block on $path");
       }
-      if ($block && $missingOnly) {
+      if ($block && ($missingOnly || $type === 'homepage_announcements')) {
         continue;
       }
       $block ??= BlockContent::create(['type' => $type, 'uuid' => $spec['uuid'], 'field_source_key' => $spec['key'], 'reusable' => TRUE]);
       $fields = $spec['fields'];
       $label = ($fields['heading'] ?? '') ?: str_replace('_', ' ', $type);
-      $block->setInfo($type === 'homepage_banner' ? 'Homepage banner' : $label . ' — ' . $spec['key']);
+      $block->setInfo(match ($type) {
+        'homepage_banner' => 'Homepage banner',
+        'homepage_announcements' => 'Homepage announcements',
+        default => $label . ' — ' . $spec['key'],
+      });
       applyHallFields($block, $fields, $refs);
       $block->set('field_needs_review', $page['fields']['needs_review']);
       $block->setPublished()->save();

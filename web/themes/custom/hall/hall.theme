@@ -105,6 +105,9 @@ function hall_preprocess_node(&$variables) {
     $variables += $variables['elements']['#hall_row'];
     return;
   }
+  if (!empty($variables['elements']['#hall_notice'])) {
+    $variables['display'] = 'announcements_home';
+  }
   $type = $n->bundle();
   $variables['c'] = hall_card($n, NULL, NULL, TRUE);
 
@@ -142,8 +145,9 @@ function hall_layout() {
 function hall_section_variables(&$variables, $p, $parent) {
   $type = $p->bundle();
   $variables['layout'] = hall_layout();
-  if ($type === 'homepage_banner') {
-    $slides = $variables['content']['field_banner_slides'] ?? [];
+  if (in_array($type, ['homepage_banner', 'homepage_announcements'], TRUE)) {
+    $field = $type === 'homepage_banner' ? 'field_banner_slides' : 'field_announcements';
+    $slides = $variables['content'][$field] ?? [];
     $variables['slide_count'] = count(Drupal\Core\Render\Element::children($slides));
   }
   if ($p->hasField('field_image')) {
