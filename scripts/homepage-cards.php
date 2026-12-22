@@ -2,7 +2,7 @@
 
 use Drupal\views\Entity\View;
 
-// Override only the two displays placed in the homepage regions.
+// Override only the displays placed in the homepage regions.
 function hallCardField(string $name, string $formatter, array $settings = []): array {
   return [
     'id' => $name,
@@ -19,7 +19,7 @@ function hallCardField(string $name, string $formatter, array $settings = []): a
   ];
 }
 
-foreach (['hall_news', 'hall_events'] as $id) {
+foreach (['hall_news', 'hall_events', 'hall_newsletters'] as $id) {
   $view = View::load($id);
   $displays = $view->get('display');
   $options = &$displays['block_1']['display_options'];
@@ -32,9 +32,16 @@ foreach (['hall_news', 'hall_events'] as $id) {
   $fields = ['field_photo' => hallCardField('field_photo', 'media_thumbnail', [
     'image_style' => 'hall_card', 'image_link' => '', 'image_loading' => ['attribute' => 'lazy'],
   ])];
-  $date = $id === 'hall_news' ? 'field_published' : 'field_start';
+  if ($id === 'hall_newsletters') {
+    $fields['field_series'] = hallCardField('field_series', 'string');
+  }
+  $date = match ($id) {
+    'hall_news' => 'field_published',
+    'hall_events' => 'field_start',
+    'hall_newsletters' => 'field_issue',
+  };
   $fields[$date] = hallCardField($date, 'datetime_custom', [
-    'date_format' => $id === 'hall_news' ? 'j F Y' : 'j F Y · g:i a',
+    'date_format' => $id === 'hall_events' ? 'j F Y · g:i a' : 'j F Y',
     'timezone_override' => 'Africa/Accra',
   ]);
   if ($id === 'hall_events') {

@@ -228,3 +228,7 @@ Applied hall green and verified white text, button and carousel controls at 360,
 ## Menu underline and newsletter heading
 
 Verified green hover lines on all five main menu links, the removed heading rule and matching 16–18 px View all links at 360, 768 and 1280 px. Drupal export and status passed. Next, switch the homepage newsletter cards to Views fields.
+
+## Newsletter cards using Views fields
+
+The homepage shows one published issue with room for three. Verified matching News, Event and Newsletter widths and alignment at 360, 768 and 1280 px, the issue link and the local PDF. All three Views, the homepage text comparison and configuration checks passed. Ready for review.

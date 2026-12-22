@@ -1,10 +1,17 @@
 {{ title_prefix }}{{ title_suffix }}
-{% if fields.field_photo %}<div class="hall-feed-card__photo">{{ fields.field_photo.content }}</div>{% endif %}
+{% if fields.field_photo %}
+  <div class="hall-feed-card__photo">{{ fields.field_photo.content }}</div>
+{% elseif fields.field_series %}
+  <div class="hall-feed-card__series">{{ fields.field_series.content }}</div>
+{% endif %}
 <div class="hall-feed-card__body">
-  <div class="hall-feed-card__date">{{ fields.field_published.content ?? fields.field_start.content }}</div>
+  <div class="hall-feed-card__date">{{ fields.field_published.content ?? fields.field_start.content ?? fields.field_issue.content }}</div>
   {% if fields.field_venue %}<div class="hall-feed-card__venue">{{ fields.field_venue.content }}</div>{% endif %}
   <h3>{{ fields.title.content }}</h3>
   {% if fields.field_summary or fields.field_copy %}
     <p>{{ fields.field_summary.content ?? fields.field_copy.content }}</p>
+  {% endif %}
+  {% if fields.field_issue %}
+    <span class="text-link hall-feed-card__read">{{ 'Read newsletter'|t }}</span>
   {% endif %}
 </div>

@@ -189,3 +189,7 @@ Use the theme’s existing hall green (#075b3a) behind the announcements to matc
 ### Navigation and newsletter heading
 
 Use hall green for the main menu underline on hover and for the active page. Remove the decorative rule beside Latest Newsletters and use the same responsive link size and alignment as News and Events.
+
+### Latest Newsletters cards
+
+Keep the existing Hall newsletters View and homepage placement. Use Views fields for block_1 with the same three-card grid and linked title as News and Events. Sort by descending issue date. Show the series name for issues without a cover. Leave the PDF archive on its own page display.

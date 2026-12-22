@@ -49,3 +49,24 @@
   .hall-feed-card__body { padding: 22px; }
   .hall-feed-card h3 { font-size: 1.35rem; }
 }
+
+.home-newsletters .hall-feed-card__photo img {
+  object-fit: contain;
+  background: var(--surface);
+}
+.hall-feed-card__series {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 9;
+  padding: 1rem;
+  border-radius: 7px 7px 0 0;
+  background: var(--surface);
+  color: var(--ug-blue);
+  font-size: 1.15rem;
+  font-weight: 600;
+  text-align: center;
+}
+.hall-feed-card__read {
+  display: inline-block;
+  margin-top: 16px;
+}

@@ -192,7 +192,7 @@ function hall_preprocess_views_view_unformatted(&$variables) {
   $mode = hall_layout_mode($view, $view->current_display);
   $variables['display'] = substr($view->id(), 5) . '_' . $mode;
   $variables['mode'] = $mode;
-  if ($view->current_display === 'block_1' && in_array($view->id(), ['hall_news', 'hall_events'], TRUE)) {
+  if ($view->current_display === 'block_1' && in_array($view->id(), ['hall_news', 'hall_events', 'hall_newsletters'], TRUE)) {
     $variables['feed'] = TRUE;
     foreach ($view->result as $i => $row) {
       $variables['rows'][$i]['content'] = [
@@ -242,7 +242,7 @@ function hall_theme_suggestions_node_alter(&$suggestions, $variables) {
 
 function hall_theme_suggestions_views_view_fields_alter(&$suggestions, $variables) {
   $view = $variables['view'];
-  if (in_array($view->id(), ['hall_news', 'hall_events'], TRUE) && $view->current_display === 'block_1') {
+  if (in_array($view->id(), ['hall_news', 'hall_events', 'hall_newsletters'], TRUE) && $view->current_display === 'block_1') {
     $suggestions[] = 'views_view_fields__hall_feed';
   }
 }

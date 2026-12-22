@@ -8,7 +8,7 @@ Sign in as a Content editor and open **Content → Add content**. Use the releva
 |---|---|---|
 | News | Publication date, copy, photo and optional summary, category and gallery. Mark Featured for priority. | Latest News and /news |
 | Event | Start in Accra time, optional end, venue, copy, photo and registration link | /events and the homepage Events section for the three latest start dates |
-| Newsletter | Issue date, series, summary, copy, optional cover and a PDF from Document Media | /newsletters and the newest issue on home |
+| Newsletter | Issue date, series, summary, copy, optional cover and a PDF from Document Media | /newsletters and up to three latest homepage issues |
 | Announcement | Publication date, copy and optional image. Set optional display start and expiry. Select homepage notices in the block. | /announcements, related notices and the home carousel within the display window |
 | Facility | Photo, short description, optional copy and weight | The first four appear on home. All appear under About and /facilities. |
 | FAQ | Use the question as the title. Enter an answer, choose Common questions and set the order. | /faqs |
@@ -17,9 +17,11 @@ Sign in as a Content editor and open **Content → Add content**. Use the releva
 
 Lower weights come first. Reuse Media instead of uploading another copy of the same file. Choose an existing category when available. Ask the site manager to add missing taxonomy terms.
 
-### Homepage News and Events
+### Homepage News, Events and Newsletters
 
 Publish **News** to enter the three-card list. Featured articles come first, then the newest publication dates. The homepage Events section shows the first three published events from /events, sorted by start date from latest to earliest. Past events remain eligible. A missing summary falls back to a short excerpt of the text. The lists leave out unused slots.
+
+Publish a **Newsletter** with an issue date to enter Latest Newsletters. The three newest issues appear automatically. Without a cover, the card shows the series name. Edit the heading and **View all newsletters** through the heading pencil. Administrators can change the card fields in **Structure → Views → Hall newsletters → Latest** (block_1). The /newsletters page has a separate display with PDF downloads.
 
 Administrators can adjust the **Fields** on the Latest block of Hall news and the Upcoming block of Hall events. Keep changes scoped to the block display so the archive pages stay independent.
 

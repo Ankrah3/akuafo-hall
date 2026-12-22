@@ -4,10 +4,18 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.card
+    - field.storage.node.field_copy
+    - field.storage.node.field_issue
+    - field.storage.node.field_photo
+    - field.storage.node.field_series
+    - field.storage.node.field_summary
+    - image.style.hall_card
     - node.type.newsletter
   module:
     - datetime
+    - media
     - node
+    - text
     - user
 id: hall_newsletters
 label: 'Hall newsletters'
@@ -140,10 +148,105 @@ display:
     display_plugin: block
     position: 4
     display_options:
+      fields:
+        field_photo:
+          id: field_photo
+          table: node__field_photo
+          field: field_photo
+          relationship: none
+          entity_type: node
+          entity_field: field_photo
+          plugin_id: field
+          label: ''
+          hide_empty: true
+          type: media_thumbnail
+          settings:
+            image_link: ''
+            image_style: hall_card
+            image_loading:
+              attribute: lazy
+        field_series:
+          id: field_series
+          table: node__field_series
+          field: field_series
+          relationship: none
+          entity_type: node
+          entity_field: field_series
+          plugin_id: field
+          label: ''
+          hide_empty: true
+          type: string
+          settings: {  }
+        field_issue:
+          id: field_issue
+          table: node__field_issue
+          field: field_issue
+          relationship: none
+          entity_type: node
+          entity_field: field_issue
+          plugin_id: field
+          label: ''
+          hide_empty: true
+          type: datetime_custom
+          settings:
+            timezone_override: Africa/Accra
+            date_format: 'j F Y'
+        title:
+          id: title
+          table: node_field_data
+          field: title
+          relationship: none
+          entity_type: node
+          entity_field: title
+          plugin_id: field
+          label: ''
+          hide_empty: true
+          type: string
+          settings:
+            link_to_entity: true
+        field_summary:
+          id: field_summary
+          table: node__field_summary
+          field: field_summary
+          relationship: none
+          entity_type: node
+          entity_field: field_summary
+          plugin_id: field
+          label: ''
+          alter:
+            max_length: 155
+            word_boundary: true
+            ellipsis: true
+            strip_tags: true
+            trim: true
+            html: false
+          hide_empty: true
+          type: basic_string
+          settings: {  }
+        field_copy:
+          id: field_copy
+          table: node__field_copy
+          field: field_copy
+          relationship: none
+          entity_type: node
+          entity_field: field_copy
+          plugin_id: field
+          label: ''
+          alter:
+            max_length: 155
+            word_boundary: true
+            ellipsis: true
+            strip_tags: true
+            trim: true
+            html: false
+          hide_empty: true
+          type: text_default
+          settings: {  }
       pager:
         type: some
         options:
-          items_per_page: 1
+          offset: 0
+          items_per_page: 3
       access:
         type: perm
         options:
@@ -186,25 +289,36 @@ display:
       style:
         type: default
       row:
-        type: 'entity:node'
+        type: fields
         options:
-          view_mode: card
+          default_field_elements: false
+          hide_empty: true
       query:
         type: views_query
       defaults:
         pager: false
+        style: false
+        row: false
+        fields: false
         sorts: false
         arguments: false
         filters: false
         filter_groups: false
       display_extenders: {  }
+      block_hide_empty: true
     cache_metadata:
       max-age: -1
       contexts:
+        - 'languages:language_content'
         - 'languages:language_interface'
         - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.field_copy'
+        - 'config:field.storage.node.field_issue'
+        - 'config:field.storage.node.field_photo'
+        - 'config:field.storage.node.field_series'
+        - 'config:field.storage.node.field_summary'
   latest:
     id: latest
     display_title: Latest
