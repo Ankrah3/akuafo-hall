@@ -73,3 +73,7 @@ Use the same spotlight type for the JCR president and the people View for execut
 ### Review B8: migrate Facilities to reusable blocks
 
 The two facility paths share the same node and full grid display.
+
+### Review B9: migrate Hall Rules to reusable blocks
+
+Keep starter text intact in a reviewable rich text block.

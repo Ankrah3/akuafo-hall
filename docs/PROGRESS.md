@@ -108,3 +108,7 @@ Verified the president and executives. Next, Facilities.
 ## Review B8: migrate Facilities to reusable blocks
 
 Verified the facility grid. Next, Hall Rules.
+
+## Review B9: migrate Hall Rules to reusable blocks
+
+Verified rules text. Next, Residential Information.
