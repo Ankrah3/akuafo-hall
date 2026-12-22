@@ -19,6 +19,20 @@ if mirror.exists():
     a, b = words(source), words(page)
     if path == '/home':
         assert page.count('data-slide>') == 6
+        # Compare the two equal cards to their source records separately.
+        news = re.compile(r'<section class="section section--muted news-section">.*?</section>', re.S)
+        current = news.search(page)[0]
+        expected = news.search(source)[0]
+        cards = re.findall(r'<article class="hall-feed-card">(.*?)</article>', current, re.S)
+        articles = [n for n in json.loads(Path('docs/import-data/content.json').read_text())['items'].values() if n['type']=='news']
+        assert len(cards) == len(articles) == 2
+        assert 'View all news' in current and 'Latest News' in current
+        for item in articles:
+            card = next(c for c in cards if item['path'] in c)
+            assert item['title'] in html.unescape(card) and item['path'] in expected
+            assert '<img' in card and '<p>' in card and 'hall-feed-card__date' in card
+        source = news.sub('',source)
+        b = words(news.sub('',page))
         # Archived events stay available via the archive link.
         # The mirror has a separate pause button. Hall uses the active dot.
         a = words(re.sub(r'<button[^>]*aria-label="Pause slideshow"[^>]*>.*?</button>', '', source))

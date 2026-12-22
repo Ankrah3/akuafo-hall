@@ -189,16 +189,16 @@ function hall_preprocess_views_view_unformatted(&$variables) {
   $mode = hall_layout_mode($view, $view->current_display);
   $variables['display'] = substr($view->id(), 5) . '_' . $mode;
   $variables['mode'] = $mode;
-  if ($variables['display'] === 'news_latest') {
-    $headings = Drupal::entityTypeManager()->getStorage('block_content')->loadByProperties(['field_source_key' => '/home/news_latest/heading']);
-    if (($heading = reset($headings)) && $heading->access('view') && !$heading->field_link->isEmpty()) {
-      $item = $heading->field_link->first();
-      $variables['more_news'] = [
-        '#type' => 'link', '#title' => ucwords($item->title ?? ''), '#url' => $item->getUrl(),
-        '#attributes' => ['class' => ['button', 'button--outline']],
+  if ($view->current_display === 'block_1' && in_array($view->id(), ['hall_news', 'hall_events'], TRUE)) {
+    $variables['feed'] = TRUE;
+    foreach ($view->result as $i => $row) {
+      $variables['rows'][$i]['content'] = [
+        '#theme' => 'hall_feed_card',
+        '#contextual_links' => ['node' => ['route_parameters' => ['node' => $row->_entity->id()]]],
+        'content' => $variables['rows'][$i]['content'],
       ];
-      CacheableMetadata::createFromObject($heading)->applyTo($variables['more_news']);
     }
+    return;
   }
   foreach ($view->result as $i => $row) {
     $card = hall_card($row->_entity, $view->args[0] ?? NULL, $view->args[1] ?? NULL);
@@ -234,5 +234,12 @@ function hall_theme_suggestions_node_alter(&$suggestions, $variables) {
   $mode = $variables['elements']['#view_mode'];
   if (in_array($mode, ['card', 'teaser']) && $variables['elements']['#node']->hasField('field_source_key')) {
     $suggestions[] = 'node__' . $mode;
+  }
+}
+
+function hall_theme_suggestions_views_view_fields_alter(&$suggestions, $variables) {
+  $view = $variables['view'];
+  if (in_array($view->id(), ['hall_news', 'hall_events'], TRUE) && $view->current_display === 'block_1') {
+    $suggestions[] = 'views_view_fields__hall_feed';
   }
 }

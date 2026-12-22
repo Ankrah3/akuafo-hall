@@ -17,6 +17,12 @@ Sign in as a Content editor and open **Content → Add content**. Use the releva
 
 Lower weights come first. Reuse Media instead of uploading another copy of the same file. Choose an existing category when available. Ask the site manager to add missing taxonomy terms.
 
+### Homepage News and Events
+
+Publish **News** to enter the three-card list. Featured articles come first, then the newest publication dates. Publish an **Event** with a start date of today or later to appear in Upcoming Events. The next three appear in start order. Past events remain at /events. A missing summary falls back to a short excerpt of the text. The lists leave out unused slots.
+
+Administrators can adjust the **Fields** on the Latest block of Hall news and the Upcoming block of Hall events. Keep changes scoped to the block display so the archive pages stay independent.
+
 ## People and assignments
 
 Search Content for the name before creating a Person. Enter the portrait and biography once. Add an **Appointment** for each group, assigning its role and order. Use display name or photo overrides only when the roster requires them. Enable Profile link for public biographies and historic profiles.
@@ -29,7 +35,7 @@ Search Content for the name before creating a Person. Enter the portrait and bio
 ## Edit a page in place
 
 1. Open a public page while signed in. Hover over the section or turn on **Edit** in the toolbar. Use the pencil on a block for text and links, or the pencil on a card to edit the underlying record.
-2. For a heading or **View all** link, edit the **Section heading** block. Change the heading, link text and destination. Both News links on home share one field. For a detail-page return link, edit the block below the related list.
+2. For a heading or **View all** link, edit the **Section heading** block. Change the heading, link text and destination. For a detail-page return link, edit the block below the related list.
 3. Use **Manage listed content** on a View to find records. Administrators also have **Edit view** for filters, ordering and limits.
 4. Use the homepage banner pencil and choose **Edit**. The **Banner slides** table shows each picture. Choose **Edit** beside a slide, change its photo using Media Library and update the row. Repeat for other pictures, drag rows to reorder them and **Save** the banner. You can create a slide here or select an existing one. Removing a row keeps the slide and its Media for reuse. The **Interval** is in milliseconds (7000 is seven seconds).
 5. Use **Content → Blocks** to find a library block by description. The Hall Master spotlight, Leadership banner, address and social links appear in several places. Check the [placement checklist](REVIEW-CHECKLIST.md) before changing shared material.

@@ -23,6 +23,7 @@ To regenerate the content and review manifest from this specific mirror format, 
 ```sh
 ddev drush php:script ../scripts/check-blocks.php
 ddev drush php:script ../scripts/check-views.php
+ddev drush php:script ../scripts/check-homepage-cards.php
 ddev drush php:script ../scripts/editor-check.php
 ddev exec node /var/www/html/scripts/crawl.mjs
 ddev drush status
@@ -32,7 +33,7 @@ ddev drush config:status
 
 The editor check validates and saves drafts through Drupal under the Content editor role in a rolled-back database transaction. The crawler targets only the local DDEV origin. Browser coverage and review exceptions are recorded in [PROGRESS.md](PROGRESS.md) and [NEEDS-REVIEW.md](NEEDS-REVIEW.md).
 
-To compare page text after a fresh source import, run these extra checks. The comparison collapses whitespace and strips tags in the main region. Time filtering and the removal of the separate pause button make the homepage an expected exception.
+To compare page text after a fresh source import, run these extra checks. The comparison collapses whitespace and strips tags in the main region. Equal news cards, time filtering and the removal of the separate pause button make the homepage an expected exception.
 
 ```sh
 mkdir -p .qa/pages

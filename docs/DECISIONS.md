@@ -145,3 +145,7 @@ Both carousels now use the active navigation dot to pause or resume playback. It
 ### Welcome block
 
 The CTA banner label is Text. Its machine name stays field_copy to preserve stored content and imports. The welcome link uses Hall green on the homepage. The shared 404 template keeps its existing link treatment.
+
+### Homepage news and event cards
+
+Reuse the existing News and Event types, Views and placements. Override the homepage displays only. Keep featured-first news sorting, start-date ordering from today for events and an independent archive link even when a list is empty. Views formats the photo, date, venue, linked title and truncated summary or body. The shared card wrapper uses the result node ID only for contextual editing. Registering it in the module allows Drupal’s contextual preprocessing to run. The two equal news cards replace the mirror’s lead and compact story pair and its duplicate archive link.

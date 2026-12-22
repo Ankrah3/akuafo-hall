@@ -21,6 +21,6 @@ for page in pages:
     if words(expected) != words(actual):
         differences.append(path)
 print(len(pages), "snapshots compared. Main-text differences:", differences)
-# The landing page includes a time-filtered list and uses dots for playback.
+# Homepage uses equal news cards, a time-filtered event list and dots for playback.
 if set(differences) - {"/"}:
     raise SystemExit(1)

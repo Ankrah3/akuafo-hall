@@ -184,3 +184,7 @@ Removed the separate pause symbol from the shared controls and updated the carou
 ## Welcome text and button
 
 Changed the CTA banner label to Text and verified it through the homepage pencil as both Content editor and Administrator. Discover Our Hall now uses the Hall green button and links to /about. Confirmed three dots on each carousel, slide selection, pause and resume, button color and destination, and no overflow at 360, 768 and 1280 pixels. The test selects an inactive dot after hovering to avoid racing the slideshow timer. The homepage text comparison passed and Drupal reported no config differences.
+
+## Homepage news and event cards
+
+Switched both placed block_1 displays to Views fields with a three-item cap. Verified two published News cards and zero eligible Events. A temporary in-memory cutoff rendered the archived event with its venue, without altering content or the live date filter. The news grid passed at 360, 768 and 1280 pixels. Both roles opened Edit on both cards. Homepage comparison, config export and config status passed. No sample content was added. Publishing an eligible Event fills the list automatically.

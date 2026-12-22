@@ -1,5 +1,8 @@
 {{ title_prefix }}{{ title_suffix }}
-{% if display == 'slides_block_1' %}
+{% if feed %}
+  {{ attach_library('hall/feed') }}
+  <div class="hall-feed">{% for row in rows %}{{ row.content }}{% endfor %}</div>
+{% elseif display == 'slides_block_1' %}
   {{ attach_library('hall/carousel') }}
   <section class="hero" data-slider="7000" aria-label="{{ 'Featured images'|t }}">
     <div class="hero__slides">{% for row in rows %}{{ row.content }}{% endfor %}</div>
@@ -17,12 +20,10 @@
   {% set last_category = null %}
   {% for row in rows %}
     {% set c = cards[loop.index0] %}
-    {% if display == 'news_latest' and loop.index == 2 %}<div class="news-list">{% endif %}
     {% if display == 'offices_all' and loop.index is even %}{% set reverse = true %}{% else %}{% set reverse = false %}{% endif %}
     {% if (c.type == 'download' or (c.type == 'faq' and not loop.first)) and c.node.field_category.target_id != last_category %}<h2>{{ c.node.field_category.entity.label }}</h2>{% endif %}
     {% set last_category = c.node.field_category.target_id %}
     {{ row.content }}
-    {% if display == 'news_latest' and loop.last and not loop.first %}{{ more_news }}</div>{% endif %}
   {% endfor %}
 </div>
 {% if display == 'announcements_home' %}<div class="announcement-carousel__dots">{% include '@hall/components/controls.html.twig' with {total:rows|length} %}</div>{% endif %}

@@ -11,3 +11,7 @@ carousel:
 enquiry:
   js:
     js/enquiry.js: {}
+feed:
+  css:
+    component:
+      css/feed.css: {}

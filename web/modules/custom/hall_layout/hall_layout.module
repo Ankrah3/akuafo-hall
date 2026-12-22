@@ -114,3 +114,8 @@ function hall_layout_inline_entity_form_table_fields_alter(array &$fields, array
     ];
   }
 }
+
+/** Register the card with core's contextual link preprocessing. */
+function hall_layout_theme() {
+  return ['hall_feed_card' => ['render element' => 'elements']];
+}

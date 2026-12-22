@@ -30,6 +30,13 @@ for (const line of logins) {
    await page.screenshot({path:'.qa/'+role+path.replace('/','_')+'.png'});
    if(!state.bar||state.top<state.bar||!['node','entity.view.edit_form','block_content'].every(k=>state.links.some(([a,b])=>a.includes(k)&&b)))process.exitCode=1;
    if(path==='/'){
+    for (const card of await page.locator('.news-section .hall-feed-card, .events-section .hall-feed-card').all()) {
+      await card.hover();
+      const trigger=card.locator('.contextual button.trigger');
+      await trigger.click();
+      if(!await card.getByRole('link',{name:'Edit',exact:true}).isVisible()) throw Error('Missing card edit link');
+      await trigger.click();
+    }
     const hero=page.locator('#block-hall-home-01');
     await hero.hover();
     await page.waitForTimeout(600);

@@ -24,7 +24,7 @@ Fields are logical names. `?` means optional, `[]` means multiple in editorial o
 | `person` | Title = display name or supplied role placeholder, portrait?, short bio?, bio? (formatted), appointments[] | Full linked profile, static card, linked card and welcome. Bio can be empty. |
 | `office` | Title = office name, card image?, banner?, summary, responsibilities (formatted), weight (integer) | Directory card and detail with Officers View. |
 | `facility` | Title, image, summary?, body? (formatted), facility type? (term), weight | Grid and detail. Use a short body as the summary fallback. Only Library and IT Lab have copy. |
-| `news` | Publication date, summary?, body (formatted), lead image?, gallery[]?, news category? (term), featured (boolean) | Lead, compact, card and full article. Derive excerpts when absent. |
+| `news` | Publication date, summary?, body (formatted), lead image?, gallery[]?, news category? (term), featured (boolean) | Homepage cards, archive, related items and full article. Derive excerpts when absent. |
 | `event` | Start, end? (date/time), venue?, summary?, body (formatted), image?, gallery[]?, event type? (term), registration link? | Event card and detail. Keep publication and occurrence dates independent. |
 | `announcement` | Publication date, summary?, body (formatted), image?, display start?, expiry?, pin to home (boolean), weight? | Rotating notice, archive and detail. Use Hall crest fallback for empty card images. |
 | `newsletter` | Issue date, series label, summary?, body (formatted), cover?, PDF (document) | Home teaser, branded library card and issue detail use one document. |
@@ -114,8 +114,8 @@ The Main content block renders each Views page or detail node. The other pages u
 
 | View | Displays, fields and selection |
 |---|---|
-| `news` | `latest` up to three, featured first then newest, first lead and remainder compact. `all` at /news newest first with pager and category filter when populated. `related` on stories and `combined` on /news-events. Image, title, date, excerpt and link by mode. |
-| `events` | `upcoming` from today ascending, `all` at /events includes past events, `past` newest past first, `combined` on /news-events. Title, image, date, venue, excerpt and link. Preserve the captured event in the archive after it passes. |
+| `news` | `latest` up to three, featured first then newest, equal cards using Views fields on block_1. `all` at /news newest first with pager and category filter when populated. `related` on stories and `combined` on /news-events. Image, title, date, excerpt and link by mode. |
+| `events` | `upcoming` up to three from today ascending using Views fields on block_1, `all` at /events includes past events, `past` newest past first, `combined` on /news-events. Title, image, date, venue, excerpt and link. Preserve the captured event in the archive after it passes. |
 | `announcements` | `home` pinned within optional start and expiry bounds, weight then newest. Mark the three displayed notices for home. `all` at /announcements, `related` and `combined` at /news-events use publication order. Title, date, excerpt, optional image and link. |
 | `newsletters` | `latest` one on home, `all` at /newsletters by descending issue date. Series, title, cover or branding, date, summary, detail and PDF links by mode. |
 | `facilities` | `home` first four by weight, `all` five at /about/facilities, `related` on details. Image, title and optional description. Keep grid cards unlinked. |
