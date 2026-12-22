@@ -1,0 +1,29 @@
+uuid: f575cb10-3e77-45b9-b151-cabdf509beed
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.hall_newsletters
+  module:
+    - system
+    - views
+  theme:
+    - hall
+id: hall_more_newsletters
+theme: hall
+region: related
+weight: 0
+provider: null
+plugin: 'views_block:hall_newsletters-related'
+settings:
+  id: 'views_block:hall_newsletters-related'
+  label: 'More Newsletters'
+  label_display: visible
+  provider: views
+  views_label: 'More Newsletters'
+  items_per_page: none
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/newsletters/*'

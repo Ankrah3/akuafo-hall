@@ -1,8 +1,12 @@
 <div{{ attributes.addClass('hall-block', 'hall-block--' ~ base_plugin_id|clean_class) }}>
+{% if block_id starts with 'hall_more_' %}<section class="container related-news hall-related">
+{% elseif block_id == 'hall_officers' %}<section class="container office-staff">{% endif %}
 {{ title_prefix }}
 {% if label %}<h2>{{ label }}</h2>{% endif %}
 {{ title_suffix }}
-{% if component %}
+{% if block_id starts with 'hall_return_' %}
+  <div class="container news-detail__all hall-related"><a href="{{ href }}">{{ link_text }}</a></div>
+{% elseif component %}
   {% include '@hall/components/' ~ component ~ '.html.twig' %}
 {% elseif block_id == 'hall_identity' %}
   <p>{{ record.field_description.value }}</p>
@@ -37,4 +41,5 @@
     {{ social_menu }}
   {% endif %}
 {% else %}{{ content }}{% endif %}
+{% if block_id starts with 'hall_more_' or block_id == 'hall_officers' %}</section>{% endif %}
 </div>

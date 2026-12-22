@@ -139,14 +139,14 @@ function hall_preprocess_node(&$variables) {
   $variables['layout'] = hall_layout($n);
   if ($type === 'office') {
     $variables['banner'] = hall_media($n->field_banner->entity, 'hero');
-    $variables['staff'] = hall_list('people_staff', [$n->id()]);
+
   }
   $archives = ['news' => 'news', 'event' => 'events', 'newsletter' => 'newsletters', 'announcement' => 'announcements', 'facility' => 'facilities'];
   if (isset($archives[$type])) {
     $name = $archives[$type];
-    $variables['related'] = hall_list($name . '_related', [$n->id()]);
+
     $variables['archive'] = $name;
-    $variables['archive_url'] = $type === 'facility' ? '/about/facilities' : '/' . $name;
+
     if ($n->hasField('field_gallery')) {
       foreach ($n->field_gallery->referencedEntities() as $image) {
         if ($image->label() !== 'Akuafo Hall logo') {

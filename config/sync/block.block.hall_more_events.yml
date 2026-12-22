@@ -1,0 +1,29 @@
+uuid: 93ab8ab4-81d3-4ea8-95bc-71400c1801d5
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.hall_events
+  module:
+    - system
+    - views
+  theme:
+    - hall
+id: hall_more_events
+theme: hall
+region: related
+weight: 0
+provider: null
+plugin: 'views_block:hall_events-related'
+settings:
+  id: 'views_block:hall_events-related'
+  label: 'More Events'
+  label_display: visible
+  provider: views
+  views_label: 'More Events'
+  items_per_page: none
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/events/*'

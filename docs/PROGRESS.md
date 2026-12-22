@@ -152,3 +152,7 @@ Added page displays to all ten list Views and block_1 for primary homepage and J
 ## Regions 4: switch 25 routes to placed blocks and Views pages
 
 All 140 requests passed after correcting automatic archive redirects. Compared all 61 saved main regions. Next, move office staff and related displays into Block layout.
+
+## Regions 5: place office staff and related Views with editable return links
+
+Staff cards matched each office. Enabled the Views hide-empty option after detecting headings on single-item archives. Next, retire legacy widgets and test clean installation.

@@ -1,0 +1,29 @@
+uuid: 03b6f33d-a342-424a-a9a0-66277a90cd32
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.hall_announcements
+  module:
+    - system
+    - views
+  theme:
+    - hall
+id: hall_more_announcements
+theme: hall
+region: related
+weight: 0
+provider: null
+plugin: 'views_block:hall_announcements-related'
+settings:
+  id: 'views_block:hall_announcements-related'
+  label: 'More Announcements'
+  label_display: visible
+  provider: views
+  views_label: 'More Announcements'
+  items_per_page: none
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/announcements/*'

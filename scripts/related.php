@@ -1,0 +1,17 @@
+<?php
+
+require __DIR__ . '/placement.php';
+$links = json_decode(file_get_contents(__DIR__ . '/../docs/import-data/archive-links.json'), TRUE, flags: JSON_THROW_ON_ERROR);
+foreach ($links as $name => $link) {
+  $paths = ["/$name/*"];
+  placeHallRegion("hall_more_$name", 'related', "views_block:hall_$name-related", 0, $paths, $link['fields']['heading']);
+  placeHallRegion("hall_return_$name", 'related', 'block_content:' . $link['uuid'], 1, $paths);
+}
+placeHallRegion('hall_officers', 'related', 'views_block:hall_people-staff', 0, ['/management/offices/*'], 'Officers');
+
+foreach (array_keys($links) as $name) {
+  $view = Drupal\views\Entity\View::load('hall_' . $name);
+  $displays = $view->get('display');
+  $displays['related']['display_options']['block_hide_empty'] = TRUE;
+  $view->set('display', $displays)->save();
+}

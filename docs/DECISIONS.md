@@ -117,3 +117,7 @@ Use the public GRASAG block_1 and page_1 convention within the established hall_
 ### Regions 4: switch 25 routes to placed blocks and Views pages
 
 Archive superseded nodes as unpublished revisions to avoid losing editorial history. No landing nodes are imported on clean installs. Real Views page displays render through the Main content block. Other pages use empty routes with path-scoped placements. Reuse the same UUID on shared placements.
+
+### Regions 5: place office staff and related Views with editable return links
+
+Use path-scoped related region placements with current-node filters. Block titles use Views labels. Archive return links use reusable link fields so they remain visible when no related records exist.

@@ -1,0 +1,30 @@
+uuid: 022d52cb-8e87-4f5b-89a8-b41c37500be0
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:section_heading:ae2b971a-1659-5099-b58f-4bfd40a622e6'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_return_announcements
+theme: hall
+region: related
+weight: 1
+provider: null
+plugin: 'block_content:ae2b971a-1659-5099-b58f-4bfd40a622e6'
+settings:
+  id: 'block_content:ae2b971a-1659-5099-b58f-4bfd40a622e6'
+  label: hall_return_announcements
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/announcements/*'

@@ -5,22 +5,7 @@ use Drupal\pathauto\PathautoState;
 use Drupal\user\Entity\Role;
 
 $data = json_decode(file_get_contents(__DIR__ . '/../docs/import-data/content.json'), TRUE, flags: JSON_THROW_ON_ERROR);
-function placeHallRegion($id, $region, $plugin, $weight, $paths, $label = '') {
-  if (!Drupal::service('plugin.manager.block')->hasDefinition($plugin)) {
-    throw new RuntimeException("Unknown $plugin");
-  }
-  $block = Block::load($id) ?: Block::create(['id' => $id, 'theme' => 'hall', 'plugin' => $plugin]);
-  if ($block->get('plugin') !== $plugin) {
-    throw new RuntimeException("Conflicting placement $id");
-  }
-  $settings = $block->getPlugin()->getConfiguration();
-  $settings['label_display'] = '0';
-  $settings['label'] = $label ?: $id;
-  $block->set('settings', $settings)->setRegion($region)->setWeight($weight);
-  $block->setVisibilityConfig('request_path', ['id' => 'request_path', 'pages' => implode("\n", $paths), 'negate' => FALSE]);
-  $block->enable()->save();
-}
-
+require __DIR__ . '/placement.php';
 $storage = Drupal::entityTypeManager()->getStorage('node');
 $aliases = Drupal::entityTypeManager()->getStorage('path_alias');
 foreach ($data['pages'] as $path => $page) {

@@ -1,0 +1,29 @@
+uuid: 553e7706-d455-42f0-a835-0fe7835830a5
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.hall_news
+  module:
+    - system
+    - views
+  theme:
+    - hall
+id: hall_more_news
+theme: hall
+region: related
+weight: 0
+provider: null
+plugin: 'views_block:hall_news-related'
+settings:
+  id: 'views_block:hall_news-related'
+  label: 'More News'
+  label_display: visible
+  provider: views
+  views_label: 'More News'
+  items_per_page: none
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/news/*'

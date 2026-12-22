@@ -1,0 +1,29 @@
+uuid: fe38b71b-cbe0-49e5-84b2-77be44187057
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.hall_facilities
+  module:
+    - system
+    - views
+  theme:
+    - hall
+id: hall_more_facilities
+theme: hall
+region: related
+weight: 0
+provider: null
+plugin: 'views_block:hall_facilities-related'
+settings:
+  id: 'views_block:hall_facilities-related'
+  label: 'More Facilities'
+  label_display: visible
+  provider: views
+  views_label: 'More Facilities'
+  items_per_page: none
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/facilities/*'

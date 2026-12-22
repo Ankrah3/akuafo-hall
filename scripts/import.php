@@ -56,8 +56,10 @@ function applyHallFields($entity, array $fields, array $refs) {
 }
 
 require __DIR__ . '/import-blocks.php';
+$links = json_decode(file_get_contents(__DIR__ . '/../docs/import-data/archive-links.json'), TRUE, flags: JSON_THROW_ON_ERROR);
+$pages = $data['pages'] + ['return' => ['blocks' => $links, 'fields' => ['needs_review' => 0]]];
 if (getenv('HALL_HEADINGS')) {
-  importHallBlocks($data['pages'], [], TRUE);
+  importHallBlocks($pages, [], TRUE);
   return;
 }
 require __DIR__ . '/terms.php';
@@ -111,7 +113,7 @@ foreach ($data['items'] as $key => $record) {
     $paths[$record['path']] = '/node/' . $node->id();
   }
 }
-importHallBlocks($data['pages'], $refs);
+importHallBlocks($pages, $refs);
 foreach ($data['aliases'] as $alias => $primary) {
   $paths[$alias] = $primary;
 }

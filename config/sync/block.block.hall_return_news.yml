@@ -1,0 +1,30 @@
+uuid: 5cdcdaab-f09e-4d25-80c3-0ecc321a98c3
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:section_heading:9a977f02-3fa9-5a19-997f-8a37b461ff0a'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_return_news
+theme: hall
+region: related
+weight: 1
+provider: null
+plugin: 'block_content:9a977f02-3fa9-5a19-997f-8a37b461ff0a'
+settings:
+  id: 'block_content:9a977f02-3fa9-5a19-997f-8a37b461ff0a'
+  label: hall_return_news
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/news/*'

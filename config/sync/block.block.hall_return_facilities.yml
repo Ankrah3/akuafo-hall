@@ -1,0 +1,30 @@
+uuid: 510c95e2-9a77-4d38-996b-f005244c469c
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:section_heading:7cf999b9-feee-5693-bec2-0fd6614e5b80'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_return_facilities
+theme: hall
+region: related
+weight: 1
+provider: null
+plugin: 'block_content:7cf999b9-feee-5693-bec2-0fd6614e5b80'
+settings:
+  id: 'block_content:7cf999b9-feee-5693-bec2-0fd6614e5b80'
+  label: hall_return_facilities
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/facilities/*'
