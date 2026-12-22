@@ -89,3 +89,7 @@ Respect the mirrored copy and keep contact details in the shared footer.
 ### Review B12: migrate FAQs to reusable blocks
 
 The FAQ listing renders FAQ nodes grouped by category.
+
+### Review B13: migrate leadership directories to reusable blocks
+
+Use one Leadership banner across four pages. Use a figure and individually editable text blocks for the organogram.

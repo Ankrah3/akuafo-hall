@@ -124,3 +124,7 @@ Verified support copy. Next, FAQs.
 ## Review B12: migrate FAQs to reusable blocks
 
 Verified both answers. Next, secondary leadership pages.
+
+## Review B13: migrate leadership directories to reusable blocks
+
+Compared leadership directories and chart. Next, archives.
