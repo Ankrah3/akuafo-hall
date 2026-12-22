@@ -14,7 +14,7 @@ $specs = [
   'section_heading' => 'heading:string! intro:string_long link:link',
   'rich_text' => 'heading subheading:boolean copy:text_long!',
   'figure' => 'image:media/image! caption:string_long copy:text_long',
-  'message_spotlight' => 'heading person:node/person! group:taxonomy_term/person_group! link:link',
+  'message_spotlight' => 'heading person:node/person! group:taxonomy_term/person_group! message:text_long link:link',
   'listing' => 'display:list_string! heading intro:string_long link:link category:taxonomy_term/news_category,faq_category,download_category interval:integer',
   'social_links' => 'heading',
 ];

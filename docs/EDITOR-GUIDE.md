@@ -30,7 +30,8 @@ Search Content for the name before creating a Person. Enter the portrait and bio
 - Choose **Officers** and select the office to put a staff member on that office page.
 - Choose **Past Hall Masters** and enter the printed tenure plus numeric start and end years. Preserve single-year terms.
 - Use **Hall Council Members** for Council cards. A Council role can coexist with a management appointment.
-- Put a welcome message on the relevant management or JCR appointment. The JCR grid omits the person with a welcome. On a change of officeholder update the relevant spotlight references, once for the shared Hall Master spotlight.
+- Hover over **Welcome from the Hall Master** on the homepage or Management page and select the pencil → **Edit**. Edit **Message** and save the block. Both pages use the same text. The Person and Group fields determine the portrait, name and role.
+- The JCR President has a separate welcome block with its own **Message**. The older Welcome field on the appointment still identifies the JCR president for the roster filter.
 
 ## Edit a page in place
 

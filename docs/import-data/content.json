@@ -1734,6 +1734,7 @@
           "fields": {
             "heading": "Welcome from the Hall Master",
             "person": "node:63",
+            "message": "<p>Welcome to Akuafo Hall, a distinguished residential community of the University of Ghana. Our Hall is founded on scholarship, discipline, service and a strong sense of belonging.</p><p>I invite every resident to participate fully in Hall life, support one another and contribute to the proud legacy that generations of Farmers have built.</p>",
             "group": "term:Akuafo Hall Management",
             "link": {
               "uri": "internal:/management",
@@ -2152,6 +2153,7 @@
           "fields": {
             "heading": "Welcome from the Hall Master",
             "person": "node:63",
+            "message": "<p>Welcome to Akuafo Hall, a distinguished residential community of the University of Ghana. Our Hall is founded on scholarship, discipline, service and a strong sense of belonging.</p><p>I invite every resident to participate fully in Hall life, support one another and contribute to the proud legacy that generations of Farmers have built.</p>",
             "group": "term:Akuafo Hall Management",
             "link": {
               "uri": "internal:/management",
@@ -2456,6 +2458,7 @@
           "fields": {
             "heading": "Welcome from the JCR President",
             "person": "node:99",
+            "message": "<p>Welcome to Akuafo Hall, a community built on scholarship, service and friendship. The JCR is committed to representing every resident, supporting student welfare and creating meaningful opportunities for participation and growth.</p><p>As you make Akuafo Hall your home, I encourage you to become involved, uphold our shared values and contribute to the proud legacy of the Hall.</p>",
             "group": "term:JCR Executives",
             "link": null
           },

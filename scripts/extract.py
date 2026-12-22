@@ -93,6 +93,7 @@ def page(path,title,*sections,issue=""):
 def spotlight(jcr=False,cta=False):
     return part("message_spotlight",heading="Welcome from the "+("JCR President" if jcr else "Hall Master"),
         person="node:"+("99" if jcr else "63"),
+        message=routes["/jcr"]["president"]["body"] if jcr else home["hall_master"]["message"],
         group="term:"+("JCR Executives" if jcr else "Akuafo Hall Management"),
         link=link("/management","View full message") if cta else None)
 

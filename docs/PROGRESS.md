@@ -200,3 +200,7 @@ Verified matching card widths and first-card alignment with each heading in Chro
 ## Homepage banner dots
 
 Verified all three green dot states at 360 and 1280 pixels. Announcement dots stayed white. Configuration export and status passed.
+
+## Welcome message editing
+
+Migrated both live formatted welcomes to their respective blocks and updated the import manifest. Verified through the homepage pencil that Content editor and Administrator can edit the populated Message field and that the Management page shows the same text. Configuration export and status passed.

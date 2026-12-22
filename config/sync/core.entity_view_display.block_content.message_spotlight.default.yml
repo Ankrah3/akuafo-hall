@@ -7,11 +7,13 @@ dependencies:
     - field.field.block_content.message_spotlight.field_group
     - field.field.block_content.message_spotlight.field_heading
     - field.field.block_content.message_spotlight.field_link
+    - field.field.block_content.message_spotlight.field_message
     - field.field.block_content.message_spotlight.field_needs_review
     - field.field.block_content.message_spotlight.field_person
     - field.field.block_content.message_spotlight.field_source_key
   module:
     - link
+    - text
 id: block_content.message_spotlight.default
 targetEntityType: block_content
 bundle: message_spotlight
@@ -44,6 +46,13 @@ content:
       target: ''
     third_party_settings: {  }
     weight: 3
+    region: content
+  field_message:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
     region: content
   field_person:
     type: entity_reference_label

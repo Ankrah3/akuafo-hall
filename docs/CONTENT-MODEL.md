@@ -53,7 +53,7 @@ All page blocks have an editor-facing description, an importer key and a review 
 | `section_heading` | Heading, intro?, link? | Standalone group labels such as the five units. |
 | `rich_text` | Heading?, heading level within section, formatted text | One topic per instance, including nested organogram lists and resource guidance. |
 | `figure` | Image, caption?, long description? | Organogram with adjacent explanatory text. |
-| `message_spotlight` | Heading, person reference, group selector, link? | Resolve one matching welcome appointment. Home links to Leadership, which displays the same message. JCR uses its president. |
+| `message_spotlight` | Heading, person reference, group selector, formatted Message, link? | The block owns the message. The matching appointment supplies the role and portrait override. Home links to Leadership, which displays the same message. JCR uses its president. |
 
 Use About navigation before the banner and Leadership navigation after it through menu block placement. Office and current management detail pages have back links instead. Historical profiles retain About navigation. Reuse the same heading and card rendering for matching displays. No separate timeline, statistics, manual card lists or FAQ accordion is needed for the observed layouts.
 

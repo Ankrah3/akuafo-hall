@@ -161,3 +161,7 @@ Both homepage lists now reserve three desktop columns, starting at the left edge
 ### Banner dot color
 
 Scope Hall green to the homepage banner placement. A solid dot identifies the selected slide and outlined dots identify the others.
+
+### Welcome message ownership
+
+The block pencil opens the message_spotlight edit form. Store the formatted Message directly on that block so editing the Hall Master welcome from either placement updates both. Resolve identity and portrait through the selected appointment. Preserve previous appointment data for revision history and the existing JCR roster filter. The one-time migration copies the live value and format without overwriting later edits.

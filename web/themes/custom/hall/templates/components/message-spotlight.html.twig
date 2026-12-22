@@ -6,7 +6,7 @@
     <article class="{{ layout == 'home' ? 'home-hall-master__grid' : kind }}">
       {% if layout == 'home' %}{{ c.image }}{% else %}<div class="{{ kind }}__portrait">{{ c.image }}</div>{% endif %}
       <div class="{{ kind }}__message"><h3>{{ c.title }}</h3><p class="{{ layout == 'jcr' ? 'jcr-role' : kind ~ '__role' }}">{{ c.role }}</p>
-        <div class="about-prose">{{ c.welcome }}</div>{% if href and layout != "leadership" %}<a class="button button--outline home-hall-master__link" href="{{ href }}">{{ link_text }}</a>{% endif %}
+        <div class="about-prose">{{ content.field_message }}</div>{% if href and layout != "leadership" %}<a class="button button--outline home-hall-master__link" href="{{ href }}">{{ link_text }}</a>{% endif %}
       </div>
     </article>
   </div>

@@ -72,7 +72,6 @@ function hall_card($node, $group = NULL, $office = NULL, $full = FALSE) {
       $card['role'] = $a->field_role->value;
       $card['years'] = $a->field_tenure->value;
       $card['linked'] = $a->field_profile_link->value;
-      $card['welcome'] = hall_text($a->field_welcome);
       $photo = $a->field_image->entity ?: $photo;
     }
   }

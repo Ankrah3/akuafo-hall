@@ -1,0 +1,22 @@
+uuid: 64453179-6b19-4058-9991-30d755cb5ec5
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.message_spotlight
+    - field.storage.block_content.field_message
+  module:
+    - text
+id: block_content.message_spotlight.field_message
+field_name: field_message
+entity_type: block_content
+bundle: message_spotlight
+label: Message
+description: 'This message appears everywhere this welcome block is placed.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long
