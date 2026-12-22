@@ -157,3 +157,7 @@ At desktop widths from 1024px, size each news card for a three-card row and cent
 ### Shared News and Events sizing
 
 Both homepage lists now reserve three desktop columns, starting at the left edge of their headings. This supersedes centering the News cards and widening a single Event. Empty columns preserve the same width when fewer items are published.
+
+### Banner dot color
+
+Scope Hall green to the homepage banner placement. A solid dot identifies the selected slide and outlined dots identify the others.

@@ -34,6 +34,8 @@ img { height: auto; }
   .hero__slide, .announcement-slide { transition: none; }
 }
 .hero__dots { align-items: center; }
+#block-hall-home-01 .hero__dots button { border-color: var(--hall-green); }
+#block-hall-home-01 .hero__dots button.is-active { background-color: var(--hall-green); }
 /* Size the notice area to the longest slide, including at higher text zoom. */
 .announcement-carousel__slides {
   display: grid;

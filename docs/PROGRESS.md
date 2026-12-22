@@ -196,3 +196,7 @@ Verified the two live stories and a browser-only preview of a third. Cards measu
 ## Left-aligned News and Events
 
 Verified matching card widths and first-card alignment with each heading in Chromium at 360, 768, 1024 and 1280 pixels. Previewed one to three cards per section in the browser without adding records. Config export and status passed.
+
+## Homepage banner dots
+
+Verified all three green dot states at 360 and 1280 pixels. Announcement dots stayed white. Configuration export and status passed.
