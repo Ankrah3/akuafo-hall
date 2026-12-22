@@ -100,3 +100,7 @@ Compared all five chapters. Next, Management.
 ## Review B6: migrate Management to reusable blocks
 
 Verified the shared welcome. Next, JCR.
+
+## Review B7: migrate JCR to reusable blocks
+
+Verified the president and executives. Next, Facilities.

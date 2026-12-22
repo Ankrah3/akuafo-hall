@@ -65,3 +65,7 @@ Keep each illustrated chapter independently editable as a feature block.
 ### Review B6: migrate Management to reusable blocks
 
 Reuse the homepage Hall Master block and suppress the self-link on Management.
+
+### Review B7: migrate JCR to reusable blocks
+
+Use the same spotlight type for the JCR president and the people View for executives.
