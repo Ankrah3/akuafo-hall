@@ -1,0 +1,32 @@
+uuid: 52302ab6-f9b4-4a2d-9c8d-4e9b86e78fa2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.callout.field_badge
+    - field.field.paragraph.callout.field_copy
+    - field.field.paragraph.callout.field_heading
+    - paragraphs.paragraphs_type.callout
+id: paragraph.callout.default
+targetEntityType: paragraph
+bundle: callout
+mode: default
+content:
+  field_badge:
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_copy:
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_heading:
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

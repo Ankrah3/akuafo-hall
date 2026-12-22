@@ -1,0 +1,10 @@
+uuid: 4c3c1f84-0907-4c28-bb4d-a55c935d927b
+langcode: en
+status: true
+dependencies: {  }
+id: feature_split
+label: 'Feature split'
+icon_uuid: null
+icon_default: null
+description: null
+behavior_plugins: {  }

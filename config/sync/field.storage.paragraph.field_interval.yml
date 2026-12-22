@@ -1,0 +1,20 @@
+uuid: 885f9e48-4bbd-49e6-ba2f-d34206abc9f3
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_interval
+field_name: field_interval
+entity_type: paragraph
+type: integer
+settings:
+  unsigned: false
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

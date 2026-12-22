@@ -1,0 +1,22 @@
+uuid: d789a14c-1d1d-48a9-8c80-ce0bfa2e2b02
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_copy
+    - paragraphs.paragraphs_type.cta_banner
+  module:
+    - text
+id: paragraph.cta_banner.field_copy
+field_name: field_copy
+entity_type: paragraph
+bundle: cta_banner
+label: Copy
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

@@ -1,0 +1,40 @@
+uuid: ed64d7ce-7977-4b24-9da5-04cbdfb91340
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.message_spotlight.field_group
+    - field.field.paragraph.message_spotlight.field_heading
+    - field.field.paragraph.message_spotlight.field_link
+    - field.field.paragraph.message_spotlight.field_person
+    - paragraphs.paragraphs_type.message_spotlight
+id: paragraph.message_spotlight.default
+targetEntityType: paragraph
+bundle: message_spotlight
+mode: default
+content:
+  field_group:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_heading:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_link:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_person:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

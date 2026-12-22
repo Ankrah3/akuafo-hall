@@ -1,0 +1,22 @@
+uuid: 303acccd-d77c-4a3d-bdda-50baa844c51c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_copy
+    - paragraphs.paragraphs_type.hero_slide
+  module:
+    - text
+id: paragraph.hero_slide.field_copy
+field_name: field_copy
+entity_type: paragraph
+bundle: hero_slide
+label: Copy
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

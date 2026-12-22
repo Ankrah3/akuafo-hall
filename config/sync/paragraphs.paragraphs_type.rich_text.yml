@@ -1,0 +1,10 @@
+uuid: 3232b758-f820-4d48-8f56-fadc6c04defb
+langcode: en
+status: true
+dependencies: {  }
+id: rich_text
+label: 'Rich text'
+icon_uuid: null
+icon_default: null
+description: null
+behavior_plugins: {  }

@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.teaser
+    - field.field.node.person.field_appointments
     - field.field.node.person.field_bio
     - field.field.node.person.field_image
     - field.field.node.person.field_needs_review
@@ -11,25 +12,40 @@ dependencies:
     - field.field.node.person.field_summary
     - node.type.person
   module:
+    - image
+    - text
     - user
 id: node.person.teaser
 targetEntityType: node
 bundle: person
 mode: teaser
 content:
+  field_appointments:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
   field_bio:
+    type: text_default
     label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 2
     region: content
   field_image:
+    type: image
     label: hidden
-    settings: {  }
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
     third_party_settings: {  }
     weight: 0
     region: content
   field_summary:
+    type: basic_string
     label: hidden
     settings: {  }
     third_party_settings: {  }

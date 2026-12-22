@@ -1,0 +1,26 @@
+uuid: a59905d4-1830-4f9f-b4c6-5f95dd88717b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_appointments
+    - node.type.person
+    - paragraphs.paragraphs_type.appointment
+  module:
+    - entity_reference_revisions
+id: node.person.field_appointments
+field_name: field_appointments
+entity_type: node
+bundle: person
+label: Appointments
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      appointment: appointment
+field_type: entity_reference_revisions

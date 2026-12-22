@@ -1,0 +1,19 @@
+uuid: acbedb25-ff7f-4d6e-98cc-e7adaab97fed
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.callout
+id: paragraph.callout.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: callout
+label: Heading
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

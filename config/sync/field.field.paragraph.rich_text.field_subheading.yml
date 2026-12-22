@@ -1,0 +1,21 @@
+uuid: 5b14e2c2-a6a6-4f0f-94fb-c7c8d08f142d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_subheading
+    - paragraphs.paragraphs_type.rich_text
+id: paragraph.rich_text.field_subheading
+field_name: field_subheading
+entity_type: paragraph
+bundle: rich_text
+label: Subheading
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

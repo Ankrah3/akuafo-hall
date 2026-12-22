@@ -1,0 +1,22 @@
+uuid: 20f44acf-98d2-4257-9677-26cf58b10164
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_copy
+    - paragraphs.paragraphs_type.figure
+  module:
+    - text
+id: paragraph.figure.field_copy
+field_name: field_copy
+entity_type: paragraph
+bundle: figure
+label: Copy
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

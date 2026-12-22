@@ -1,0 +1,18 @@
+uuid: 93f445b3-0b8f-4b3c-a929-e01b63519265
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_profile_link
+field_name: field_profile_link
+entity_type: paragraph
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

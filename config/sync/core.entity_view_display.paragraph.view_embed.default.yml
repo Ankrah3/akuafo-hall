@@ -1,0 +1,54 @@
+uuid: 5c605802-47e3-4e9b-9cdb-7a93fd92a665
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.view_embed.field_category
+    - field.field.paragraph.view_embed.field_display
+    - field.field.paragraph.view_embed.field_heading
+    - field.field.paragraph.view_embed.field_interval
+    - field.field.paragraph.view_embed.field_intro
+    - field.field.paragraph.view_embed.field_link
+    - paragraphs.paragraphs_type.view_embed
+id: paragraph.view_embed.default
+targetEntityType: paragraph
+bundle: view_embed
+mode: default
+content:
+  field_category:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_display:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_heading:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_interval:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_intro:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_link:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden: {  }

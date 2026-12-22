@@ -1,0 +1,33 @@
+uuid: e59f60c9-1cc3-4291-abff-fb048b32e8a6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.section_heading.field_heading
+    - field.field.paragraph.section_heading.field_intro
+    - field.field.paragraph.section_heading.field_link
+    - paragraphs.paragraphs_type.section_heading
+id: paragraph.section_heading.default
+targetEntityType: paragraph
+bundle: section_heading
+mode: default
+content:
+  field_heading:
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_intro:
+    type: string_textarea
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_link:
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

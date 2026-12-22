@@ -1,0 +1,24 @@
+uuid: eb7a57b2-adb7-40f2-8b67-17827bfd65f4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_image
+    - media.type.image
+    - paragraphs.paragraphs_type.appointment
+id: paragraph.appointment.field_image
+field_name: field_image
+entity_type: paragraph
+bundle: appointment
+label: Image
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+field_type: entity_reference

@@ -1,0 +1,39 @@
+uuid: 1dc3ce08-1005-4d91-80b4-4ad8a0e69767
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.hero_slide.field_copy
+    - field.field.paragraph.hero_slide.field_heading
+    - field.field.paragraph.hero_slide.field_image
+    - field.field.paragraph.hero_slide.field_link
+    - paragraphs.paragraphs_type.hero_slide
+id: paragraph.hero_slide.default
+targetEntityType: paragraph
+bundle: hero_slide
+mode: default
+content:
+  field_copy:
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_heading:
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_image:
+    type: media_library_widget
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_link:
+    weight: 5
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

@@ -1,0 +1,19 @@
+uuid: b6aa09ae-8592-4155-89b1-17fbf49ec4e1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.message_spotlight
+id: paragraph.message_spotlight.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: message_spotlight
+label: Heading
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,10 @@
+uuid: 635b6a31-5033-4157-998a-8ea760c79be7
+langcode: en
+status: true
+dependencies: {  }
+id: message_spotlight
+label: 'Message spotlight'
+icon_uuid: null
+icon_default: null
+description: null
+behavior_plugins: {  }

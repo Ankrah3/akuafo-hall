@@ -1,0 +1,21 @@
+uuid: 8ca6e8dd-89bf-4b07-a55a-548598148910
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_profile_link
+    - paragraphs.paragraphs_type.appointment
+id: paragraph.appointment.field_profile_link
+field_name: field_profile_link
+entity_type: paragraph
+bundle: appointment
+label: 'Profile link'
+description: 'Enable only for a published public biography or historical profile.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,19 @@
+uuid: 6c853bbd-c0e2-4393-b7ed-8add37f48edf
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - text
+id: paragraph.field_welcome
+field_name: field_welcome
+entity_type: paragraph
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

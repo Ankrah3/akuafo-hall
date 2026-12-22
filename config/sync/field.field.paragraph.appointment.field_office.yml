@@ -1,0 +1,24 @@
+uuid: 4e6c7d3c-2eb7-4385-965a-bc01c6cc2f37
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_office
+    - node.type.office
+    - paragraphs.paragraphs_type.appointment
+id: paragraph.appointment.field_office
+field_name: field_office
+entity_type: paragraph
+bundle: appointment
+label: Office
+description: 'Choose the office for an Officers appointment.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      office: office
+field_type: entity_reference

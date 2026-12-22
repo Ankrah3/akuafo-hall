@@ -34,6 +34,15 @@ function hallFields(string $entity, string $bundle, string $spec): void {
         default => 'entity_reference_autocomplete',
       };
     }
+    if ($type === 'list_string') {
+      $widget = 'options_select';
+      foreach (['news:latest,all,combined','events:upcoming,all,past,combined','announcements:home,all,combined','newsletters:latest,all','facilities:home,all','people:management,council,past,jcr','offices:all','faqs:all','downloads:all'] as $list) {
+        [$view, $modes] = explode(':', $list);
+        foreach (explode(',', $modes) as $mode) {
+          $storage['allowed_values'][$view . '_' . $mode] = ucfirst($view) . ' — ' . $mode;
+        }
+      }
+    }
     if ($type === 'link') {
       $settings = ['link_type' => 17, 'title' => 1];
     }

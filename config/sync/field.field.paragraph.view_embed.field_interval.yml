@@ -1,0 +1,23 @@
+uuid: b2cbefae-7ef9-499b-a58f-371d0d5928ea
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_interval
+    - paragraphs.paragraphs_type.view_embed
+id: paragraph.view_embed.field_interval
+field_name: field_interval
+entity_type: paragraph
+bundle: view_embed
+label: Interval
+description: 'Time between slides in milliseconds.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

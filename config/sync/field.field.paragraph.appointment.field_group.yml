@@ -1,0 +1,24 @@
+uuid: cf4d3a22-4459-4d79-a95d-c05333881e05
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_group
+    - paragraphs.paragraphs_type.appointment
+    - taxonomy.vocabulary.person_group
+id: paragraph.appointment.field_group
+field_name: field_group
+entity_type: paragraph
+bundle: appointment
+label: Group
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      person_group: person_group
+field_type: entity_reference

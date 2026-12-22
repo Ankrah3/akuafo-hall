@@ -1,0 +1,21 @@
+uuid: 11bc90c5-3494-49c1-ad32-ee9ac41d6b99
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_display
+    - paragraphs.paragraphs_type.view_embed
+  module:
+    - options
+id: paragraph.view_embed.field_display
+field_name: field_display
+entity_type: paragraph
+bundle: view_embed
+label: Display
+description: 'Choose a live list. Empty lists are hidden.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

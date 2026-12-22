@@ -1,0 +1,33 @@
+uuid: e7e1e1fb-550c-43d8-a359-02826a638149
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.cta_banner.field_copy
+    - field.field.paragraph.cta_banner.field_heading
+    - field.field.paragraph.cta_banner.field_link
+    - paragraphs.paragraphs_type.cta_banner
+id: paragraph.cta_banner.default
+targetEntityType: paragraph
+bundle: cta_banner
+mode: default
+content:
+  field_copy:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_heading:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_link:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

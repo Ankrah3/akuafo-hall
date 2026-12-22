@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - field.field.node.person.field_appointments
     - field.field.node.person.field_bio
     - field.field.node.person.field_image
     - field.field.node.person.field_needs_review
@@ -11,7 +12,9 @@ dependencies:
     - node.type.person
   module:
     - field_group
+    - media_library
     - path
+    - text
 third_party_settings:
   field_group:
     group_listing:
@@ -38,27 +41,43 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  field_appointments:
+    type: paragraphs
+    weight: 5
+    region: content
+    settings:
+      edit_mode: closed
+      add_mode: dropdown
+    third_party_settings: {  }
   field_bio:
+    type: text_textarea
     weight: 4
     region: content
-    settings: {  }
+    settings:
+      rows: 5
+      placeholder: ''
     third_party_settings: {  }
   field_image:
     type: media_library_widget
     weight: 2
     region: content
-    settings: {  }
+    settings:
+      media_types: {  }
     third_party_settings: {  }
   field_needs_review:
+    type: boolean_checkbox
     weight: 6
     region: content
-    settings: {  }
+    settings:
+      display_label: true
     third_party_settings: {  }
   field_summary:
     type: string_textarea
     weight: 3
     region: content
-    settings: {  }
+    settings:
+      rows: 5
+      placeholder: ''
     third_party_settings: {  }
   path:
     type: path

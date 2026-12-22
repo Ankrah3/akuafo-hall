@@ -1,0 +1,23 @@
+uuid: f6be0aae-2e62-42db-aeeb-38e05c83bc2f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_start_year
+    - paragraphs.paragraphs_type.appointment
+id: paragraph.appointment.field_start_year
+field_name: field_start_year
+entity_type: paragraph
+bundle: appointment
+label: 'Start year'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

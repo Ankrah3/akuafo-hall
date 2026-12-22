@@ -1,0 +1,32 @@
+uuid: 0b65aa22-5983-46a4-899b-496a7fb04c58
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.rich_text.field_copy
+    - field.field.paragraph.rich_text.field_heading
+    - field.field.paragraph.rich_text.field_subheading
+    - paragraphs.paragraphs_type.rich_text
+id: paragraph.rich_text.default
+targetEntityType: paragraph
+bundle: rich_text
+mode: default
+content:
+  field_copy:
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_heading:
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_subheading:
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

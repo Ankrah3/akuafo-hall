@@ -1,0 +1,26 @@
+uuid: 987c3b51-6e4d-4df2-82ec-f0466d2261ef
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.hero_slider.field_interval
+    - field.field.paragraph.hero_slider.field_slides
+    - paragraphs.paragraphs_type.hero_slider
+id: paragraph.hero_slider.default
+targetEntityType: paragraph
+bundle: hero_slider
+mode: default
+content:
+  field_interval:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_slides:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

@@ -1,0 +1,10 @@
+uuid: a1c1089e-716a-4cec-846e-bad32c5c2826
+langcode: en
+status: true
+dependencies: {  }
+id: cta_banner
+label: 'Cta banner'
+icon_uuid: null
+icon_default: null
+description: null
+behavior_plugins: {  }

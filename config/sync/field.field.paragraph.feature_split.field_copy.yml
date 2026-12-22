@@ -1,0 +1,22 @@
+uuid: bb58402b-4b80-47e9-a5d9-01b093b2ba33
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_copy
+    - paragraphs.paragraphs_type.feature_split
+  module:
+    - text
+id: paragraph.feature_split.field_copy
+field_name: field_copy
+entity_type: paragraph
+bundle: feature_split
+label: Copy
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

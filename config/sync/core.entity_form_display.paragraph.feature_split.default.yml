@@ -1,0 +1,51 @@
+uuid: cc64e43a-371a-4d24-96e9-18b7785ff667
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.feature_split.field_badge
+    - field.field.paragraph.feature_split.field_copy
+    - field.field.paragraph.feature_split.field_heading
+    - field.field.paragraph.feature_split.field_image
+    - field.field.paragraph.feature_split.field_image_left
+    - field.field.paragraph.feature_split.field_link
+    - paragraphs.paragraphs_type.feature_split
+id: paragraph.feature_split.default
+targetEntityType: paragraph
+bundle: feature_split
+mode: default
+content:
+  field_badge:
+    weight: 6
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_copy:
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_heading:
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_image:
+    type: media_library_widget
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_image_left:
+    weight: 5
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_link:
+    weight: 7
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

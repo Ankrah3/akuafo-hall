@@ -1,0 +1,23 @@
+uuid: 06e3dcf2-ea67-4dee-a263-bbeb8d5125ca
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_weight
+    - paragraphs.paragraphs_type.appointment
+id: paragraph.appointment.field_weight
+field_name: field_weight
+entity_type: paragraph
+bundle: appointment
+label: Weight
+description: 'Lower numbers appear first.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

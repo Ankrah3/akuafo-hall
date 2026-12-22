@@ -1,0 +1,10 @@
+uuid: bfdff14a-70e2-4150-956c-096d4b61edb9
+langcode: en
+status: true
+dependencies: {  }
+id: figure
+label: Figure
+icon_uuid: null
+icon_default: null
+description: null
+behavior_plugins: {  }

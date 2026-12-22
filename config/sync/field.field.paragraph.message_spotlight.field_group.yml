@@ -1,0 +1,24 @@
+uuid: 935e82ad-3093-4e84-ac94-fedb89f3efd9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_group
+    - paragraphs.paragraphs_type.message_spotlight
+    - taxonomy.vocabulary.person_group
+id: paragraph.message_spotlight.field_group
+field_name: field_group
+entity_type: paragraph
+bundle: message_spotlight
+label: Group
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      person_group: person_group
+field_type: entity_reference

@@ -15,3 +15,7 @@ Created six vocabularies. Only roster groups and Common questions had source ter
 ## Phase 2.3: define ten node types and editorial displays
 
 Configured form groups, review fields, Media references, view modes and the existing editor role. Paragraph references follow in step 4.
+
+## Phase 2.4: add sections and contextual appointments
+
+Defined twelve paragraph types and restricted landing page sections, slides and appointment widgets. Next, shared blocks.

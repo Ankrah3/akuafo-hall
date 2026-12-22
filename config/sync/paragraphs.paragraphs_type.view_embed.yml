@@ -1,0 +1,10 @@
+uuid: a3b95a70-9001-45f4-9823-75fcf9f0d65a
+langcode: en
+status: true
+dependencies: {  }
+id: view_embed
+label: 'View embed'
+icon_uuid: null
+icon_default: null
+description: null
+behavior_plugins: {  }

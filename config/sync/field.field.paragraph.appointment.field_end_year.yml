@@ -1,0 +1,23 @@
+uuid: 833b1e1c-91d9-4dce-b4e8-4c6c8f616327
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_end_year
+    - paragraphs.paragraphs_type.appointment
+id: paragraph.appointment.field_end_year
+field_name: field_end_year
+entity_type: paragraph
+bundle: appointment
+label: 'End year'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

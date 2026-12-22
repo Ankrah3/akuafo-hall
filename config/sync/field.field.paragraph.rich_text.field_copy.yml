@@ -1,0 +1,22 @@
+uuid: 5f41ff00-400d-4cc0-896c-6d79acba6249
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_copy
+    - paragraphs.paragraphs_type.rich_text
+  module:
+    - text
+id: paragraph.rich_text.field_copy
+field_name: field_copy
+entity_type: paragraph
+bundle: rich_text
+label: Copy
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

@@ -1,0 +1,10 @@
+uuid: 9acefdcb-3994-4738-af14-b6f30e259db7
+langcode: en
+status: true
+dependencies: {  }
+id: section_heading
+label: 'Section heading'
+icon_uuid: null
+icon_default: null
+description: null
+behavior_plugins: {  }

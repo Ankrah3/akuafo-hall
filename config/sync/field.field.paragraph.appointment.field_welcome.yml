@@ -1,0 +1,22 @@
+uuid: 32c79e4f-279b-4b46-8a77-ffa73d46d60d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_welcome
+    - paragraphs.paragraphs_type.appointment
+  module:
+    - text
+id: paragraph.appointment.field_welcome
+field_name: field_welcome
+entity_type: paragraph
+bundle: appointment
+label: Welcome
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

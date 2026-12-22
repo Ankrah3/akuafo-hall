@@ -1,0 +1,19 @@
+uuid: f52616d1-0238-468b-b445-4796e97d556e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_badge
+    - paragraphs.paragraphs_type.feature_split
+id: paragraph.feature_split.field_badge
+field_name: field_badge
+entity_type: paragraph
+bundle: feature_split
+label: Badge
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.node.landing_page.field_needs_review
+    - field.field.node.landing_page.field_sections
     - field.field.node.landing_page.field_source_key
     - field.field.node.landing_page.field_summary
     - node.type.landing_page
@@ -14,7 +15,14 @@ targetEntityType: node
 bundle: landing_page
 mode: default
 content:
+  field_sections:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
   field_summary:
+    type: basic_string
     label: hidden
     settings: {  }
     third_party_settings: {  }

@@ -1,0 +1,19 @@
+uuid: 1cb2fb5a-df16-40b8-9773-c08098afbd4b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_role
+    - paragraphs.paragraphs_type.appointment
+id: paragraph.appointment.field_role
+field_name: field_role
+entity_type: paragraph
+bundle: appointment
+label: Role
+description: 'Use the role exactly as it should appear on this roster.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string
