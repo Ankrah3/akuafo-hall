@@ -1,0 +1,19 @@
+uuid: 4424a510-5545-4055-9cff-e2190dea3881
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_key
+    - node.type.news
+id: node.news.field_source_key
+field_name: field_source_key
+entity_type: node
+bundle: news
+label: 'Source key'
+description: 'Managed by the mirror importer.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,21 @@
+uuid: 213325fa-59aa-43ba-b7ef-66e28eee5e20
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_expiry
+    - node.type.announcement
+  module:
+    - datetime
+id: node.announcement.field_expiry
+field_name: field_expiry
+entity_type: node
+bundle: announcement
+label: Expiry
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

@@ -1,0 +1,19 @@
+uuid: b3c25b61-48df-426c-ba77-8f957d4ab48d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_key
+    - node.type.office
+id: node.office.field_source_key
+field_name: field_source_key
+entity_type: node
+bundle: office
+label: 'Source key'
+description: 'Managed by the mirror importer.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

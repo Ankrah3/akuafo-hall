@@ -1,0 +1,54 @@
+uuid: 8030eced-dec1-4d0e-8af9-45858177ca69
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.card
+    - field.field.node.facility.field_copy
+    - field.field.node.facility.field_facility_type
+    - field.field.node.facility.field_image
+    - field.field.node.facility.field_needs_review
+    - field.field.node.facility.field_source_key
+    - field.field.node.facility.field_summary
+    - field.field.node.facility.field_weight
+    - node.type.facility
+  module:
+    - user
+id: node.facility.card
+targetEntityType: node
+bundle: facility
+mode: card
+content:
+  field_copy:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_facility_type:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_image:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_summary:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_needs_review: true
+  field_source_key: true
+  field_weight: true

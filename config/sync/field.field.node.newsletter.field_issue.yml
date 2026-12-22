@@ -1,0 +1,21 @@
+uuid: 6b7b3f66-d467-47d8-a314-48e201293d71
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_issue
+    - node.type.newsletter
+  module:
+    - datetime
+id: node.newsletter.field_issue
+field_name: field_issue
+entity_type: node
+bundle: newsletter
+label: Issue
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

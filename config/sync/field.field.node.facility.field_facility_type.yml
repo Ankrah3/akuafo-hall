@@ -1,0 +1,24 @@
+uuid: b8dc62c7-aa62-41a6-b18a-fa74dabef3d5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_facility_type
+    - node.type.facility
+    - taxonomy.vocabulary.facility_type
+id: node.facility.field_facility_type
+field_name: field_facility_type
+entity_type: node
+bundle: facility
+label: 'Facility type'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      facility_type: facility_type
+field_type: entity_reference

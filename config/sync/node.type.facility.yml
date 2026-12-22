@@ -1,0 +1,11 @@
+uuid: 5a2c8019-3bb4-452a-980a-b7582876e54d
+langcode: en
+status: true
+dependencies: {  }
+name: Facility
+type: facility
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

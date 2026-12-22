@@ -1,0 +1,21 @@
+uuid: 23d700b3-a397-4515-a3ed-dbfd9d06f7c4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_end
+    - node.type.event
+  module:
+    - datetime
+id: node.event.field_end
+field_name: field_end
+entity_type: node
+bundle: event
+label: End
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

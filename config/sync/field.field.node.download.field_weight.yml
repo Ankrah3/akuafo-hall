@@ -1,0 +1,23 @@
+uuid: 65941cd8-576b-4787-abb4-d59e9abb5973
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_weight
+    - node.type.download
+id: node.download.field_weight
+field_name: field_weight
+entity_type: node
+bundle: download
+label: Weight
+description: 'Lower numbers appear first.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

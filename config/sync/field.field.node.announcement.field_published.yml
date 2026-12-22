@@ -1,0 +1,21 @@
+uuid: 8946525e-100e-4a9a-9a7b-6be402072943
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_published
+    - node.type.announcement
+  module:
+    - datetime
+id: node.announcement.field_published
+field_name: field_published
+entity_type: node
+bundle: announcement
+label: Published
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

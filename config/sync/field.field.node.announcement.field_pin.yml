@@ -1,0 +1,21 @@
+uuid: 914d7f35-3e1c-48c7-a4a6-aa4f694405dd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_pin
+    - node.type.announcement
+id: node.announcement.field_pin
+field_name: field_pin
+entity_type: node
+bundle: announcement
+label: Pin
+description: 'Show in the homepage carousel during the display period.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,54 @@
+uuid: e3fb5901-d531-4a62-a7ef-06b8e0e97da0
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.full
+    - field.field.node.download.field_category
+    - field.field.node.download.field_document
+    - field.field.node.download.field_needs_review
+    - field.field.node.download.field_source_key
+    - field.field.node.download.field_summary
+    - field.field.node.download.field_updated
+    - field.field.node.download.field_weight
+    - node.type.download
+  module:
+    - user
+id: node.download.full
+targetEntityType: node
+bundle: download
+mode: full
+content:
+  field_category:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_document:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_summary:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_updated:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_needs_review: true
+  field_source_key: true
+  field_weight: true

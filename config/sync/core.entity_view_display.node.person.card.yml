@@ -1,0 +1,45 @@
+uuid: c2ea012a-68f6-490c-adb7-0c94476a1470
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.card
+    - field.field.node.person.field_bio
+    - field.field.node.person.field_image
+    - field.field.node.person.field_needs_review
+    - field.field.node.person.field_source_key
+    - field.field.node.person.field_summary
+    - node.type.person
+  module:
+    - user
+id: node.person.card
+targetEntityType: node
+bundle: person
+mode: card
+content:
+  field_bio:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_image:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_summary:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_needs_review: true
+  field_source_key: true

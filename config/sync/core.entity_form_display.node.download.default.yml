@@ -1,0 +1,129 @@
+uuid: e24b5146-b005-4677-979c-080638c0ddab
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.download.field_category
+    - field.field.node.download.field_document
+    - field.field.node.download.field_needs_review
+    - field.field.node.download.field_source_key
+    - field.field.node.download.field_summary
+    - field.field.node.download.field_updated
+    - field.field.node.download.field_weight
+    - node.type.download
+  module:
+    - field_group
+    - path
+third_party_settings:
+  field_group:
+    group_listing:
+      children:
+        - field_category
+        - field_weight
+        - field_needs_review
+      label: 'Listing and review'
+      region: content
+      parent_name: ''
+      weight: 30
+      format_type: details
+      format_settings:
+        classes: ''
+        id: ''
+        open: false
+        required_fields: true
+id: node.download.default
+targetEntityType: node
+bundle: download
+mode: default
+content:
+  created:
+    type: datetime_timestamp
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_category:
+    type: options_select
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_document:
+    type: media_library_widget
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_needs_review:
+    weight: 8
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_summary:
+    type: string_textarea
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_updated:
+    weight: 5
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_weight:
+    weight: 6
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 30
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  promote:
+    type: boolean_checkbox
+    weight: 15
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 120
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  sticky:
+    type: boolean_checkbox
+    weight: 16
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  uid:
+    type: entity_reference_autocomplete
+    weight: 5
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  url_redirects:
+    weight: 50
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  field_source_key: true

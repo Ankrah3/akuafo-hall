@@ -1,0 +1,128 @@
+uuid: d5b91e9d-afd8-4fd4-99ce-5492eb124aba
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.office.field_banner
+    - field.field.node.office.field_image
+    - field.field.node.office.field_needs_review
+    - field.field.node.office.field_responsibilities
+    - field.field.node.office.field_source_key
+    - field.field.node.office.field_summary
+    - field.field.node.office.field_weight
+    - node.type.office
+  module:
+    - field_group
+    - path
+third_party_settings:
+  field_group:
+    group_listing:
+      children:
+        - field_weight
+        - field_needs_review
+      label: 'Listing and review'
+      region: content
+      parent_name: ''
+      weight: 30
+      format_type: details
+      format_settings:
+        classes: ''
+        id: ''
+        open: false
+        required_fields: true
+id: node.office.default
+targetEntityType: node
+bundle: office
+mode: default
+content:
+  created:
+    type: datetime_timestamp
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_banner:
+    type: media_library_widget
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_image:
+    type: media_library_widget
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_needs_review:
+    weight: 8
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_responsibilities:
+    weight: 5
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_summary:
+    type: string_textarea
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_weight:
+    weight: 6
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 30
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  promote:
+    type: boolean_checkbox
+    weight: 15
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 120
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  sticky:
+    type: boolean_checkbox
+    weight: 16
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  uid:
+    type: entity_reference_autocomplete
+    weight: 5
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  url_redirects:
+    weight: 50
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  field_source_key: true

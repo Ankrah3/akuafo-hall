@@ -1,0 +1,11 @@
+uuid: 04b66732-21b1-4363-9acb-fbd8e698bf74
+langcode: en
+status: true
+dependencies: {  }
+name: Announcement
+type: announcement
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

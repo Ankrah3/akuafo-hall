@@ -1,0 +1,21 @@
+uuid: a7ce69fa-95e3-4bd3-90a7-14a577c7b416
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_display_start
+    - node.type.announcement
+  module:
+    - datetime
+id: node.announcement.field_display_start
+field_name: field_display_start
+entity_type: node
+bundle: announcement
+label: 'Display start'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

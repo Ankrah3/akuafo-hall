@@ -1,0 +1,39 @@
+uuid: f5b80497-be1c-45a3-8b92-51d3c6eda9f7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.faq.field_answer
+    - field.field.node.faq.field_category
+    - field.field.node.faq.field_needs_review
+    - field.field.node.faq.field_source_key
+    - field.field.node.faq.field_weight
+    - node.type.faq
+  module:
+    - user
+id: node.faq.default
+targetEntityType: node
+bundle: faq
+mode: default
+content:
+  field_answer:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_category:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_needs_review: true
+  field_source_key: true
+  field_weight: true

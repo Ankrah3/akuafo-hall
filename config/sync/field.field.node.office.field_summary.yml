@@ -1,0 +1,19 @@
+uuid: 806a48c4-4694-4b2c-b7f3-8a184b41f372
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_summary
+    - node.type.office
+id: node.office.field_summary
+field_name: field_summary
+entity_type: node
+bundle: office
+label: Summary
+description: 'Short introduction for cards and listings.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

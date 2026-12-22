@@ -1,0 +1,11 @@
+uuid: 86ab6f52-aecd-4ba7-aa81-2140e8c085e4
+langcode: en
+status: true
+dependencies: {  }
+name: Newsletter
+type: newsletter
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

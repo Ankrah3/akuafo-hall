@@ -4,6 +4,8 @@ status: true
 dependencies:
   config:
     - field.field.media.image.field_media_image
+    - field.field.media.image.field_needs_review
+    - field.field.media.image.field_source_key
     - image.style.thumbnail
     - media.type.image
   module:
@@ -30,6 +32,11 @@ content:
       progress_indicator: throbber
       preview_image_style: thumbnail
     third_party_settings: {  }
+  field_needs_review:
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   path:
     type: path
     weight: 30
@@ -54,4 +61,5 @@ content:
       placeholder: ''
     third_party_settings: {  }
 hidden:
+  field_source_key: true
   name: true

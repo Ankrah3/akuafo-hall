@@ -1,0 +1,53 @@
+uuid: d47fc358-8ed9-42e4-be6c-e2c56ff8582d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.facility.field_copy
+    - field.field.node.facility.field_facility_type
+    - field.field.node.facility.field_image
+    - field.field.node.facility.field_needs_review
+    - field.field.node.facility.field_source_key
+    - field.field.node.facility.field_summary
+    - field.field.node.facility.field_weight
+    - node.type.facility
+  module:
+    - user
+id: node.facility.default
+targetEntityType: node
+bundle: facility
+mode: default
+content:
+  field_copy:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_facility_type:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_image:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_summary:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_needs_review: true
+  field_source_key: true
+  field_weight: true

@@ -1,0 +1,22 @@
+uuid: f43188a6-f550-4fef-ae0d-979abd01abd7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_answer
+    - node.type.faq
+  module:
+    - text
+id: node.faq.field_answer
+field_name: field_answer
+entity_type: node
+bundle: faq
+label: Answer
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

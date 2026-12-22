@@ -1,0 +1,11 @@
+uuid: 216900e5-52b6-4e91-9dca-8adc3b160a27
+langcode: en
+status: true
+dependencies: {  }
+name: FAQ
+type: faq
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

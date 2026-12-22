@@ -1,0 +1,22 @@
+uuid: 6bbdfe68-edc2-4001-91ed-23d1924bc5d4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_responsibilities
+    - node.type.office
+  module:
+    - text
+id: node.office.field_responsibilities
+field_name: field_responsibilities
+entity_type: node
+bundle: office
+label: Responsibilities
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

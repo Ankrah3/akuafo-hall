@@ -1,0 +1,11 @@
+uuid: 8b6848c8-f340-429e-91bf-9b7ce77ae9e0
+langcode: en
+status: true
+dependencies: {  }
+name: News
+type: news
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

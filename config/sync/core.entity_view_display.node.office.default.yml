@@ -1,0 +1,53 @@
+uuid: 3cbfb625-8e59-482d-8e04-a8b497397d81
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.office.field_banner
+    - field.field.node.office.field_image
+    - field.field.node.office.field_needs_review
+    - field.field.node.office.field_responsibilities
+    - field.field.node.office.field_source_key
+    - field.field.node.office.field_summary
+    - field.field.node.office.field_weight
+    - node.type.office
+  module:
+    - user
+id: node.office.default
+targetEntityType: node
+bundle: office
+mode: default
+content:
+  field_banner:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_image:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_responsibilities:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_summary:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_needs_review: true
+  field_source_key: true
+  field_weight: true

@@ -11,3 +11,7 @@ Installed dependencies and verified image and document types. Composer reported 
 ## Phase 2.2: create vocabularies and seed roster groups
 
 Created six vocabularies. Only roster groups and Common questions had source terms. Next, content types and displays.
+
+## Phase 2.3: define ten node types and editorial displays
+
+Configured form groups, review fields, Media references, view modes and the existing editor role. Paragraph references follow in step 4.

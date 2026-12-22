@@ -1,0 +1,23 @@
+uuid: 7fccc0c9-abd9-427a-8b86-c714fad93ae5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_weight
+    - node.type.faq
+id: node.faq.field_weight
+field_name: field_weight
+entity_type: node
+bundle: faq
+label: Weight
+description: 'Lower numbers appear first.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

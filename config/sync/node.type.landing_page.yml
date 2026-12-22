@@ -1,0 +1,11 @@
+uuid: 61a212ce-c145-4ce0-8923-1a045fc1c675
+langcode: en
+status: true
+dependencies: {  }
+name: 'Landing page'
+type: landing_page
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

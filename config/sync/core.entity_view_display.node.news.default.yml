@@ -1,0 +1,67 @@
+uuid: afac13ff-3e2a-4d77-a911-bd5d475e66cb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.news.field_category
+    - field.field.node.news.field_copy
+    - field.field.node.news.field_featured
+    - field.field.node.news.field_gallery
+    - field.field.node.news.field_image
+    - field.field.node.news.field_needs_review
+    - field.field.node.news.field_published
+    - field.field.node.news.field_source_key
+    - field.field.node.news.field_summary
+    - node.type.news
+  module:
+    - user
+id: node.news.default
+targetEntityType: node
+bundle: news
+mode: default
+content:
+  field_category:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_copy:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_gallery:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_image:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_published:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_summary:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_featured: true
+  field_needs_review: true
+  field_source_key: true

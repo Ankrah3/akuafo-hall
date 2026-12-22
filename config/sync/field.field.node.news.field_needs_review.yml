@@ -1,0 +1,21 @@
+uuid: 854640ed-901a-4adb-8ad7-d6157dc30198
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_needs_review
+    - node.type.news
+id: node.news.field_needs_review
+field_name: field_needs_review
+entity_type: node
+bundle: news
+label: 'Needs review'
+description: 'Flag incomplete, provisional or conflicting source material.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

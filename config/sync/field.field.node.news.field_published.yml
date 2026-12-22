@@ -1,0 +1,21 @@
+uuid: 7cb3d190-a33d-4ea6-a51a-70550eee484e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_published
+    - node.type.news
+  module:
+    - datetime
+id: node.news.field_published
+field_name: field_published
+entity_type: node
+bundle: news
+label: Published
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

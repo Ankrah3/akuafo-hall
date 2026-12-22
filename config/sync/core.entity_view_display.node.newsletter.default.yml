@@ -1,0 +1,65 @@
+uuid: 90452910-c8ff-4c23-aeb3-3f04183886f6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.newsletter.field_copy
+    - field.field.node.newsletter.field_image
+    - field.field.node.newsletter.field_issue
+    - field.field.node.newsletter.field_needs_review
+    - field.field.node.newsletter.field_pdf
+    - field.field.node.newsletter.field_series
+    - field.field.node.newsletter.field_source_key
+    - field.field.node.newsletter.field_summary
+    - node.type.newsletter
+  module:
+    - user
+id: node.newsletter.default
+targetEntityType: node
+bundle: newsletter
+mode: default
+content:
+  field_copy:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_image:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_issue:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_pdf:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_series:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_summary:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_needs_review: true
+  field_source_key: true

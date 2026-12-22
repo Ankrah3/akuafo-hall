@@ -1,0 +1,21 @@
+uuid: f6153ea5-c7ce-4b34-a468-3a200e8da3ce
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_needs_review
+    - node.type.office
+id: node.office.field_needs_review
+field_name: field_needs_review
+entity_type: node
+bundle: office
+label: 'Needs review'
+description: 'Flag incomplete, provisional or conflicting source material.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

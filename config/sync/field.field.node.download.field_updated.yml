@@ -1,0 +1,21 @@
+uuid: dc60bf5a-3fc9-47ee-8657-03f3ad46c56f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_updated
+    - node.type.download
+  module:
+    - datetime
+id: node.download.field_updated
+field_name: field_updated
+entity_type: node
+bundle: download
+label: Updated
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

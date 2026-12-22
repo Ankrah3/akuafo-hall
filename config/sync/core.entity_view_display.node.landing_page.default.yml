@@ -1,0 +1,30 @@
+uuid: c6af51a1-181f-48c1-9ce8-c0f7ea5b983b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.landing_page.field_needs_review
+    - field.field.node.landing_page.field_source_key
+    - field.field.node.landing_page.field_summary
+    - node.type.landing_page
+  module:
+    - user
+id: node.landing_page.default
+targetEntityType: node
+bundle: landing_page
+mode: default
+content:
+  field_summary:
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_needs_review: true
+  field_source_key: true

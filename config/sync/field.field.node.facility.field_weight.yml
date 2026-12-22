@@ -1,0 +1,23 @@
+uuid: 94013cf5-1601-4d30-af52-742774ea683f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_weight
+    - node.type.facility
+id: node.facility.field_weight
+field_name: field_weight
+entity_type: node
+bundle: facility
+label: Weight
+description: 'Lower numbers appear first.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

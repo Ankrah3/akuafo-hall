@@ -1,0 +1,19 @@
+uuid: 5955dda1-11c6-4f60-aad9-c92d8df2b2b9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_key
+    - node.type.faq
+id: node.faq.field_source_key
+field_name: field_source_key
+entity_type: node
+bundle: faq
+label: 'Source key'
+description: 'Managed by the mirror importer.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string
