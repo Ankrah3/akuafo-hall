@@ -181,3 +181,7 @@ Disable the two related lists and two archive link placements in Block layout. K
 ### Homepage announcements
 
 Use one reusable Homepage announcements block in hall_home_06. The block references existing Announcement nodes so its inline editor and /announcements share the same text and links. Block order and selection replace automatic pinning on the homepage. Preserve publication and display date checks. Seed the block once by UUID so subsequent imports keep editorial selection and order.
+
+### Homepage announcement background
+
+Use the theme’s existing hall green (#075b3a) behind the announcements to match the homepage buttons. Keep the white text and carousel controls.

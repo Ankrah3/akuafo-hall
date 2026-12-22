@@ -23,6 +23,7 @@ img { height: auto; }
 .leadership-page .leadership-content.container { padding-block: 24px; }
 .leadership-page .hall-list, .jcr-executives-section, .contact-info { padding-block: 40px; }
 .jcr-title { padding-top: 48px; }
+.announcement-carousel { background-color: var(--hall-green); }
 .announcement-carousel .views-element-container,
 .announcement-carousel .view-content { position: static; }
 .about-facility-grid.container, .masters-grid.container { width: 100%; }

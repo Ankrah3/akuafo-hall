@@ -220,3 +220,7 @@ Disabled the four More and View all placements and updated the placement script 
 ## Editable homepage announcements
 
 Replaced the homepage View placement with one reusable block referencing all three notices. Confirmed carousel visibility at 360 and 1280 px and the first notice at 768 px without JavaScript. Both editor roles opened the block pencil and inline notice form. Checked the archive, homepage comparison, 25 routes and simulated expiry and future dates. Configuration export and status passed. Ready for review. The starter notice text still needs owner approval.
+
+## Homepage announcement background
+
+Applied hall green and verified white text, button and carousel controls at 360, 768 and 1280 px. Drupal cache rebuild, config export and status passed. Ready for review.
