@@ -1,0 +1,30 @@
+uuid: 8772d213-84a1-4e87-9f56-7a6851d74111
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:page_hero:5231cf3b-b9de-47ed-b0c8-89bec4d81628'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_management_hall_council_01
+theme: hall
+region: banner
+weight: -30
+provider: null
+plugin: 'block_content:5231cf3b-b9de-47ed-b0c8-89bec4d81628'
+settings:
+  id: 'block_content:5231cf3b-b9de-47ed-b0c8-89bec4d81628'
+  label: Leadership
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /management/hall-council

@@ -101,3 +101,11 @@ html { scroll-padding-top: var(--drupal-displace-offset-top, 0px); }
 .story-page .hall-block:has(.story-hero) + .hall-block .story-chapter {
   margin-top: clamp(40px,8vw,110px);
 }
+.hall-block--views-block .view-hall-people,
+.hall-block--views-block .view-display-id-combined,
+.hall-block--system-main-block :is(.view-hall-facilities, .view-hall-people, .view-hall-offices, .view-hall-faqs, .view-hall-downloads) {
+  width: min(90%, 1280px);
+  margin-inline: auto;
+  padding-block: 40px;
+}
+.hall-block--views-block .hero__slides .hall-card-editor { position: static; }

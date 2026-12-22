@@ -1,0 +1,30 @@
+uuid: d9bfc004-ca17-40c4-ae7d-c309043aeda9
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:page_hero:cfa119ae-d773-4a20-8539-aba48bd74bff'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_announcements_01
+theme: hall
+region: banner
+weight: -30
+provider: null
+plugin: 'block_content:cfa119ae-d773-4a20-8539-aba48bd74bff'
+settings:
+  id: 'block_content:cfa119ae-d773-4a20-8539-aba48bd74bff'
+  label: Announcements
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /announcements

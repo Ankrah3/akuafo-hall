@@ -1,0 +1,30 @@
+uuid: 155d4589-fef0-4a56-9de3-4271cd851b56
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:feature_split:883c94b4-4b2c-41d3-a78a-07b6a58faa68'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_about_our_story_06
+theme: hall
+region: content
+weight: -25
+provider: null
+plugin: 'block_content:883c94b4-4b2c-41d3-a78a-07b6a58faa68'
+settings:
+  id: 'block_content:883c94b4-4b2c-41d3-a78a-07b6a58faa68'
+  label: 'Honouring the Past, Inspiring the Future'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /about/our-story

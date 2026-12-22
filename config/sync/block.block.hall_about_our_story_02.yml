@@ -1,0 +1,30 @@
+uuid: 1419e075-7f82-4d7e-ab4c-495ca48771e5
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:feature_split:616b9a83-2a7b-4dec-8eb4-66bd8ac5b054'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_about_our_story_02
+theme: hall
+region: content
+weight: -29
+provider: null
+plugin: 'block_content:616b9a83-2a7b-4dec-8eb4-66bd8ac5b054'
+settings:
+  id: 'block_content:616b9a83-2a7b-4dec-8eb4-66bd8ac5b054'
+  label: 'The Beginning — 1953–1956'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /about/our-story

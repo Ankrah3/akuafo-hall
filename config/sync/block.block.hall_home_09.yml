@@ -1,0 +1,32 @@
+uuid: 086afa2a-f22a-4638-8dc2-5163f175c8a4
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:section_heading:1d90ccba-b518-51a3-a117-7182017d1bce'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_home_09
+theme: hall
+region: newsletters
+weight: -22
+provider: null
+plugin: 'block_content:1d90ccba-b518-51a3-a117-7182017d1bce'
+settings:
+  id: 'block_content:1d90ccba-b518-51a3-a117-7182017d1bce'
+  label: 'Latest Newsletters'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: |-
+      /home
+      <front>

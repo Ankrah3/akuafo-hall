@@ -1,0 +1,30 @@
+uuid: 0a1d9794-42b8-4a88-a2dd-729c9f3d78d9
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:rich_text:9068e6e3-cde2-4da0-af8f-cfbab092ccc5'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_privacy_02
+theme: hall
+region: content
+weight: -29
+provider: null
+plugin: 'block_content:9068e6e3-cde2-4da0-af8f-cfbab092ccc5'
+settings:
+  id: 'block_content:9068e6e3-cde2-4da0-af8f-cfbab092ccc5'
+  label: 'Privacy notice'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /privacy

@@ -1,0 +1,32 @@
+uuid: 22ab8922-e8bb-4dc3-9e68-4d7c13d4d2e2
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:page_hero:bf0bb93a-ea14-4874-b8b9-18cc602a6ef7'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_about_facilities_01
+theme: hall
+region: banner
+weight: -30
+provider: null
+plugin: 'block_content:bf0bb93a-ea14-4874-b8b9-18cc602a6ef7'
+settings:
+  id: 'block_content:bf0bb93a-ea14-4874-b8b9-18cc602a6ef7'
+  label: Facilities
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: |-
+      /about/facilities
+      /facilities

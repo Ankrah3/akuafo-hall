@@ -1,0 +1,30 @@
+uuid: 568fca74-b7c8-45d2-a9db-da1783f2edc9
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:feature_split:3c893fc1-3499-45a9-87e8-5465ee290d09'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_about_04
+theme: hall
+region: content
+weight: -27
+provider: null
+plugin: 'block_content:3c893fc1-3499-45a9-87e8-5465ee290d09'
+settings:
+  id: 'block_content:3c893fc1-3499-45a9-87e8-5465ee290d09'
+  label: Logo
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /about

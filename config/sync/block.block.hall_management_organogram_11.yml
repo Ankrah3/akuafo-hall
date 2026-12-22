@@ -1,0 +1,30 @@
+uuid: 74b1edcc-a95f-4333-8dce-e5f4332b520d
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:rich_text:e2a7f00a-3cb9-4600-af45-6b7fe81e1d7e'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_management_organogram_11
+theme: hall
+region: content
+weight: -20
+provider: null
+plugin: 'block_content:e2a7f00a-3cb9-4600-af45-6b7fe81e1d7e'
+settings:
+  id: 'block_content:e2a7f00a-3cb9-4600-af45-6b7fe81e1d7e'
+  label: '5. Library'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /management/organogram

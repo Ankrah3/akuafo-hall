@@ -1,0 +1,31 @@
+uuid: 9951e330-2010-439d-82d3-5732e402d360
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.hall_news
+  module:
+    - system
+    - views
+  theme:
+    - hall
+id: hall_home_04
+theme: hall
+region: news
+weight: -27
+provider: null
+plugin: 'views_block:hall_news-block_1'
+settings:
+  id: 'views_block:hall_news-block_1'
+  label: hall_home_04
+  label_display: '0'
+  provider: views
+  views_label: ''
+  items_per_page: none
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: |-
+      /home
+      <front>

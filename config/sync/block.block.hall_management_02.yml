@@ -1,0 +1,30 @@
+uuid: 27bca57f-5f22-42de-b700-471723f96611
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:message_spotlight:632524f4-be6b-4852-9331-756281e3491f'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_management_02
+theme: hall
+region: content
+weight: -29
+provider: null
+plugin: 'block_content:632524f4-be6b-4852-9331-756281e3491f'
+settings:
+  id: 'block_content:632524f4-be6b-4852-9331-756281e3491f'
+  label: 'Welcome from the Hall Master'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /management

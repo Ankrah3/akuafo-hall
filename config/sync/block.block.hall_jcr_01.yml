@@ -1,0 +1,32 @@
+uuid: 349784c2-d53f-4ef9-8e47-79c0c0cde200
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:page_hero:1f4b266a-17be-4994-89ab-31dbcf520c08'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_jcr_01
+theme: hall
+region: banner
+weight: -30
+provider: null
+plugin: 'block_content:1f4b266a-17be-4994-89ab-31dbcf520c08'
+settings:
+  id: 'block_content:1f4b266a-17be-4994-89ab-31dbcf520c08'
+  label: 'Junior Common Room'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: |-
+      /jcr
+      /student-life

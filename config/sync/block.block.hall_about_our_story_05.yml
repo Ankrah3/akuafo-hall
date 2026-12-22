@@ -1,0 +1,30 @@
+uuid: 3f8576be-11ab-47d6-9620-d625de06d662
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:feature_split:e92a02f8-85ea-44cf-b86d-fa462a0d8c17'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_about_our_story_05
+theme: hall
+region: content
+weight: -26
+provider: null
+plugin: 'block_content:e92a02f8-85ea-44cf-b86d-fa462a0d8c17'
+settings:
+  id: 'block_content:e92a02f8-85ea-44cf-b86d-fa462a0d8c17'
+  label: 'Generations of Farmers'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /about/our-story

@@ -148,3 +148,7 @@ Created three weighted slide nodes referencing the original Media. Next, archive
 ## Regions 3: add native page displays and contextual filters
 
 Added page displays to all ten list Views and block_1 for primary homepage and JCR lists. Next, switch paths to native routes and placements.
+
+## Regions 4: switch 25 routes to placed blocks and Views pages
+
+All 140 requests passed after correcting automatic archive redirects. Compared all 61 saved main regions. Next, move office staff and related displays into Block layout.

@@ -1,0 +1,30 @@
+uuid: 4c133ad3-af13-4a16-a899-17153d1bbd26
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:contact_info:ab372d61-dcae-44cc-bf00-8f935a70c100'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_contact_02
+theme: hall
+region: content
+weight: -29
+provider: null
+plugin: 'block_content:ab372d61-dcae-44cc-bf00-8f935a70c100'
+settings:
+  id: 'block_content:ab372d61-dcae-44cc-bf00-8f935a70c100'
+  label: hall_contact_02
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /contact

@@ -1,0 +1,30 @@
+uuid: 3d1e6f7c-ca25-4d70-b53c-96d6e10536a8
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:callout:9b520e29-9577-4dd1-b4bf-6f5beb454375'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_about_03
+theme: hall
+region: content
+weight: -28
+provider: null
+plugin: 'block_content:9b520e29-9577-4dd1-b4bf-6f5beb454375'
+settings:
+  id: 'block_content:9b520e29-9577-4dd1-b4bf-6f5beb454375'
+  label: Motto
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /about

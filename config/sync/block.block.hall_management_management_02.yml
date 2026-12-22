@@ -1,0 +1,30 @@
+uuid: 5841a991-cb14-4428-88f4-35e492460bf7
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:rich_text:842e9e21-5def-4ab5-9301-5c18dbf31e0a'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_management_management_02
+theme: hall
+region: content
+weight: -29
+provider: null
+plugin: 'block_content:842e9e21-5def-4ab5-9301-5c18dbf31e0a'
+settings:
+  id: 'block_content:842e9e21-5def-4ab5-9301-5c18dbf31e0a'
+  label: Management
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /management/management

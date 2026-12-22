@@ -1,0 +1,31 @@
+uuid: 08829abe-f106-4ad8-ae95-c3a8c58f0e49
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.hall_newsletters
+  module:
+    - system
+    - views
+  theme:
+    - hall
+id: hall_home_10
+theme: hall
+region: newsletters
+weight: -21
+provider: null
+plugin: 'views_block:hall_newsletters-block_1'
+settings:
+  id: 'views_block:hall_newsletters-block_1'
+  label: hall_home_10
+  label_display: '0'
+  provider: views
+  views_label: ''
+  items_per_page: none
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: |-
+      /home
+      <front>

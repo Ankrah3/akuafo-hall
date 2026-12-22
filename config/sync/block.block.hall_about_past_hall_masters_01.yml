@@ -1,0 +1,30 @@
+uuid: 08e0d0d7-4999-4a09-9492-1d021411b95a
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:page_hero:94907436-7cb8-4221-85d5-366cdaf5b343'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_about_past_hall_masters_01
+theme: hall
+region: banner
+weight: -30
+provider: null
+plugin: 'block_content:94907436-7cb8-4221-85d5-366cdaf5b343'
+settings:
+  id: 'block_content:94907436-7cb8-4221-85d5-366cdaf5b343'
+  label: 'Past Hall Masters'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /about/past-hall-masters

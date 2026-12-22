@@ -1,0 +1,30 @@
+uuid: 85a46602-70ae-48a4-b406-7caf394ce15f
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:page_hero:dd05763c-a8ed-48a4-8214-db82ed1dd7ec'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_student_support_01
+theme: hall
+region: banner
+weight: -30
+provider: null
+plugin: 'block_content:dd05763c-a8ed-48a4-8214-db82ed1dd7ec'
+settings:
+  id: 'block_content:dd05763c-a8ed-48a4-8214-db82ed1dd7ec'
+  label: 'Student Support'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /student-support

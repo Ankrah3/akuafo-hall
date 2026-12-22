@@ -1,0 +1,30 @@
+uuid: f5bab88b-ddc2-474e-b780-cb8e3d4c606a
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:page_hero:ee8000a4-925d-4c5a-9ec7-95a165b4c772'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_contact_01
+theme: hall
+region: banner
+weight: -30
+provider: null
+plugin: 'block_content:ee8000a4-925d-4c5a-9ec7-95a165b4c772'
+settings:
+  id: 'block_content:ee8000a4-925d-4c5a-9ec7-95a165b4c772'
+  label: 'Contact Akuafo Hall'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /contact

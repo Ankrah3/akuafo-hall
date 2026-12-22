@@ -1,0 +1,30 @@
+uuid: abb652d1-b225-4dea-9e2f-9fdfd4a7eef2
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:page_hero:072daa70-2ab4-4b2b-8a9a-e57b6dc1ac38'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_newsletters_01
+theme: hall
+region: banner
+weight: -30
+provider: null
+plugin: 'block_content:072daa70-2ab4-4b2b-8a9a-e57b6dc1ac38'
+settings:
+  id: 'block_content:072daa70-2ab4-4b2b-8a9a-e57b6dc1ac38'
+  label: 'Akuafo Hall Newsletter'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /newsletters

@@ -1,48 +1,38 @@
 <?php
 
-use Drupal\node\Entity\Node;
-use Drupal\block_content\Entity\BlockContent;
+use Drupal\block\Entity\Block;
+use Drupal\views\Entity\View;
 
 $data = json_decode(file_get_contents(__DIR__ . '/../docs/import-data/content.json'), TRUE, flags: JSON_THROW_ON_ERROR);
-foreach (['layout_builder','layout_discovery'] as $module) {
-  if (Drupal::moduleHandler()->moduleExists($module)) {
-    throw new RuntimeException($module);
+$ids = [];
+if (Drupal::moduleHandler()->moduleExists('layout_builder')) {
+  throw new RuntimeException('Unexpected Layout Builder installation');
+}
+foreach ($data['pages'] as $path => $page) {
+  if (isset($page['view'])) {
+    [$view, $display] = explode('.', $page['view']);
+    if (View::load($view)->get('display')[$display]['display_options']['path'] !== ltrim($path, '/')) {
+      throw new RuntimeException("Missing page $path");
+    }
+  }
+  foreach ($page['blocks'] as $spec) {
+    $block = Block::load($spec['placement']);
+    $plugin = $spec['type'] === 'view' ? 'views_block:' . $spec['key'] : 'block_content:' . $spec['uuid'];
+    if (!$block || !$block->status() || $block->getRegion() !== $spec['region']
+      || $block->getPluginId() !== $plugin || !Drupal::service('plugin.manager.block')->hasDefinition($plugin)
+      || !in_array($path, explode("\n", $block->getVisibility()['request_path']['pages']))) {
+      throw new RuntimeException("Check placement " . $spec['placement']);
+    }
+    if (isset($spec['uuid'])) {
+      $entity = Drupal::service('entity.repository')->loadEntityByUuid('block_content', $spec['uuid']);
+      if (!$entity || !$entity->isPublished() || $entity->bundle() !== $spec['type']) {
+        throw new RuntimeException("Check block " . $spec['key']);
+      }
+      $ids[$spec['key']] = $entity->id();
+    }
   }
 }
-$pages = $ids = [];
-foreach ($data['items'] as $key => $record) {
-  if (!isset($record['blocks'])) {
-    continue;
-  }
-  $matches = Drupal::entityTypeManager()->getStorage('node')->loadByProperties(['field_source_key' => "hall:$key"]);
-  $node = reset($matches);
-  $blocks = $node->field_blocks->referencedEntities();
-  if (count($blocks) !== count($record['blocks']) || ($node->hasField('field_sections') && !$node->field_sections->isEmpty())) {
-    throw new RuntimeException("Wrong sections for $key");
-  }
-  foreach ($record['blocks'] as $i => $spec) {
-    $block = $blocks[$i];
-    $source = $spec['key'];
-    if ($block->bundle() !== $spec['type'] || !$block->isReusable() || !$block->isPublished()
-      || ($ids[$source] ?? $block->id()) != $block->id()
-      || (isset($spec['uuid']) ? $block->uuid() !== $spec['uuid'] : $block->field_source_key->value !== $source)) {
-      throw new RuntimeException("Check $source");
-    }
-    if ($block->bundle() === 'listing') {
-      [$view,$mode] = explode('_', $block->field_display->value, 2);
-      if (!Drupal::service('plugin.manager.block')->hasDefinition("views_block:hall_$view-$mode")) {
-        throw new RuntimeException("Missing display $source");
-      }
-    }
-    if ($block->bundle() === 'hero_slider') {
-      foreach ($block->field_slides->referencedEntities() as $slide) {
-        if ($slide->getParentEntity()?->uuid() !== $block->uuid()) {
-          throw new RuntimeException("Check slide parent " . $slide->id());
-        }
-      }
-    }
-    $ids[$source] = $block->id();
-  }
-  $pages[$key] = count($blocks);
+if (Drupal::entityQuery('node')->accessCheck(FALSE)->condition('type', 'landing_page')->condition('status', 1)->count()->execute()) {
+  throw new RuntimeException('Published landing pages remain');
 }
-print count($pages) . " pages, " . array_sum($pages) . " placements, " . count($ids) . " reusable blocks. ID signature " . hash('sha256', json_encode($ids)) . PHP_EOL;
+print count($data['pages']) . ' routes checked, ' . count($ids) . ' unique page blocks. ID signature ' . hash('sha256', json_encode($ids)) . PHP_EOL;

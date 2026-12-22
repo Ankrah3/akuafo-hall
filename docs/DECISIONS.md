@@ -113,3 +113,7 @@ Use homepage_slide with photo, optional heading, copy, link and weight. Keep the
 ### Regions 3: add native page displays and contextual filters
 
 Use the public GRASAG block_1 and page_1 convention within the established hall_ namespace. Keep existing sort, access, roster and date rules. People has additional pages for Council and past Masters.
+
+### Regions 4: switch 25 routes to placed blocks and Views pages
+
+Archive superseded nodes as unpublished revisions to avoid losing editorial history. No landing nodes are imported on clean installs. Real Views page displays render through the Main content block. Other pages use empty routes with path-scoped placements. Reuse the same UUID on shared placements.

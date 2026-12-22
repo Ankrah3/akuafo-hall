@@ -1,0 +1,30 @@
+uuid: 5c2e8369-1262-4762-b00a-ead4ee911840
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:rich_text:e20ae528-6b67-4427-9271-6e0681c218b2'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_management_offices_02
+theme: hall
+region: content
+weight: -29
+provider: null
+plugin: 'block_content:e20ae528-6b67-4427-9271-6e0681c218b2'
+settings:
+  id: 'block_content:e20ae528-6b67-4427-9271-6e0681c218b2'
+  label: Offices
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /management/offices

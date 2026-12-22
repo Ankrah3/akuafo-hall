@@ -1,0 +1,32 @@
+uuid: 842ebd2f-2107-45a6-9294-48457a8bccf1
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:message_spotlight:4a99690c-6901-4e4c-923f-08758ffc7de8'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_jcr_02
+theme: hall
+region: content
+weight: -29
+provider: null
+plugin: 'block_content:4a99690c-6901-4e4c-923f-08758ffc7de8'
+settings:
+  id: 'block_content:4a99690c-6901-4e4c-923f-08758ffc7de8'
+  label: 'Welcome from the JCR President'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: |-
+      /jcr
+      /student-life

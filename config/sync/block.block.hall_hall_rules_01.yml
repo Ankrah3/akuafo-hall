@@ -1,0 +1,30 @@
+uuid: 5f8b36a9-c609-411e-b7d2-33ef28ee12c9
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:page_hero:dececeb9-88df-4ee3-ac18-b660e7261bda'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_hall_rules_01
+theme: hall
+region: banner
+weight: -30
+provider: null
+plugin: 'block_content:dececeb9-88df-4ee3-ac18-b660e7261bda'
+settings:
+  id: 'block_content:dececeb9-88df-4ee3-ac18-b660e7261bda'
+  label: 'Hall Rules'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /hall-rules

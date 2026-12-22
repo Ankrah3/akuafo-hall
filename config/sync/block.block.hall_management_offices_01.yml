@@ -1,0 +1,30 @@
+uuid: b632ba60-7fac-4af4-8ea5-d525e2d4cf74
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:page_hero:5231cf3b-b9de-47ed-b0c8-89bec4d81628'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_management_offices_01
+theme: hall
+region: banner
+weight: -30
+provider: null
+plugin: 'block_content:5231cf3b-b9de-47ed-b0c8-89bec4d81628'
+settings:
+  id: 'block_content:5231cf3b-b9de-47ed-b0c8-89bec4d81628'
+  label: Leadership
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /management/offices

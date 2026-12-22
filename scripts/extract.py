@@ -272,6 +272,47 @@ lines = ["# Owner review","", "Rows with person source keys identify cards witho
 for row in review:
     lines.append("| "+" | ".join(x.replace("|","&#124;") for x in row)+" |")
 Path("docs/NEEDS-REVIEW.md").write_text("\n".join(lines)+"\n")
+# Public pages are routes and placements. Keep the library UUIDs stable across installs.
+from uuid import uuid5, NAMESPACE_URL
+uuids = json.loads((out/'block-uuids.json').read_text())
+home_regions = ['hero','welcome','news','master','announcements','events','newsletters','facilities','story']
+data['pages'] = {}
+for path in list(items):
+    if items[path]['type'] != 'landing_page':
+        continue
+    page_data = items.pop(path)
+    page_data['type'] = 'block_route'
+    data['pages'][path] = page_data
+    blocks = page_data.pop('blocks')
+    page_data['blocks'] = []
+    for i, block in enumerate(blocks):
+        region = home_regions[i] if path == '/home' else ('banner' if block['type'] == 'page_hero' else 'content')
+        key = block['key']
+        fields = block['fields']
+        def place(spec):
+            name = re.sub('[^a-z0-9]+','_',path.strip('/'))
+            spec.update(region=region, placement=f"hall_{name}_{len(page_data['blocks'])+1:02d}")
+            page_data['blocks'].append(spec)
+        if block['type'] in ['hero_slider','listing']:
+            display = fields.get('display','slides_block_1')
+            name, mode = display.split('_',1)
+            if fields.get('heading'):
+                heading = {k:fields[k] for k in ['heading','intro','link'] if k in fields}
+                place(dict(type='section_heading',fields=heading,key=key+'/heading',
+                           uuid=str(uuid5(NAMESPACE_URL,'https://akuafo-hall.vercel.app'+key+'/heading'))))
+            if path in ['/home','/jcr','/news-events']:
+                plugin = 'combined' if mode == 'combined' else 'block_1'
+                place(dict(type='view',key='hall_'+name+'-'+plugin,fields=dict(display=display)))
+            else:
+                plugin = {'council':'page_2','past':'page_3'}.get(mode,'page_1')
+                page_data['type']='views_page'
+                page_data['view']='hall_'+name+'.'+plugin
+            continue
+        if 'uuid' not in block:
+            block['uuid'] = uuids.get(key,str(uuid5(NAMESPACE_URL,'https://akuafo-hall.vercel.app/'+key)))
+        place(block)
+
+
 (out/"content.json").write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n")
 print(len(items),"nodes and",len(data["media"]),"unique media files")
 

@@ -1,0 +1,30 @@
+uuid: dad6bb38-e6dd-4e4d-bfed-b0e683e05406
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:page_hero:07417d51-cf3d-45ec-a3f4-6e456dfaf450'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_events_01
+theme: hall
+region: banner
+weight: -30
+provider: null
+plugin: 'block_content:07417d51-cf3d-45ec-a3f4-6e456dfaf450'
+settings:
+  id: 'block_content:07417d51-cf3d-45ec-a3f4-6e456dfaf450'
+  label: Events
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /events

@@ -1,0 +1,31 @@
+uuid: 9d219457-07b5-4b83-a009-b69f6cc79211
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.hall_events
+  module:
+    - system
+    - views
+  theme:
+    - hall
+id: hall_home_08
+theme: hall
+region: events
+weight: -23
+provider: null
+plugin: 'views_block:hall_events-block_1'
+settings:
+  id: 'views_block:hall_events-block_1'
+  label: hall_home_08
+  label_display: '0'
+  provider: views
+  views_label: ''
+  items_per_page: none
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: |-
+      /home
+      <front>

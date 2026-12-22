@@ -4,5 +4,5 @@
   <header class="section-hero {{ layout }}-hero {{ not image ? 'section-hero--compact' }}">
     {{ image }}<div class="container"><h1>{{ heading }}</h1>{% if record.field_intro.value %}<p>{{ record.field_intro.value }}</p>{% endif %}
     {% if href %}<a class="button" href="{{ href }}">{{ link_text }}</a>{% endif %}</div>
-  </header>{{ navigation }}
+  </header>
 {% endif %}

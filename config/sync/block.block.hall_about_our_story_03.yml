@@ -1,0 +1,30 @@
+uuid: ca9a0b58-cdf7-4c96-919b-cc1b52a6d7a0
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:feature_split:84c7123f-869b-4ea8-9e0e-96ac50a37038'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_about_our_story_03
+theme: hall
+region: content
+weight: -28
+provider: null
+plugin: 'block_content:84c7123f-869b-4ea8-9e0e-96ac50a37038'
+settings:
+  id: 'block_content:84c7123f-869b-4ea8-9e0e-96ac50a37038'
+  label: 'An Identity Rooted in Work and Wisdom'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /about/our-story

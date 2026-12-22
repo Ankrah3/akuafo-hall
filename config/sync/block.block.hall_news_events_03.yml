@@ -1,0 +1,29 @@
+uuid: 7b72f3cd-4fbd-4e51-8dce-fb10095fca34
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.hall_news
+  module:
+    - system
+    - views
+  theme:
+    - hall
+id: hall_news_events_03
+theme: hall
+region: content
+weight: -28
+provider: null
+plugin: 'views_block:hall_news-combined'
+settings:
+  id: 'views_block:hall_news-combined'
+  label: hall_news_events_03
+  label_display: '0'
+  provider: views
+  views_label: ''
+  items_per_page: none
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /news-events

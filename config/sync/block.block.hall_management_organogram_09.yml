@@ -1,0 +1,30 @@
+uuid: a9cc8af1-6b5f-4f96-94d9-dffb85d5e8f1
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:rich_text:1649434f-8bca-485e-b676-b65a9c8835e0'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_management_organogram_09
+theme: hall
+region: content
+weight: -22
+provider: null
+plugin: 'block_content:1649434f-8bca-485e-b676-b65a9c8835e0'
+settings:
+  id: 'block_content:1649434f-8bca-485e-b676-b65a9c8835e0'
+  label: "3. Bursar's Office"
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /management/organogram

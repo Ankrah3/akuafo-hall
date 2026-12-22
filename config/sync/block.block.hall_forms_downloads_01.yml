@@ -1,0 +1,30 @@
+uuid: c24e597d-b088-4e11-80f7-3eaa4d788638
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:page_hero:6ec46b07-9dc4-48ce-90a5-7845485a570a'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_forms_downloads_01
+theme: hall
+region: banner
+weight: -30
+provider: null
+plugin: 'block_content:6ec46b07-9dc4-48ce-90a5-7845485a570a'
+settings:
+  id: 'block_content:6ec46b07-9dc4-48ce-90a5-7845485a570a'
+  label: 'Forms & Downloads'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /forms-downloads

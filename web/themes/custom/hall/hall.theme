@@ -1,11 +1,12 @@
 <?php
 
 
-use Drupal\block\Entity\Block;
+
 use Drupal\Core\Cache\CacheableMetadata;
 use Drupal\views\Views;
 
 function hall_preprocess_page(&$variables) {
+  $variables['layout'] = hall_layout();
   $variables['hall_name'] = Drupal::config('system.site')->get('name');
   $variables['crest'] = theme_get_setting('logo.url');
 }
@@ -156,8 +157,8 @@ function hall_preprocess_node(&$variables) {
   }
 }
 
-function hall_layout($node) {
-  $alias = Drupal::service('path_alias.manager')->getAliasByPath('/node/' . $node->id());
+function hall_layout($node = NULL) {
+  $alias = $node ? Drupal::service('path_alias.manager')->getAliasByPath('/node/' . $node->id()) : Drupal::service('path.current')->getPath();
   return match (TRUE) {
     $alias === '/home' => 'home',
     $alias === '/jcr' => 'jcr',
@@ -176,7 +177,7 @@ function hall_preprocess_paragraph(&$variables) {
 
 function hall_section_variables(&$variables, $p, $parent) {
   $type = $p->bundle();
-  $variables['layout'] = $parent && $parent->getEntityTypeId() === 'node' ? hall_layout($parent) : 'generic';
+  $variables['layout'] = $parent && $parent->getEntityTypeId() === 'node' ? hall_layout($parent) : hall_layout();
   if ($p->hasField('field_image')) {
     $style = in_array($type, ['hero_slide','page_hero']) ? 'hero' : 'gallery';
     $variables['image'] = hall_media($p->field_image->entity, $style);
@@ -190,9 +191,6 @@ function hall_section_variables(&$variables, $p, $parent) {
   }
   if ($type === 'page_hero') {
     $variables['heading'] = $p->field_heading->value ?: $parent?->label();
-    if ($variables['layout'] === 'leadership' && ($nav = Block::load('hall_leadership'))) {
-      $variables['navigation'] = Drupal::entityTypeManager()->getViewBuilder('block')->view($nav);
-    }
   }
   if ($type === 'message_spotlight' && ($person = $p->field_person->entity) && $person->access('view')) {
     $variables['c'] = hall_card($person, $p->field_group->target_id);

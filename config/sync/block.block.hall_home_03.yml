@@ -1,0 +1,32 @@
+uuid: b7572dcf-3f6c-4987-809b-2dc50f116df8
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:section_heading:4cf77793-e305-5078-962e-10f87b669980'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_home_03
+theme: hall
+region: news
+weight: -28
+provider: null
+plugin: 'block_content:4cf77793-e305-5078-962e-10f87b669980'
+settings:
+  id: 'block_content:4cf77793-e305-5078-962e-10f87b669980'
+  label: 'Latest News'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: |-
+      /home
+      <front>

@@ -1,0 +1,30 @@
+uuid: 8f467a4b-dc57-4497-b7df-4007060818be
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:section_heading:e61f1e4a-1a26-49f5-b662-24d8b6e3422a'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_management_organogram_06
+theme: hall
+region: content
+weight: -25
+provider: null
+plugin: 'block_content:e61f1e4a-1a26-49f5-b662-24d8b6e3422a'
+settings:
+  id: 'block_content:e61f1e4a-1a26-49f5-b662-24d8b6e3422a'
+  label: 'The Five Units Under the Master'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /management/organogram

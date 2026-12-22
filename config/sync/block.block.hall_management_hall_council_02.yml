@@ -1,0 +1,30 @@
+uuid: 817572b3-0af8-479d-982d-d300945fec96
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:rich_text:0140acd8-98ce-4aea-9754-415e44c24209'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_management_hall_council_02
+theme: hall
+region: content
+weight: -29
+provider: null
+plugin: 'block_content:0140acd8-98ce-4aea-9754-415e44c24209'
+settings:
+  id: 'block_content:0140acd8-98ce-4aea-9754-415e44c24209'
+  label: 'Hall Council'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /management/hall-council

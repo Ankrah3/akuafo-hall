@@ -1,0 +1,30 @@
+uuid: 5a082d44-0f3f-486f-a227-5a57c969c4c6
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:section_heading:16d05a02-429f-5347-9079-6455b9e34ee3'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_news_events_06
+theme: hall
+region: content
+weight: -25
+provider: null
+plugin: 'block_content:16d05a02-429f-5347-9079-6455b9e34ee3'
+settings:
+  id: 'block_content:16d05a02-429f-5347-9079-6455b9e34ee3'
+  label: Announcements
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /news-events

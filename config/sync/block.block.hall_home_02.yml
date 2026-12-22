@@ -1,0 +1,32 @@
+uuid: 75dc7542-accf-4ad7-aba6-b3ad448de36e
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:cta_banner:70a841b6-0b5f-4e59-9c0f-f54abcfc9ad9'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_home_02
+theme: hall
+region: welcome
+weight: -29
+provider: null
+plugin: 'block_content:70a841b6-0b5f-4e59-9c0f-f54abcfc9ad9'
+settings:
+  id: 'block_content:70a841b6-0b5f-4e59-9c0f-f54abcfc9ad9'
+  label: 'Welcome to Akuafo Hall'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: |-
+      /home
+      <front>

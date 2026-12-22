@@ -1661,9 +1661,15 @@
         "weight": 2,
         "needs_review": 0
       }
-    },
+    }
+  },
+  "aliases": {
+    "/facilities": "/about/facilities",
+    "/student-life": "/jcr"
+  },
+  "pages": {
     "/home": {
-      "type": "landing_page",
+      "type": "block_route",
       "title": "Akuafo Hall",
       "path": "/home",
       "fields": {
@@ -1671,31 +1677,13 @@
       },
       "blocks": [
         {
-          "type": "hero_slider",
+          "type": "view",
+          "key": "hall_slides-block_1",
           "fields": {
-            "interval": 7000,
-            "slides": [
-              {
-                "type": "hero_slide",
-                "fields": {
-                  "image": "media:2f5b9a2d344d2b0830659c20b12b4f0ee3e2fb528f7a29576f79b3a73f3491d7"
-                }
-              },
-              {
-                "type": "hero_slide",
-                "fields": {
-                  "image": "media:d681bee5f76991e84efdb9795a4832cb20e0733127b398014c16f2a637f29e60"
-                }
-              },
-              {
-                "type": "hero_slide",
-                "fields": {
-                  "image": "media:0df6f0ac109154deedd63cc5e693c26378c764335a62f480537afa1bde9392c4"
-                }
-              }
-            ]
+            "display": "slides_block_1"
           },
-          "key": "/home/hero_slider/1"
+          "region": "hero",
+          "placement": "hall_home_01"
         },
         {
           "type": "cta_banner",
@@ -1707,19 +1695,33 @@
               "title": "Discover Our Hall"
             }
           },
-          "key": "/home/cta_banner/1"
+          "key": "/home/cta_banner/1",
+          "uuid": "70a841b6-0b5f-4e59-9c0f-f54abcfc9ad9",
+          "region": "welcome",
+          "placement": "hall_home_02"
         },
         {
-          "type": "listing",
+          "type": "section_heading",
           "fields": {
-            "display": "news_latest",
             "heading": "Latest News",
             "link": {
               "uri": "internal:/news",
               "title": "View all news"
             }
           },
-          "key": "/home/news_latest"
+          "key": "/home/news_latest/heading",
+          "uuid": "4cf77793-e305-5078-962e-10f87b669980",
+          "region": "news",
+          "placement": "hall_home_03"
+        },
+        {
+          "type": "view",
+          "key": "hall_news-block_1",
+          "fields": {
+            "display": "news_latest"
+          },
+          "region": "news",
+          "placement": "hall_home_04"
         },
         {
           "type": "message_spotlight",
@@ -1732,53 +1734,88 @@
               "title": "View full message"
             }
           },
-          "key": "shared/hall-master"
+          "key": "shared/hall-master",
+          "uuid": "632524f4-be6b-4852-9331-756281e3491f",
+          "region": "master",
+          "placement": "hall_home_05"
         },
         {
-          "type": "listing",
+          "type": "view",
+          "key": "hall_announcements-block_1",
           "fields": {
-            "display": "announcements_home",
-            "heading": "",
-            "link": null,
-            "interval": 7000
+            "display": "announcements_home"
           },
-          "key": "/home/announcements_home"
+          "region": "announcements",
+          "placement": "hall_home_06"
         },
         {
-          "type": "listing",
+          "type": "section_heading",
           "fields": {
-            "display": "events_upcoming",
             "heading": "Upcoming Events",
             "link": {
               "uri": "internal:/events",
               "title": "View All Events"
             }
           },
-          "key": "/home/events_upcoming"
+          "key": "/home/events_upcoming/heading",
+          "uuid": "502b9ec9-3a7d-50c9-b863-80d835715a71",
+          "region": "events",
+          "placement": "hall_home_07"
         },
         {
-          "type": "listing",
+          "type": "view",
+          "key": "hall_events-block_1",
           "fields": {
-            "display": "newsletters_latest",
+            "display": "events_upcoming"
+          },
+          "region": "events",
+          "placement": "hall_home_08"
+        },
+        {
+          "type": "section_heading",
+          "fields": {
             "heading": "Latest Newsletters",
             "link": {
               "uri": "internal:/newsletters",
               "title": "View all newsletters"
             }
           },
-          "key": "/home/newsletters_latest"
+          "key": "/home/newsletters_latest/heading",
+          "uuid": "1d90ccba-b518-51a3-a117-7182017d1bce",
+          "region": "newsletters",
+          "placement": "hall_home_09"
         },
         {
-          "type": "listing",
+          "type": "view",
+          "key": "hall_newsletters-block_1",
           "fields": {
-            "display": "facilities_home",
+            "display": "newsletters_latest"
+          },
+          "region": "newsletters",
+          "placement": "hall_home_10"
+        },
+        {
+          "type": "section_heading",
+          "fields": {
             "heading": "Explore Our Facilities",
             "link": {
               "uri": "internal:/about/facilities",
               "title": "All facilities"
             }
           },
-          "key": "/home/facilities_home"
+          "key": "/home/facilities_home/heading",
+          "uuid": "65af002c-c9c5-5c2d-ac22-8d544d24eda4",
+          "region": "facilities",
+          "placement": "hall_home_11"
+        },
+        {
+          "type": "view",
+          "key": "hall_facilities-block_1",
+          "fields": {
+            "display": "facilities_home"
+          },
+          "region": "facilities",
+          "placement": "hall_home_12"
         },
         {
           "type": "feature_split",
@@ -1793,12 +1830,15 @@
               "title": "Explore our story"
             }
           },
-          "key": "/home/feature_split/1"
+          "key": "/home/feature_split/1",
+          "uuid": "dc74583f-d341-4fc6-b49e-79a958f618cb",
+          "region": "story",
+          "placement": "hall_home_13"
         }
       ]
     },
     "/about": {
-      "type": "landing_page",
+      "type": "block_route",
       "title": "About",
       "path": "/about",
       "fields": {
@@ -1812,7 +1852,10 @@
             "intro": "",
             "image": "media:01eb684dd220a5128a47bfae9abe28bce789028adf1317c133f167bb3a79d5a4"
           },
-          "key": "/about/page_hero/1"
+          "key": "/about/page_hero/1",
+          "uuid": "5c13b901-7b8d-47ad-981e-4b8d51a95e8b",
+          "region": "banner",
+          "placement": "hall_about_01"
         },
         {
           "type": "feature_split",
@@ -1821,7 +1864,10 @@
             "copy": "<p><strong>Akuafo Hall</strong> is one of the traditional residential halls of the <strong>University of Ghana, Legon</strong>, established to provide accommodation and a supportive community for students of the University. The Hall has, over the years, developed a distinctive identity rooted in fellowship, discipline, service and a strong sense of community among its members.</p><p>The name <strong>“Akuafo,” meaning “farmers” in Akan</strong>, reflects the Hall's historical association with agriculture and the important contribution of farmers to national development. This heritage is represented in the identity and traditions of the Hall and remains an important part of the character that distinguishes Akuafo within the University community.</p><p>Beyond providing residential accommodation, Akuafo Hall serves as an important centre for <strong>student development, leadership, academic support, social interaction, sports, culture and community life</strong>. Through its management, Senior Common Room, Junior Common Room, alumni and other structures, the Hall provides opportunities for students to develop leadership skills, build lasting relationships and participate actively in the wider life of the University.</p><p>The Hall is administered by the <strong>Hall Master</strong>, supported by academic, administrative and professional officers responsible for areas including student welfare, finance, library services, spiritual development and residential administration. This structure promotes effective governance while ensuring that the academic, social and personal needs of members of the Hall receive appropriate attention.</p><p>Akuafo Hall has also built a strong community extending beyond its current residents. Its alumni remain an important part of the Hall's development, contributing their experience, networks and resources towards initiatives that enhance student welfare, infrastructure and the overall residential experience.</p><p>Today, Akuafo Hall continues to preserve its rich heritage while responding to the changing needs of students and the University. Through a commitment to <strong>academic excellence, responsible leadership, service and community</strong>, the Hall seeks to provide an environment where students can learn, grow and develop into responsible individuals prepared to contribute meaningfully to society.</p>",
             "image": "media:ca1128c48e626b6f273940eaf1837ce15e1645933f80cb47c5685ed5d9254431"
           },
-          "key": "/about/feature_split/1"
+          "key": "/about/feature_split/1",
+          "uuid": "ec9e70c1-763e-4f77-ab1b-e197ae560dff",
+          "region": "content",
+          "placement": "hall_about_02"
         },
         {
           "type": "callout",
@@ -1830,7 +1876,10 @@
             "copy": "<p>The motto of Akuafo Hall, <strong>“Laboremus et Sapiamus,” </strong>meaning let us labour and be wise expresses the ideals of <strong>hard work and wisdom</strong> that lie at the heart of the Hall's identity. It calls on every member of the Akuafo community to approach life with diligence while allowing knowledge, sound judgement and wisdom to guide their actions. The motto reflects the belief that meaningful achievement is built not only through persistent effort, but also through thoughtful and responsible decision-making. It therefore serves as an enduring reminder to students, staff and alumni of Akuafo Hall to pursue excellence, contribute positively to society and combine purposeful work with wisdom in all their endeavours.</p>",
             "badge": "Laboremus et Sapiamus"
           },
-          "key": "/about/callout/1"
+          "key": "/about/callout/1",
+          "uuid": "9b520e29-9577-4dd1-b4bf-6f5beb454375",
+          "region": "content",
+          "placement": "hall_about_03"
         },
         {
           "type": "feature_split",
@@ -1840,12 +1889,15 @@
             "image": "media:7fdb92e3d5ec8b4b79203f6d9b38e5a71641ca34fbf0e0c4c2ada48b1be30d23",
             "image_left": 1
           },
-          "key": "/about/feature_split/2"
+          "key": "/about/feature_split/2",
+          "uuid": "3c893fc1-3499-45a9-87e8-5465ee290d09",
+          "region": "content",
+          "placement": "hall_about_04"
         }
       ]
     },
     "/about/our-story": {
-      "type": "landing_page",
+      "type": "block_route",
       "title": "Our Story",
       "path": "/about/our-story",
       "fields": {
@@ -1859,7 +1911,10 @@
             "intro": "",
             "image": "media:10d4cdc2ba7304298b9615b99d26842620a240a2aeeece6da301786bcfb0e2c4"
           },
-          "key": "/about/our-story/page_hero/1"
+          "key": "/about/our-story/page_hero/1",
+          "uuid": "3c2561a7-0ff1-405d-9685-d7b2a0f380c7",
+          "region": "banner",
+          "placement": "hall_about_our_story_01"
         },
         {
           "type": "feature_split",
@@ -1869,7 +1924,10 @@
             "image_left": 0,
             "image": "media:ca1128c48e626b6f273940eaf1837ce15e1645933f80cb47c5685ed5d9254431"
           },
-          "key": "/about/our-story/feature_split/1"
+          "key": "/about/our-story/feature_split/1",
+          "uuid": "616b9a83-2a7b-4dec-8eb4-66bd8ac5b054",
+          "region": "content",
+          "placement": "hall_about_our_story_02"
         },
         {
           "type": "feature_split",
@@ -1879,7 +1937,10 @@
             "image_left": 1,
             "image": "media:01eb684dd220a5128a47bfae9abe28bce789028adf1317c133f167bb3a79d5a4"
           },
-          "key": "/about/our-story/feature_split/2"
+          "key": "/about/our-story/feature_split/2",
+          "uuid": "84c7123f-869b-4ea8-9e0e-96ac50a37038",
+          "region": "content",
+          "placement": "hall_about_our_story_03"
         },
         {
           "type": "feature_split",
@@ -1889,7 +1950,10 @@
             "image_left": 0,
             "image": "media:e6fb6658e2ea2dcb67ed5788e4109b755445dd489cf4610910228111c9e1bf5f"
           },
-          "key": "/about/our-story/feature_split/3"
+          "key": "/about/our-story/feature_split/3",
+          "uuid": "9d94fc24-54db-4aa4-8e56-de551027e6e3",
+          "region": "content",
+          "placement": "hall_about_our_story_04"
         },
         {
           "type": "feature_split",
@@ -1899,7 +1963,10 @@
             "image_left": 1,
             "image": "media:10d4cdc2ba7304298b9615b99d26842620a240a2aeeece6da301786bcfb0e2c4"
           },
-          "key": "/about/our-story/feature_split/4"
+          "key": "/about/our-story/feature_split/4",
+          "uuid": "e92a02f8-85ea-44cf-b86d-fa462a0d8c17",
+          "region": "content",
+          "placement": "hall_about_our_story_05"
         },
         {
           "type": "feature_split",
@@ -1909,12 +1976,15 @@
             "image_left": 0,
             "image": "media:71165a6dfdb579c2fd210a8d2af8a743c617d17c1591a31ab25776efb95fd749"
           },
-          "key": "/about/our-story/feature_split/5"
+          "key": "/about/our-story/feature_split/5",
+          "uuid": "883c94b4-4b2c-41d3-a78a-07b6a58faa68",
+          "region": "content",
+          "placement": "hall_about_our_story_06"
         }
       ]
     },
     "/about/facilities": {
-      "type": "landing_page",
+      "type": "views_page",
       "title": "Facilities",
       "path": "/about/facilities",
       "fields": {
@@ -1928,21 +1998,16 @@
             "intro": "",
             "image": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9"
           },
-          "key": "/about/facilities/page_hero/1"
-        },
-        {
-          "type": "listing",
-          "fields": {
-            "display": "facilities_all",
-            "heading": "",
-            "link": null
-          },
-          "key": "/about/facilities/facilities_all"
+          "key": "/about/facilities/page_hero/1",
+          "uuid": "bf0bb93a-ea14-4874-b8b9-18cc602a6ef7",
+          "region": "banner",
+          "placement": "hall_about_facilities_01"
         }
-      ]
+      ],
+      "view": "hall_facilities.page_1"
     },
     "/about/past-hall-masters": {
-      "type": "landing_page",
+      "type": "views_page",
       "title": "Past Hall Masters",
       "path": "/about/past-hall-masters",
       "fields": {
@@ -1956,21 +2021,16 @@
             "intro": "",
             "image": "media:e6fb6658e2ea2dcb67ed5788e4109b755445dd489cf4610910228111c9e1bf5f"
           },
-          "key": "/about/past-hall-masters/page_hero/1"
-        },
-        {
-          "type": "listing",
-          "fields": {
-            "display": "people_past",
-            "heading": "",
-            "link": null
-          },
-          "key": "/about/past-hall-masters/people_past"
+          "key": "/about/past-hall-masters/page_hero/1",
+          "uuid": "94907436-7cb8-4221-85d5-366cdaf5b343",
+          "region": "banner",
+          "placement": "hall_about_past_hall_masters_01"
         }
-      ]
+      ],
+      "view": "hall_people.page_3"
     },
     "/news": {
-      "type": "landing_page",
+      "type": "views_page",
       "title": "News",
       "path": "/news",
       "fields": {
@@ -1984,21 +2044,16 @@
             "intro": "",
             "image": null
           },
-          "key": "/news/page_hero/1"
-        },
-        {
-          "type": "listing",
-          "fields": {
-            "display": "news_all",
-            "heading": "",
-            "link": null
-          },
-          "key": "/news/news_all"
+          "key": "/news/page_hero/1",
+          "uuid": "202df103-f4d3-4099-8d8a-f1577ab736dd",
+          "region": "banner",
+          "placement": "hall_news_01"
         }
-      ]
+      ],
+      "view": "hall_news.page_1"
     },
     "/events": {
-      "type": "landing_page",
+      "type": "views_page",
       "title": "Events",
       "path": "/events",
       "fields": {
@@ -2012,21 +2067,16 @@
             "intro": "",
             "image": null
           },
-          "key": "/events/page_hero/1"
-        },
-        {
-          "type": "listing",
-          "fields": {
-            "display": "events_all",
-            "heading": "",
-            "link": null
-          },
-          "key": "/events/events_all"
+          "key": "/events/page_hero/1",
+          "uuid": "07417d51-cf3d-45ec-a3f4-6e456dfaf450",
+          "region": "banner",
+          "placement": "hall_events_01"
         }
-      ]
+      ],
+      "view": "hall_events.page_1"
     },
     "/newsletters": {
-      "type": "landing_page",
+      "type": "views_page",
       "title": "Akuafo Hall Newsletter",
       "path": "/newsletters",
       "fields": {
@@ -2040,21 +2090,16 @@
             "intro": "Find an edition below and download the newsletter document.",
             "image": null
           },
-          "key": "/newsletters/page_hero/1"
-        },
-        {
-          "type": "listing",
-          "fields": {
-            "display": "newsletters_all",
-            "heading": "",
-            "link": null
-          },
-          "key": "/newsletters/newsletters_all"
+          "key": "/newsletters/page_hero/1",
+          "uuid": "072daa70-2ab4-4b2b-8a9a-e57b6dc1ac38",
+          "region": "banner",
+          "placement": "hall_newsletters_01"
         }
-      ]
+      ],
+      "view": "hall_newsletters.page_1"
     },
     "/announcements": {
-      "type": "landing_page",
+      "type": "views_page",
       "title": "Announcements",
       "path": "/announcements",
       "fields": {
@@ -2068,21 +2113,16 @@
             "intro": "",
             "image": null
           },
-          "key": "/announcements/page_hero/1"
-        },
-        {
-          "type": "listing",
-          "fields": {
-            "display": "announcements_all",
-            "heading": "",
-            "link": null
-          },
-          "key": "/announcements/announcements_all"
+          "key": "/announcements/page_hero/1",
+          "uuid": "cfa119ae-d773-4a20-8539-aba48bd74bff",
+          "region": "banner",
+          "placement": "hall_announcements_01"
         }
-      ]
+      ],
+      "view": "hall_announcements.page_1"
     },
     "/management": {
-      "type": "landing_page",
+      "type": "block_route",
       "title": "Overview",
       "path": "/management",
       "fields": {
@@ -2096,7 +2136,10 @@
             "intro": "",
             "image": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9"
           },
-          "key": "/management/page_hero/1"
+          "key": "/management/page_hero/1",
+          "uuid": "2e0c9b04-71e0-45d8-8046-02f6796d9660",
+          "region": "banner",
+          "placement": "hall_management_01"
         },
         {
           "type": "message_spotlight",
@@ -2110,12 +2153,15 @@
             }
           },
           "reuse": true,
-          "key": "shared/hall-master"
+          "key": "shared/hall-master",
+          "uuid": "632524f4-be6b-4852-9331-756281e3491f",
+          "region": "content",
+          "placement": "hall_management_02"
         }
       ]
     },
     "/management/management": {
-      "type": "landing_page",
+      "type": "views_page",
       "title": "Management",
       "path": "/management/management",
       "fields": {
@@ -2129,7 +2175,10 @@
             "intro": "",
             "image": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9"
           },
-          "key": "shared/leadership"
+          "key": "shared/leadership",
+          "uuid": "5231cf3b-b9de-47ed-b0c8-89bec4d81628",
+          "region": "banner",
+          "placement": "hall_management_management_01"
         },
         {
           "type": "rich_text",
@@ -2138,21 +2187,27 @@
             "copy": "<p>The Management of Akuafo Hall is responsible for the overall administration, development and effective operation of the Hall. Under the leadership of the Hall Master, the Management team oversees student welfare and discipline, financial and administrative affairs, residential services, facilities, academic support and the general well-being of the Hall community. The team works to ensure that the Hall operates in accordance with the policies and regulations of the University of Ghana while maintaining the values, traditions and identity of Akuafo Hall.</p><p>Through its various offices and structures, including the Hall Master, Senior Hall Tutor, Deputy Hall Tutor, Bursar, Hall Librarian, Chapel Warden, Senior Common Room and other administrative units, Management promotes effective governance and collaboration within the Hall. It also works closely with students, staff, alumni, the University administration and other stakeholders to improve facilities, support student development and create a safe, inclusive and conducive environment for academic, personal and social growth.</p>",
             "subheading": 0
           },
-          "key": "/management/management/rich_text/1"
+          "key": "/management/management/rich_text/1",
+          "uuid": "842e9e21-5def-4ab5-9301-5c18dbf31e0a",
+          "region": "content",
+          "placement": "hall_management_management_02"
         },
         {
-          "type": "listing",
+          "type": "section_heading",
           "fields": {
-            "display": "people_management",
             "heading": "Akuafo Hall Management",
             "link": null
           },
-          "key": "/management/management/people_management"
+          "key": "/management/management/people_management/heading",
+          "uuid": "80f4b881-3a6e-5c16-bc51-43597dc325e2",
+          "region": "content",
+          "placement": "hall_management_management_03"
         }
-      ]
+      ],
+      "view": "hall_people.page_1"
     },
     "/management/hall-council": {
-      "type": "landing_page",
+      "type": "views_page",
       "title": "Hall Council",
       "path": "/management/hall-council",
       "fields": {
@@ -2166,7 +2221,10 @@
             "intro": "",
             "image": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9"
           },
-          "key": "shared/leadership"
+          "key": "shared/leadership",
+          "uuid": "5231cf3b-b9de-47ed-b0c8-89bec4d81628",
+          "region": "banner",
+          "placement": "hall_management_hall_council_01"
         },
         {
           "type": "rich_text",
@@ -2175,21 +2233,27 @@
             "copy": "<p>Providing governance, oversight and strategic direction for Akuafo Hall.</p><p>The Hall Council is responsible for the broad governance and strategic direction of Akuafo Hall. It considers policies affecting the Hall, supports responsible administration and helps ensure that the Hall operates in accordance with University regulations.</p><p>The Council reviews matters concerning development, finance, residential welfare, discipline and the preservation of the Hall’s identity. Its members bring together institutional experience and diverse perspectives to guide decisions in the long-term interest of the Hall community.</p>",
             "subheading": 0
           },
-          "key": "/management/hall-council/rich_text/1"
+          "key": "/management/hall-council/rich_text/1",
+          "uuid": "0140acd8-98ce-4aea-9754-415e44c24209",
+          "region": "content",
+          "placement": "hall_management_hall_council_02"
         },
         {
-          "type": "listing",
+          "type": "section_heading",
           "fields": {
-            "display": "people_council",
             "heading": "Hall Council Members",
             "link": null
           },
-          "key": "/management/hall-council/people_council"
+          "key": "/management/hall-council/people_council/heading",
+          "uuid": "065363b9-ad51-5e67-b662-a731add5d381",
+          "region": "content",
+          "placement": "hall_management_hall_council_03"
         }
-      ]
+      ],
+      "view": "hall_people.page_2"
     },
     "/management/offices": {
-      "type": "landing_page",
+      "type": "views_page",
       "title": "Offices",
       "path": "/management/offices",
       "fields": {
@@ -2203,7 +2267,10 @@
             "intro": "",
             "image": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9"
           },
-          "key": "shared/leadership"
+          "key": "shared/leadership",
+          "uuid": "5231cf3b-b9de-47ed-b0c8-89bec4d81628",
+          "region": "banner",
+          "placement": "hall_management_offices_01"
         },
         {
           "type": "rich_text",
@@ -2212,21 +2279,16 @@
             "copy": "<p>The Offices of Akuafo Hall form the administrative and operational backbone of the Hall, working together to provide effective leadership, student support and essential services to the Hall community. Each office performs a distinct role while contributing to the shared goal of maintaining a well-managed, supportive and vibrant residential environment.</p><p>From the strategic leadership provided by the Hall Master’s Office to the student-centred responsibilities of the Tutorial Office, the financial stewardship of the Bursar’s Office, and the coordination provided by the Administration, the Hall’s offices operate through collaboration and shared responsibility. This integrated structure ensures that matters relating to governance, student welfare, finance, residential life and daily administration are addressed effectively.</p><p>Beyond administrative functions, the offices serve as important points of engagement between students, staff, Hall Management and the wider University community. They provide guidance, respond to the needs of residents, facilitate communication and support the implementation of programmes and initiatives that enhance life within the Hall.</p><p>Together, the offices reflect Akuafo Hall’s commitment to service, accountability, efficiency and community. Through professional administration and a student-focused approach, they contribute to creating an environment in which members of the Hall can live, learn and thrive while supporting the continued growth and development of Akuafo Hall.</p>",
             "subheading": 0
           },
-          "key": "/management/offices/rich_text/1"
-        },
-        {
-          "type": "listing",
-          "fields": {
-            "display": "offices_all",
-            "heading": "",
-            "link": null
-          },
-          "key": "/management/offices/offices_all"
+          "key": "/management/offices/rich_text/1",
+          "uuid": "e20ae528-6b67-4427-9271-6e0681c218b2",
+          "region": "content",
+          "placement": "hall_management_offices_02"
         }
-      ]
+      ],
+      "view": "hall_offices.page_1"
     },
     "/management/organogram": {
-      "type": "landing_page",
+      "type": "block_route",
       "title": "Organogram",
       "path": "/management/organogram",
       "fields": {
@@ -2240,7 +2302,10 @@
             "intro": "",
             "image": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9"
           },
-          "key": "shared/leadership"
+          "key": "shared/leadership",
+          "uuid": "5231cf3b-b9de-47ed-b0c8-89bec4d81628",
+          "region": "banner",
+          "placement": "hall_management_organogram_01"
         },
         {
           "type": "rich_text",
@@ -2249,14 +2314,20 @@
             "copy": "<p>The leadership and reporting structure of Akuafo Hall.</p>",
             "subheading": 0
           },
-          "key": "/management/organogram/rich_text/1"
+          "key": "/management/organogram/rich_text/1",
+          "uuid": "62c70ffd-6e89-4b60-8cc9-f47f622d6dab",
+          "region": "content",
+          "placement": "hall_management_organogram_02"
         },
         {
           "type": "figure",
           "fields": {
             "image": "media:9013eb6b59d325f65cf0551a4623c5f75c812d47e63c226dcc99fb819eb9e169"
           },
-          "key": "/management/organogram/figure/1"
+          "key": "/management/organogram/figure/1",
+          "uuid": "405fa3d8-69d0-47e2-aa40-f99f41c1ec84",
+          "region": "content",
+          "placement": "hall_management_organogram_03"
         },
         {
           "type": "rich_text",
@@ -2265,7 +2336,10 @@
             "copy": "<p>Akuafo Hall is organised as a hierarchy. Authority starts with the Governing Body and passes down through the Hall Council to the Master's Office. From there it divides into five units that run the Hall's day-to-day life. Each unit has its own head, supporting staff or members, and a clear reporting line. This keeps responsibilities well defined, so the academic, spiritual, financial, intellectual and student-leadership sides of the Hall can each be managed by the people responsible for them.</p>",
             "subheading": 0
           },
-          "key": "/management/organogram/rich_text/2"
+          "key": "/management/organogram/rich_text/2",
+          "uuid": "b1637afd-173f-4ec0-b52a-39a86a71fa63",
+          "region": "content",
+          "placement": "hall_management_organogram_04"
         },
         {
           "type": "rich_text",
@@ -2274,14 +2348,20 @@
             "copy": "<p>The Governing Body is at the top of the structure. It is the highest authority in the Hall and sets the overall direction, policies and standards that everything below it must follow.</p><p>The Hall Council comes directly under the Governing Body. It acts as the link between the Governing Body and the people who manage the Hall, turning policy into decisions that can be carried out.</p><p>The Master's Office (the Master) sits below the Hall Council and is the centre of the Hall's administration. The Master is the head of the Hall and oversees all five units directly. Every unit in the chart reports through this office.</p>",
             "subheading": 0
           },
-          "key": "/management/organogram/rich_text/3"
+          "key": "/management/organogram/rich_text/3",
+          "uuid": "e860cb92-cc48-45b0-b68b-d837c0845aac",
+          "region": "content",
+          "placement": "hall_management_organogram_05"
         },
         {
           "type": "section_heading",
           "fields": {
             "heading": "The Five Units Under the Master"
           },
-          "key": "/management/organogram/section_heading/1"
+          "key": "/management/organogram/section_heading/1",
+          "uuid": "e61f1e4a-1a26-49f5-b662-24d8b6e3422a",
+          "region": "content",
+          "placement": "hall_management_organogram_06"
         },
         {
           "type": "rich_text",
@@ -2290,7 +2370,10 @@
             "copy": "<p>The Senior Common Room is the body for the Hall's senior members. It is led by the SCR President, who oversees two groups: the Fellows and the SCR Staff. Fellows are the senior members associated with the Hall. The SCR Staff support the running of the Senior Common Room.</p>",
             "subheading": 1
           },
-          "key": "/management/organogram/rich_text/4"
+          "key": "/management/organogram/rich_text/4",
+          "uuid": "922e840c-b7c0-4e6b-b236-03234cc64715",
+          "region": "content",
+          "placement": "hall_management_organogram_07"
         },
         {
           "type": "rich_text",
@@ -2299,7 +2382,10 @@
             "copy": "<p>This unit looks after the Hall's spiritual and worship life. It is headed by the Chapel Warden, who is responsible for the chapel and its activities. The Chapel Steward works under the Warden and handles the daily upkeep and practical running of the chapel.</p>",
             "subheading": 1
           },
-          "key": "/management/organogram/rich_text/5"
+          "key": "/management/organogram/rich_text/5",
+          "uuid": "19b157a5-c588-44e3-9bf1-4dea8897950e",
+          "region": "content",
+          "placement": "hall_management_organogram_08"
         },
         {
           "type": "rich_text",
@@ -2308,7 +2394,10 @@
             "copy": "<p>The Bursar's Office manages the Hall's finances and administration. It is led by the Bursar, who oversees two offices:</p><ul><li>The Accounts Office handles financial records and transactions.</li><li>The Admin. Assistants Office supports general administration. It also manages two groups of workers: the Artisans, who provide skilled maintenance and repair work, and the Cleaners, who keep the Hall clean and orderly.</li></ul><p>This makes the Bursar's Office the unit with the most layers of support staff, and it is responsible for the Hall's physical upkeep as well as its money.</p>",
             "subheading": 1
           },
-          "key": "/management/organogram/rich_text/6"
+          "key": "/management/organogram/rich_text/6",
+          "uuid": "1649434f-8bca-485e-b676-b65a9c8835e0",
+          "region": "content",
+          "placement": "hall_management_organogram_09"
         },
         {
           "type": "rich_text",
@@ -2317,7 +2406,10 @@
             "copy": "<p>The Tutorial Office covers the residential and student-welfare side of the Hall, and it has the largest and most detailed branch in the chart. It is headed by the Senior Tutor and Deputy Senior Tutor, who supervise three areas:</p><ul><li>The Tutorial Office, which handles residential affairs and support for students.</li><li>The Hall Assistants, who help with the Hall's daily operations.</li><li>The JCR (Junior Common Room), which is the organised body of the Hall's students.</li></ul><p>The JCR has its own internal structure. It is led by the Senate, headed by the JCR President, which oversees two bodies:</p><ul><li>The Traditional Council, which looks after the Hall's customs, traditions and heritage.</li><li>The JCR Executives, who manage student affairs and activities. They represent and serve the Junior Members, the students of the Hall, at the base of this branch.</li></ul>",
             "subheading": 1
           },
-          "key": "/management/organogram/rich_text/7"
+          "key": "/management/organogram/rich_text/7",
+          "uuid": "346e899f-2a40-4207-af00-29e94c1c76b1",
+          "region": "content",
+          "placement": "hall_management_organogram_10"
         },
         {
           "type": "rich_text",
@@ -2326,12 +2418,15 @@
             "copy": "<p>The Library supports the academic work of the Hall's members. The Librarian heads it and manages its collections and services. The Library Assistants work under the Librarian and help users and keep the library running smoothly.</p><p>&nbsp;</p>",
             "subheading": 1
           },
-          "key": "/management/organogram/rich_text/8"
+          "key": "/management/organogram/rich_text/8",
+          "uuid": "e2a7f00a-3cb9-4600-af45-6b7fe81e1d7e",
+          "region": "content",
+          "placement": "hall_management_organogram_11"
         }
       ]
     },
     "/jcr": {
-      "type": "landing_page",
+      "type": "block_route",
       "title": "Junior Common Room",
       "path": "/jcr",
       "fields": {
@@ -2345,7 +2440,10 @@
             "intro": "",
             "image": null
           },
-          "key": "/jcr/page_hero/1"
+          "key": "/jcr/page_hero/1",
+          "uuid": "1f4b266a-17be-4994-89ab-31dbcf520c08",
+          "region": "banner",
+          "placement": "hall_jcr_01"
         },
         {
           "type": "message_spotlight",
@@ -2355,21 +2453,35 @@
             "group": "term:JCR Executives",
             "link": null
           },
-          "key": "/jcr/message_spotlight/1"
+          "key": "/jcr/message_spotlight/1",
+          "uuid": "4a99690c-6901-4e4c-923f-08758ffc7de8",
+          "region": "content",
+          "placement": "hall_jcr_02"
         },
         {
-          "type": "listing",
+          "type": "section_heading",
           "fields": {
-            "display": "people_jcr",
             "heading": "JCR Executives",
             "link": null
           },
-          "key": "/jcr/people_jcr"
+          "key": "/jcr/people_jcr/heading",
+          "uuid": "7dec6192-bc0a-5e6a-acef-e29deb7a7b9c",
+          "region": "content",
+          "placement": "hall_jcr_03"
+        },
+        {
+          "type": "view",
+          "key": "hall_people-block_1",
+          "fields": {
+            "display": "people_jcr"
+          },
+          "region": "content",
+          "placement": "hall_jcr_04"
         }
       ]
     },
     "/student-support": {
-      "type": "landing_page",
+      "type": "block_route",
       "title": "Student Support",
       "path": "/student-support",
       "fields": {
@@ -2383,7 +2495,10 @@
             "intro": "Support for welfare, academic progress, health and personal wellbeing.",
             "image": null
           },
-          "key": "/student-support/page_hero/1"
+          "key": "/student-support/page_hero/1",
+          "uuid": "dd05763c-a8ed-48a4-8214-db82ed1dd7ec",
+          "region": "banner",
+          "placement": "hall_student_support_01"
         },
         {
           "type": "rich_text",
@@ -2392,12 +2507,15 @@
             "copy": "<p>Residents can contact the Senior Tutor, Hall administration, student leadership and relevant University services for confidential guidance and practical support.</p>",
             "subheading": 0
           },
-          "key": "/student-support/rich_text/1"
+          "key": "/student-support/rich_text/1",
+          "uuid": "82d18a3c-0186-429a-8d08-a83d9acf8524",
+          "region": "content",
+          "placement": "hall_student_support_02"
         }
       ]
     },
     "/residential-information": {
-      "type": "landing_page",
+      "type": "block_route",
       "title": "Residential Information",
       "path": "/residential-information",
       "fields": {
@@ -2411,7 +2529,10 @@
             "intro": "Practical guidance for residents before arrival and throughout the academic year.",
             "image": null
           },
-          "key": "/residential-information/page_hero/1"
+          "key": "/residential-information/page_hero/1",
+          "uuid": "d1942755-325f-455e-8adb-163fb953187a",
+          "region": "banner",
+          "placement": "hall_residential_information_01"
         },
         {
           "type": "rich_text",
@@ -2420,12 +2541,15 @@
             "copy": "<p>Use this page for check-in procedures, room information, permitted items, vacation arrangements and other residential guidance.</p>",
             "subheading": 0
           },
-          "key": "/residential-information/rich_text/1"
+          "key": "/residential-information/rich_text/1",
+          "uuid": "c4a375e9-b7c0-44d3-9a9b-109d187c1240",
+          "region": "content",
+          "placement": "hall_residential_information_02"
         }
       ]
     },
     "/forms-downloads": {
-      "type": "landing_page",
+      "type": "views_page",
       "title": "Forms & Downloads",
       "path": "/forms-downloads",
       "fields": {
@@ -2439,7 +2563,10 @@
             "intro": "Access residential forms, notices and useful Hall documents.",
             "image": null
           },
-          "key": "/forms-downloads/page_hero/1"
+          "key": "/forms-downloads/page_hero/1",
+          "uuid": "6ec46b07-9dc4-48ce-90a5-7845485a570a",
+          "region": "banner",
+          "placement": "hall_forms_downloads_01"
         },
         {
           "type": "rich_text",
@@ -2448,21 +2575,16 @@
             "copy": "<p>Add links to current application forms, handbooks, residential documents and official notices here.</p>",
             "subheading": 0
           },
-          "key": "/forms-downloads/rich_text/1"
-        },
-        {
-          "type": "listing",
-          "fields": {
-            "display": "downloads_all",
-            "heading": "",
-            "link": null
-          },
-          "key": "/forms-downloads/downloads_all"
+          "key": "/forms-downloads/rich_text/1",
+          "uuid": "7bf5dee9-e82d-4faf-8aae-da5acf4308a4",
+          "region": "content",
+          "placement": "hall_forms_downloads_02"
         }
-      ]
+      ],
+      "view": "hall_downloads.page_1"
     },
     "/hall-rules": {
-      "type": "landing_page",
+      "type": "block_route",
       "title": "Hall Rules",
       "path": "/hall-rules",
       "fields": {
@@ -2476,7 +2598,10 @@
             "intro": "Essential standards that support a safe, respectful and disciplined residential community.",
             "image": null
           },
-          "key": "/hall-rules/page_hero/1"
+          "key": "/hall-rules/page_hero/1",
+          "uuid": "dececeb9-88df-4ee3-ac18-b660e7261bda",
+          "region": "banner",
+          "placement": "hall_hall_rules_01"
         },
         {
           "type": "rich_text",
@@ -2485,12 +2610,15 @@
             "copy": "<p>Residents are expected to respect fellow students, Hall property, University regulations and all safety requirements. Update this page with the approved Hall rules and disciplinary procedures.</p>",
             "subheading": 0
           },
-          "key": "/hall-rules/rich_text/1"
+          "key": "/hall-rules/rich_text/1",
+          "uuid": "890f6bbe-f966-409b-a52c-00f7b52a1447",
+          "region": "content",
+          "placement": "hall_hall_rules_02"
         }
       ]
     },
     "/faqs": {
-      "type": "landing_page",
+      "type": "views_page",
       "title": "Frequently Asked Questions",
       "path": "/faqs",
       "fields": {
@@ -2504,21 +2632,27 @@
             "intro": "Quick answers to common questions about living and participating in Akuafo Hall.",
             "image": null
           },
-          "key": "/faqs/page_hero/1"
+          "key": "/faqs/page_hero/1",
+          "uuid": "f83bd84a-69d0-4a5f-a706-c7c03d43a671",
+          "region": "banner",
+          "placement": "hall_faqs_01"
         },
         {
-          "type": "listing",
+          "type": "section_heading",
           "fields": {
-            "display": "faqs_all",
             "heading": "Common questions",
             "link": null
           },
-          "key": "/faqs/faqs_all"
+          "key": "/faqs/faqs_all/heading",
+          "uuid": "8ec5a378-efe0-51c7-9c6a-70c428d023fb",
+          "region": "content",
+          "placement": "hall_faqs_02"
         }
-      ]
+      ],
+      "view": "hall_faqs.page_1"
     },
     "/privacy": {
-      "type": "landing_page",
+      "type": "block_route",
       "title": "Privacy",
       "path": "/privacy",
       "fields": {
@@ -2532,7 +2666,10 @@
             "intro": "How Akuafo Hall handles information submitted through this website.",
             "image": null
           },
-          "key": "/privacy/page_hero/1"
+          "key": "/privacy/page_hero/1",
+          "uuid": "cdf28b30-94d9-41f4-aea0-d90667761504",
+          "region": "banner",
+          "placement": "hall_privacy_01"
         },
         {
           "type": "rich_text",
@@ -2541,12 +2678,15 @@
             "copy": "<p>This website should collect only information necessary to respond to enquiries and deliver Hall services. Replace this starter text with the approved University privacy notice.</p>",
             "subheading": 0
           },
-          "key": "/privacy/rich_text/1"
+          "key": "/privacy/rich_text/1",
+          "uuid": "9068e6e3-cde2-4da0-af8f-cfbab092ccc5",
+          "region": "content",
+          "placement": "hall_privacy_02"
         }
       ]
     },
     "/accessibility": {
-      "type": "landing_page",
+      "type": "block_route",
       "title": "Accessibility",
       "path": "/accessibility",
       "fields": {
@@ -2560,7 +2700,10 @@
             "intro": "Our commitment to an inclusive website and residential community.",
             "image": null
           },
-          "key": "/accessibility/page_hero/1"
+          "key": "/accessibility/page_hero/1",
+          "uuid": "7564a61e-490b-4af4-8757-3f2cda65c563",
+          "region": "banner",
+          "placement": "hall_accessibility_01"
         },
         {
           "type": "rich_text",
@@ -2569,12 +2712,15 @@
             "copy": "<p>Akuafo Hall aims to make its digital information usable by everyone. Contact the Hall if you encounter an accessibility barrier or require information in another format.</p>",
             "subheading": 0
           },
-          "key": "/accessibility/rich_text/1"
+          "key": "/accessibility/rich_text/1",
+          "uuid": "f2c0f45b-daf0-4ae7-a676-3102700948ee",
+          "region": "content",
+          "placement": "hall_accessibility_02"
         }
       ]
     },
     "/contact": {
-      "type": "landing_page",
+      "type": "block_route",
       "title": "Contact Akuafo Hall",
       "path": "/contact",
       "fields": {
@@ -2588,24 +2734,31 @@
             "intro": "",
             "image": null
           },
-          "key": "/contact/page_hero/1"
+          "key": "/contact/page_hero/1",
+          "uuid": "ee8000a4-925d-4c5a-9ec7-95a165b4c772",
+          "region": "banner",
+          "placement": "hall_contact_01"
         },
         {
           "type": "contact_info",
           "fields": {},
           "key": "shared/contact_info",
-          "uuid": "ab372d61-dcae-44cc-bf00-8f935a70c100"
+          "uuid": "ab372d61-dcae-44cc-bf00-8f935a70c100",
+          "region": "content",
+          "placement": "hall_contact_02"
         },
         {
           "type": "enquiry",
           "fields": {},
           "key": "shared/enquiry",
-          "uuid": "ab372d61-dcae-44cc-bf00-8f935a70c102"
+          "uuid": "ab372d61-dcae-44cc-bf00-8f935a70c102",
+          "region": "content",
+          "placement": "hall_contact_03"
         }
       ]
     },
     "/news-events": {
-      "type": "landing_page",
+      "type": "block_route",
       "title": "News & Events",
       "path": "/news-events",
       "fields": {
@@ -2619,48 +2772,84 @@
             "intro": "",
             "image": null
           },
-          "key": "/news-events/page_hero/1"
+          "key": "/news-events/page_hero/1",
+          "uuid": "dff65327-f4a8-4ab3-89e7-36a10be472b5",
+          "region": "banner",
+          "placement": "hall_news_events_01"
         },
         {
-          "type": "listing",
+          "type": "section_heading",
           "fields": {
-            "display": "news_combined",
             "heading": "Latest News",
             "link": {
               "uri": "internal:/news",
               "title": "View all news"
             }
           },
-          "key": "/news-events/news_combined"
+          "key": "/news-events/news_combined/heading",
+          "uuid": "600d782a-b82f-5636-84e9-ade09e287629",
+          "region": "content",
+          "placement": "hall_news_events_02"
         },
         {
-          "type": "listing",
+          "type": "view",
+          "key": "hall_news-combined",
           "fields": {
-            "display": "events_combined",
+            "display": "news_combined"
+          },
+          "region": "content",
+          "placement": "hall_news_events_03"
+        },
+        {
+          "type": "section_heading",
+          "fields": {
             "heading": "Events",
             "link": {
               "uri": "internal:/events",
               "title": "View all events"
             }
           },
-          "key": "/news-events/events_combined"
+          "key": "/news-events/events_combined/heading",
+          "uuid": "d21d3868-22d8-5e80-96d8-0af439fd890d",
+          "region": "content",
+          "placement": "hall_news_events_04"
         },
         {
-          "type": "listing",
+          "type": "view",
+          "key": "hall_events-combined",
           "fields": {
-            "display": "announcements_combined",
+            "display": "events_combined"
+          },
+          "region": "content",
+          "placement": "hall_news_events_05"
+        },
+        {
+          "type": "section_heading",
+          "fields": {
             "heading": "Announcements",
             "link": {
               "uri": "internal:/announcements",
               "title": "View all announcements"
             }
           },
-          "key": "/news-events/announcements_combined"
+          "key": "/news-events/announcements_combined/heading",
+          "uuid": "16d05a02-429f-5347-9079-6455b9e34ee3",
+          "region": "content",
+          "placement": "hall_news_events_06"
+        },
+        {
+          "type": "view",
+          "key": "hall_announcements-combined",
+          "fields": {
+            "display": "announcements_combined"
+          },
+          "region": "content",
+          "placement": "hall_news_events_07"
         }
       ]
     },
     "/page-not-found": {
-      "type": "landing_page",
+      "type": "block_route",
       "title": "Page not found",
       "path": "/page-not-found",
       "fields": {
@@ -2677,13 +2866,12 @@
               "title": "Return home"
             }
           },
-          "key": "/page-not-found/cta_banner/1"
+          "key": "/page-not-found/cta_banner/1",
+          "uuid": "559417df-482f-41aa-8969-56973857c067",
+          "region": "content",
+          "placement": "hall_page_not_found_01"
         }
       ]
     }
-  },
-  "aliases": {
-    "/facilities": "/about/facilities",
-    "/student-life": "/jcr"
   }
 }

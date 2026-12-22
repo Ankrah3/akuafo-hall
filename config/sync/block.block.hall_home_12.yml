@@ -1,0 +1,31 @@
+uuid: 48168964-3fb0-461b-a434-53ba052364a0
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.hall_facilities
+  module:
+    - system
+    - views
+  theme:
+    - hall
+id: hall_home_12
+theme: hall
+region: facilities
+weight: -19
+provider: null
+plugin: 'views_block:hall_facilities-block_1'
+settings:
+  id: 'views_block:hall_facilities-block_1'
+  label: hall_home_12
+  label_display: '0'
+  provider: views
+  views_label: ''
+  items_per_page: none
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: |-
+      /home
+      <front>

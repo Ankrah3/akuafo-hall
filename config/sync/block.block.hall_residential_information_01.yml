@@ -1,0 +1,30 @@
+uuid: 5bee4d1f-5886-401d-9f64-33ca150adf40
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:page_hero:d1942755-325f-455e-8adb-163fb953187a'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_residential_information_01
+theme: hall
+region: banner
+weight: -30
+provider: null
+plugin: 'block_content:d1942755-325f-455e-8adb-163fb953187a'
+settings:
+  id: 'block_content:d1942755-325f-455e-8adb-163fb953187a'
+  label: 'Residential Information'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /residential-information

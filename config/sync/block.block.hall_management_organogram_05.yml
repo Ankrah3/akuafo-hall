@@ -1,0 +1,30 @@
+uuid: 27f09262-60fd-48d4-ae2a-be51e514b7ca
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:rich_text:e860cb92-cc48-45b0-b68b-d837c0845aac'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_management_organogram_05
+theme: hall
+region: content
+weight: -26
+provider: null
+plugin: 'block_content:e860cb92-cc48-45b0-b68b-d837c0845aac'
+settings:
+  id: 'block_content:e860cb92-cc48-45b0-b68b-d837c0845aac'
+  label: 'Top-Level Authority'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /management/organogram

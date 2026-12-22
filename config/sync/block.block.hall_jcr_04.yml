@@ -1,0 +1,31 @@
+uuid: 8e441192-9030-415b-9fba-921a10e13905
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.hall_people
+  module:
+    - system
+    - views
+  theme:
+    - hall
+id: hall_jcr_04
+theme: hall
+region: content
+weight: -27
+provider: null
+plugin: 'views_block:hall_people-block_1'
+settings:
+  id: 'views_block:hall_people-block_1'
+  label: hall_jcr_04
+  label_display: '0'
+  provider: views
+  views_label: ''
+  items_per_page: none
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: |-
+      /jcr
+      /student-life

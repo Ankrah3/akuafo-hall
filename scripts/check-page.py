@@ -27,7 +27,7 @@ if mirror.exists():
         raise SystemExit(1)
     print(path, len(b), 'words matched', page.count('<img'), 'images vs', source.count('<img'))
 else:
-    blocks = json.loads(Path('docs/import-data/content.json').read_text())['items'][path]['blocks']
+    blocks = json.loads(Path('docs/import-data/content.json').read_text())['pages'][path]['blocks']
     for block in blocks:
         for field in ['heading','copy','intro']:
             value = block['fields'].get(field)

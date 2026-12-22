@@ -1,0 +1,30 @@
+uuid: 8a0b8f59-58b6-4d8a-8b34-dc52f0d64706
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:rich_text:19b157a5-c588-44e3-9bf1-4dea8897950e'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_management_organogram_08
+theme: hall
+region: content
+weight: -23
+provider: null
+plugin: 'block_content:19b157a5-c588-44e3-9bf1-4dea8897950e'
+settings:
+  id: 'block_content:19b157a5-c588-44e3-9bf1-4dea8897950e'
+  label: '2. Chapel Facilities'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /management/organogram

@@ -1,0 +1,30 @@
+uuid: 22f1ae04-b5f4-4c70-98f3-c66e2833c792
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:feature_split:9d94fc24-54db-4aa4-8e56-de551027e6e3'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_about_our_story_04
+theme: hall
+region: content
+weight: -27
+provider: null
+plugin: 'block_content:9d94fc24-54db-4aa4-8e56-de551027e6e3'
+settings:
+  id: 'block_content:9d94fc24-54db-4aa4-8e56-de551027e6e3'
+  label: 'A Growing and Changing Community'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /about/our-story

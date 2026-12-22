@@ -25,7 +25,7 @@ try {
     throw new RuntimeException('Cannot configure listing');
   }
   $new->save();
-  foreach (['news','event','newsletter','faq','person','landing_page'] as $bundle) {
+  foreach (['news','event','newsletter','faq','person','homepage_slide'] as $bundle) {
     if (!Drupal::entityTypeManager()->getAccessControlHandler('node')->createAccess($bundle, $account)) {
       throw new RuntimeException("Cannot create $bundle");
     }
@@ -42,14 +42,6 @@ try {
         }
         else {
           $node->set($key, $field->getValue());
-        }
-      }
-    }
-    if ($bundle === 'landing_page') {
-      $node->field_blocks->appendItem($new);
-      foreach ($node->field_blocks->referencedEntities() as $block) {
-        if (!$block->access('update', $account)) {
-          throw new RuntimeException("Cannot edit " . $block->label());
         }
       }
     }

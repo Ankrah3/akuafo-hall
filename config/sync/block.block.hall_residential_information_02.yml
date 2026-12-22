@@ -1,0 +1,30 @@
+uuid: 4ea6827c-25c9-49d1-8187-9c7cf22e729c
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:rich_text:c4a375e9-b7c0-44d3-9a9b-109d187c1240'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_residential_information_02
+theme: hall
+region: content
+weight: -29
+provider: null
+plugin: 'block_content:c4a375e9-b7c0-44d3-9a9b-109d187c1240'
+settings:
+  id: 'block_content:c4a375e9-b7c0-44d3-9a9b-109d187c1240'
+  label: 'Preparing for residence'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /residential-information

@@ -1,0 +1,30 @@
+uuid: 1eb78a05-7d10-466a-81e4-720493ffac98
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:page_hero:3c2561a7-0ff1-405d-9685-d7b2a0f380c7'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_about_our_story_01
+theme: hall
+region: banner
+weight: -30
+provider: null
+plugin: 'block_content:3c2561a7-0ff1-405d-9685-d7b2a0f380c7'
+settings:
+  id: 'block_content:3c2561a7-0ff1-405d-9685-d7b2a0f380c7'
+  label: 'Our Story'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /about/our-story

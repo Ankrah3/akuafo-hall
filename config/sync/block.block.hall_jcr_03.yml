@@ -1,0 +1,32 @@
+uuid: c73524fc-757d-47ed-ad1c-f3b35b817c85
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:section_heading:7dec6192-bc0a-5e6a-acef-e29deb7a7b9c'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_jcr_03
+theme: hall
+region: content
+weight: -28
+provider: null
+plugin: 'block_content:7dec6192-bc0a-5e6a-acef-e29deb7a7b9c'
+settings:
+  id: 'block_content:7dec6192-bc0a-5e6a-acef-e29deb7a7b9c'
+  label: 'JCR Executives'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: |-
+      /jcr
+      /student-life

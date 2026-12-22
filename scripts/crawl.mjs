@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import https from 'node:https';
 const base = 'https://akuafo-hall.ddev.site:8443';
 const source = JSON.parse(fs.readFileSync(new URL('../docs/import-data/content.json', import.meta.url)));
-const queue = new Set(['/', ...Object.keys(source.aliases)]);
+const queue = new Set(['/', ...Object.keys(source.pages), ...Object.keys(source.aliases)]);
 for (const item of Object.values(source.items)) {
   if (item.path) queue.add(item.path);
   if (item.nid) queue.add('/node/' + item.nid);

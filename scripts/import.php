@@ -56,7 +56,8 @@ function applyHallFields($entity, array $fields, array $refs) {
 }
 
 require __DIR__ . '/import-blocks.php';
-if (getenv('HALL_PAGE')) {
+if (getenv('HALL_HEADINGS')) {
+  importHallBlocks($data['pages'], [], TRUE);
   return;
 }
 require __DIR__ . '/terms.php';
@@ -103,9 +104,6 @@ foreach ($data['items'] as $key => $record) {
     $node->setCreatedTime($record['created']);
   }
   applyHallFields($node, $record['fields'], $refs);
-  if (isset($record['blocks'])) {
-    hallPageBlocks($node, $record, $refs);
-  }
   $node->path->pathauto = PathautoState::SKIP;
   $node->save();
   $refs["node:$key"] = $node->id();
@@ -113,8 +111,9 @@ foreach ($data['items'] as $key => $record) {
     $paths[$record['path']] = '/node/' . $node->id();
   }
 }
+importHallBlocks($data['pages'], $refs);
 foreach ($data['aliases'] as $alias => $primary) {
-  $paths[$alias] = $paths[$primary];
+  $paths[$alias] = $primary;
 }
 foreach (array_reverse($paths, TRUE) as $alias => $path) {
   $old = matchHallRecord('path_alias', ['alias' => $alias]);

@@ -1,0 +1,30 @@
+uuid: eaf6efbd-92f2-4a6e-ac7a-6ec726b3d62c
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:rich_text:f2c0f45b-daf0-4ae7-a676-3102700948ee'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_accessibility_02
+theme: hall
+region: content
+weight: -29
+provider: null
+plugin: 'block_content:f2c0f45b-daf0-4ae7-a676-3102700948ee'
+settings:
+  id: 'block_content:f2c0f45b-daf0-4ae7-a676-3102700948ee'
+  label: 'Accessibility commitment'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /accessibility

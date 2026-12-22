@@ -1,0 +1,32 @@
+uuid: dbe1b72b-ad57-49be-8d4a-3e72c5a2d3a4
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:section_heading:502b9ec9-3a7d-50c9-b863-80d835715a71'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_home_07
+theme: hall
+region: events
+weight: -24
+provider: null
+plugin: 'block_content:502b9ec9-3a7d-50c9-b863-80d835715a71'
+settings:
+  id: 'block_content:502b9ec9-3a7d-50c9-b863-80d835715a71'
+  label: 'Upcoming Events'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: |-
+      /home
+      <front>

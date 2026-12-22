@@ -1,0 +1,30 @@
+uuid: 1e30e877-cafa-4a3b-8678-843c7c45b78f
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:page_hero:5c13b901-7b8d-47ad-981e-4b8d51a95e8b'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_about_01
+theme: hall
+region: banner
+weight: -30
+provider: null
+plugin: 'block_content:5c13b901-7b8d-47ad-981e-4b8d51a95e8b'
+settings:
+  id: 'block_content:5c13b901-7b8d-47ad-981e-4b8d51a95e8b'
+  label: Overview
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /about

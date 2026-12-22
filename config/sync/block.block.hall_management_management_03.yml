@@ -1,0 +1,30 @@
+uuid: 50a3264e-5735-4319-ade9-455dc6e5d89d
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:section_heading:80f4b881-3a6e-5c16-bc51-43597dc325e2'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_management_management_03
+theme: hall
+region: content
+weight: -28
+provider: null
+plugin: 'block_content:80f4b881-3a6e-5c16-bc51-43597dc325e2'
+settings:
+  id: 'block_content:80f4b881-3a6e-5c16-bc51-43597dc325e2'
+  label: 'Akuafo Hall Management'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /management/management

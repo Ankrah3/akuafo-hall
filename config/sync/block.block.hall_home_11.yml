@@ -1,0 +1,32 @@
+uuid: e02a9a56-0cb6-4791-8962-7470ca0f2332
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:section_heading:65af002c-c9c5-5c2d-ac22-8d544d24eda4'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_home_11
+theme: hall
+region: facilities
+weight: -20
+provider: null
+plugin: 'block_content:65af002c-c9c5-5c2d-ac22-8d544d24eda4'
+settings:
+  id: 'block_content:65af002c-c9c5-5c2d-ac22-8d544d24eda4'
+  label: 'Explore Our Facilities'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: |-
+      /home
+      <front>

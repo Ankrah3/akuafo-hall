@@ -1,0 +1,30 @@
+uuid: de8e41cf-11f6-4555-9882-1da3a6a550c7
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:figure:405fa3d8-69d0-47e2-aa40-f99f41c1ec84'
+  module:
+    - block_content
+    - system
+  theme:
+    - hall
+id: hall_management_organogram_03
+theme: hall
+region: content
+weight: -28
+provider: null
+plugin: 'block_content:405fa3d8-69d0-47e2-aa40-f99f41c1ec84'
+settings:
+  id: 'block_content:405fa3d8-69d0-47e2-aa40-f99f41c1ec84'
+  label: hall_management_organogram_03
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /management/organogram
