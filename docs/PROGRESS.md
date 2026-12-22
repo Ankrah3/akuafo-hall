@@ -128,3 +128,7 @@ Verified both answers. Next, secondary leadership pages.
 ## Review B13: migrate leadership directories to reusable blocks
 
 Compared leadership directories and chart. Next, archives.
+
+## Review B14: migrate archives to reusable blocks
+
+Checked archive pages and combined feed. Next, utility pages.
