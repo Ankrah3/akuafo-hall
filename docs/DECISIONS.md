@@ -81,3 +81,7 @@ Keep starter text intact in a reviewable rich text block.
 ### Review B10: migrate Residential Information to reusable blocks
 
 Reuse the banner and rich text types for residence instructions.
+
+### Review B11: migrate Student Support to reusable blocks
+
+Respect the mirrored copy and keep contact details in the shared footer.
