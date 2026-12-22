@@ -108,7 +108,7 @@ html { scroll-padding-top: var(--drupal-displace-offset-top, 0px); }
   margin-inline: auto;
   padding-block: 40px;
 }
-.hall-block--views-block .hero__slides .hall-card-editor { position: static; }
+.hero__slides .hall-card-editor { position: static; }
 .hall-related { max-width: 1120px; }
 .hall-related > h2 { margin-bottom: 34px; }
 .office-staff .view-hall-people { width: 100%; }

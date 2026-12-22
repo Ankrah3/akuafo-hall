@@ -1,0 +1,8 @@
+uuid: 17ecbf2e-7d49-4dd4-a4ec-34bcb3fdcd5e
+langcode: en
+status: true
+dependencies: {  }
+id: homepage_banner
+label: 'Homepage banner'
+revision: true
+description: null

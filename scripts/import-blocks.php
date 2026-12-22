@@ -22,7 +22,7 @@ function importHallBlocks(array $pages, array $refs, bool $missingOnly = FALSE):
       $block ??= BlockContent::create(['type' => $type, 'uuid' => $spec['uuid'], 'field_source_key' => $spec['key'], 'reusable' => TRUE]);
       $fields = $spec['fields'];
       $label = ($fields['heading'] ?? '') ?: str_replace('_', ' ', $type);
-      $block->setInfo($label . ' — ' . $spec['key']);
+      $block->setInfo($type === 'homepage_banner' ? 'Homepage banner' : $label . ' — ' . $spec['key']);
       applyHallFields($block, $fields, $refs);
       $block->set('field_needs_review', $page['fields']['needs_review']);
       $block->setPublished()->save();

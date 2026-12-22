@@ -31,7 +31,7 @@ Search Content for the name before creating a Person. Enter the portrait and bio
 1. Open a public page while signed in. Hover over the section or turn on **Edit** in the toolbar. Use the pencil on a block for text and links, or the pencil on a card to edit the underlying record.
 2. For a heading or **View all** link, edit the **Section heading** block. Change the heading, link text and destination. Both News links on home share one field. For a detail-page return link, edit the block below the related list.
 3. Use **Manage listed content** on a View to find records. Administrators also have **Edit view** for filters, ordering and limits.
-4. Use **Content → Add content → Homepage slide** for a new hero image. Set the administrative title, photo and weight. Heading, text and link are optional. Lower weights display first. Unpublish a slide to remove it from rotation.
+4. Use the homepage banner pencil and choose **Edit**. Under **Banner slides**, select slides by title and drag them into the desired order. Set **Interval** in milliseconds (7000 is seven seconds). Save the block. To add a new image, first create a **Homepage slide** under **Content → Add content**, then select it in the banner. Removing a reference leaves the slide and its Media available for reuse.
 5. Use **Content → Blocks** to find a library block by description. The Hall Master spotlight, Leadership banner, address and social links appear in several places. Check the [placement checklist](REVIEW-CHECKLIST.md) before changing shared material.
 
 ## Page structure for site managers

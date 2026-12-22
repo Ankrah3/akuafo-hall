@@ -168,3 +168,7 @@ The content model, editor guide, rebuild instructions and 82-row checklist refle
 Regions 6 was the last successful configuration export. After the session changed, Docker was unavailable at /var/run/docker.sock. DDEV start, export and config status could not run. No Drupal code or configuration changed in this documentation checkpoint. The isolated SQLite database in .qa/blocks-install/second.sqlite contained all 853 exported configuration names and zero imported nodes at interruption.
 
 Next, restore access to the existing DDEV runtime. Verify the isolated database target before running the importer twice there, compare entity counts and check-blocks.php signatures, and verify config status. On the populated site, run Drush status, review the last 50 watchdog entries, export config and confirm clean config status. Do not reinstall the populated site.
+
+## Homepage banner
+
+Replaced the homepage Slides View placement with a reusable Homepage banner block. The importer uses the placement UUID and the three original slide references. Running the setup twice reused the same block. Verified the custom block pencil for Content editor and Administrator, checked the original text, tested slideshow navigation and pause at 360, 768 and 1280 pixels, and checked 25 routes. Config export and status passed. No further banner work is pending.

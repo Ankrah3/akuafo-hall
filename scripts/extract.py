@@ -200,8 +200,8 @@ for index, (slide, desc) in enumerate(zip(home["slides"], slide_descriptions, st
         photo=media(slide["image_url"], desc), weight=index)
 
 page("/home","Akuafo Hall",
-    part("hero_slider",interval=home["carousel_interval"],slides=[
-        part("hero_slide",image=media(s["image_url"],desc)) for s,desc in zip(home["slides"],slide_descriptions,strict=True)]),
+    part("homepage_banner",interval=home["carousel_interval"],
+         banner_slides=[f"node:slide-{i+1}" for i in range(len(home["slides"]))]),
     part("cta_banner",heading=welcome["heading"],copy=welcome["description"],link=link(welcome["link_url"],welcome["link_label"])),
     embed("news_latest","Latest News","/news","View all news"),spotlight(cta=True),
     embed("announcements_home",interval=home["announcement_interval"]),
@@ -293,8 +293,8 @@ for path in list(items):
             name = re.sub('[^a-z0-9]+','_',path.strip('/'))
             spec.update(region=region, placement=f"hall_{name}_{len(page_data['blocks'])+1:02d}")
             page_data['blocks'].append(spec)
-        if block['type'] in ['hero_slider','listing']:
-            display = fields.get('display','slides_block_1')
+        if block['type'] == 'listing':
+            display = fields['display']
             name, mode = display.split('_',1)
             if fields.get('heading'):
                 heading = {k:fields[k] for k in ['heading','intro','link'] if k in fields}

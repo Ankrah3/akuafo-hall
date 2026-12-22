@@ -2,11 +2,11 @@ uuid: 3e84e225-d053-4fe0-9b27-bb8cbf928d4e
 langcode: en
 status: true
 dependencies:
-  config:
-    - views.view.hall_slides
+  content:
+    - 'block_content:homepage_banner:28054707-f56f-5dca-91e0-d37112a79e94'
   module:
+    - block_content
     - system
-    - views
   theme:
     - hall
 id: hall_home_01
@@ -14,14 +14,15 @@ theme: hall
 region: hero
 weight: -30
 provider: null
-plugin: 'views_block:hall_slides-block_1'
+plugin: 'block_content:28054707-f56f-5dca-91e0-d37112a79e94'
 settings:
-  id: 'views_block:hall_slides-block_1'
-  label: hall_home_01
+  id: 'block_content:28054707-f56f-5dca-91e0-d37112a79e94'
+  label: 'Homepage banner'
   label_display: '0'
-  provider: views
-  views_label: ''
-  items_per_page: none
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
 visibility:
   request_path:
     id: request_path

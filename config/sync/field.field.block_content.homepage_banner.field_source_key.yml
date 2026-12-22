@@ -1,0 +1,19 @@
+uuid: c37b00a4-0475-4075-9898-e1eef4677452
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.homepage_banner
+    - field.storage.block_content.field_source_key
+id: block_content.homepage_banner.field_source_key
+field_name: field_source_key
+entity_type: block_content
+bundle: homepage_banner
+label: 'Source key'
+description: 'Managed by the mirror importer.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

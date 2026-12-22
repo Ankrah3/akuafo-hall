@@ -1677,11 +1677,17 @@
       },
       "blocks": [
         {
-          "type": "view",
-          "key": "hall_slides-block_1",
+          "type": "homepage_banner",
           "fields": {
-            "display": "slides_block_1"
+            "interval": 7000,
+            "banner_slides": [
+              "node:slide-1",
+              "node:slide-2",
+              "node:slide-3"
+            ]
           },
+          "key": "/home/homepage_banner/1",
+          "uuid": "28054707-f56f-5dca-91e0-d37112a79e94",
           "region": "hero",
           "placement": "hall_home_01"
         },

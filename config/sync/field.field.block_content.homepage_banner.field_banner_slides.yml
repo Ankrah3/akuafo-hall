@@ -1,0 +1,24 @@
+uuid: 2a0f9e18-5ab0-4306-9103-84b8dc7c0a4e
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.homepage_banner
+    - field.storage.block_content.field_banner_slides
+    - node.type.homepage_slide
+id: block_content.homepage_banner.field_banner_slides
+field_name: field_banner_slides
+entity_type: block_content
+bundle: homepage_banner
+label: 'Banner slides'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      homepage_slide: homepage_slide
+field_type: entity_reference

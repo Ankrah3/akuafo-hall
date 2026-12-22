@@ -20,7 +20,7 @@ Fields are logical names. `?` means optional, `[]` means multiple in editorial o
 
 | Type | Fields beyond common metadata | Purpose and displays |
 |---|---|---|
-| `homepage_slide` | Title for administration, photo, optional heading, formatted copy, link and integer weight | The three hero images appear in weight order through hall_slides.block_1. |
+| `homepage_slide` | Title for administration, photo, optional heading, formatted copy, link and integer weight | The homepage banner selects and orders these records. Weight controls the separate slide listing. |
 | `person` | Title = display name or supplied role placeholder, portrait?, short bio?, bio? (formatted), appointments[] | Full linked profile, static card, linked card and welcome. Bio can be empty. |
 | `office` | Title = office name, card image?, banner?, summary, responsibilities (formatted), weight (integer) | Directory card and detail with Officers View. |
 | `facility` | Title, image, summary?, body? (formatted), facility type? (term), weight | Grid and detail. Use a short body as the summary fallback. Only Library and IT Lab have copy. |
@@ -45,6 +45,7 @@ All page blocks have an editor-facing description, an importer key and a review 
 
 | Type | Fields | Use |
 |---|---|---|
+| `homepage_banner` | Banner slides[] → homepage_slide, interval in milliseconds | The hero region renders selected slides in block order using their card view mode. |
 | `page_hero` | Heading override?, intro?, banner image?, link? | Default to page title. Text-only variant for archives and resources. |
 | `cta_banner` | Heading, text, link | Home introduction and 404 recovery. |
 | `feature_split` | Heading, formatted text, image, image side, badge?, link? | About profile and logo, five story chapters, home story with 1955 badge. No forced year on undated chapters. |
@@ -98,7 +99,7 @@ Use responsive hero sizes, card, thumbnail, portrait and gallery derivatives. Ke
 |---|---|
 | `university`, `networks`, `header`, `action` | University menu, shared Social links, main navigation and newsletter CTA |
 | `highlighted`, `section_nav` | Messages and tabs, About or Leadership menu |
-| `hero`, `welcome`, `news`, `master` | Slides View, introduction CTA, News heading and View, shared Hall Master spotlight |
+| `hero`, `welcome`, `news`, `master` | Homepage banner block, introduction CTA, News heading and View, shared Hall Master spotlight |
 | `announcements`, `events`, `newsletters`, `facilities`, `story` | Pinned notices, events, newsletters, facilities and illustrated story. Heading blocks carry archive links. |
 | `banner`, `content`, `sidebar`, `related` | Inner banner, page blocks and system main content, optional sidebar, staff or related View and return link |
 | `footer`, `explore`, `resources`, `connect`, `closing`, `copyright` | Identity and address, menu columns, social menu, motto and copyright |
@@ -107,7 +108,7 @@ The checkout contained no GRASAG config export. The [public GRASAG homepage](htt
 
 ## Views and route ownership
 
-Each View has the `hall_` prefix. The names below describe the underlying list variants. The five homepage lists use `block_1` and their archives use `page_1`. Slides use `hall_slides.block_1` and `page_1` at /homepage-slides. People uses `block_1` for JCR and `page_1`, `page_2`, `page_3` for Management, Council and past Masters. Offices, FAQs and downloads use `page_1`. Related, combined and staff blocks retain descriptive IDs.
+Each View has the `hall_` prefix. The names below describe the underlying list variants. The five homepage lists use `block_1` and their archives use `page_1`. The slides View retains its standalone `page_1` at /homepage-slides. The homepage uses the `homepage_banner` custom block directly. People uses `block_1` for JCR and `page_1`, `page_2`, `page_3` for Management, Council and past Masters. Offices, FAQs and downloads use `page_1`. Related, combined and staff blocks retain descriptive IDs.
 
 The Main content block renders each Views page or detail node. The other pages use named routes in hall_layout.routing.yml with an empty controller. Former landing nodes and section blocks are unpublished. Historical field definitions remain for revision preservation. Clean imports create no legacy content. Only Person appointments are active paragraphs.
 

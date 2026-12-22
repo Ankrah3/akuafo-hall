@@ -143,6 +143,10 @@ function hall_layout() {
 function hall_section_variables(&$variables, $p, $parent) {
   $type = $p->bundle();
   $variables['layout'] = hall_layout();
+  if ($type === 'homepage_banner') {
+    $slides = $variables['content']['field_banner_slides'] ?? [];
+    $variables['slide_count'] = count(Drupal\Core\Render\Element::children($slides));
+  }
   if ($p->hasField('field_image')) {
     $style = $type === 'page_hero' ? 'hero' : 'gallery';
     $variables['image'] = hall_media($p->field_image->entity, $style);

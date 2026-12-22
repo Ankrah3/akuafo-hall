@@ -129,3 +129,7 @@ Keep pre-migration nodes and blocks unpublished, with former fields hidden to pr
 ### Regions 7: handoff and verification
 
 The checklist now reads the route and placement manifest directly. Each entry names the region and placement ID, the route owner or node type and the relevant Views display. The SQLite test copy used the SQLite driver instead of MySQL. The project export retains the DDEV MySQL configuration. Rebuild tests must use an isolated database.
+
+### Homepage banner
+
+Use the reusable homepage_banner block in the existing hall_home_01 placement. It references ordered Homepage slide nodes directly and stores the rotation interval. The slide records retain their Media, optional copy and links. The independent slide archive still sorts by weight. Its View has no role in rendering the homepage.
