@@ -60,3 +60,7 @@ Completed the 82-URL review checklist, editor and rebuild guides. The final brow
 ## Review A1: verify toolbar access and allow editing shared blocks
 
 Verified all three modules and both roles. Next, restore the document and toolbar spacing.
+
+## Review A2: preserve Drupal page attachments and toolbar spacing
+
+Added Hall HTML and restricted navigation markup to site menus. Next, contextual render regions.

@@ -221,3 +221,10 @@ function hall_paragraph_view_alter(&$build, $entity, $display) {
     CacheableMetadata::createFromRenderArray($build)->addCacheableDependency($person)->applyTo($build);
   }
 }
+
+/** Keep administrative menus on Drupal's standard templates. */
+function hall_theme_suggestions_menu_alter(&$suggestions, $variables) {
+  if (in_array($variables['menu_name'], ['main', 'university', 'social', 'header-cta', 'about', 'leadership', 'footer-explore', 'footer-student-resources'], TRUE)) {
+    $suggestions[] = 'menu__hall';
+  }
+}

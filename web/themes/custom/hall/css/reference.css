@@ -82,13 +82,6 @@ img,svg {
 .skip-link:focus {
   transform: none;
 }
-.drupal-system-content {
-  position: relative;
-  z-index: 5;
-}
-.drupal-system-content>div:not([data-drupal-messages]) {
-  display: none;
-}
 .university-bar {
   background: var(--hall-green);
   color: var(--white);

@@ -25,3 +25,7 @@ Retain content, header and footer responsibilities. Replace the old search, spot
 ### Review A1: verify toolbar access and allow editing shared blocks
 
 Administrator inherits all permissions. Editors can update the three existing Hall block types without administering block placement or Views.
+
+### Review A2: preserve Drupal page attachments and toolbar spacing
+
+The inherited Classy template already included top and bottom attachments. Keep these explicit in Hall and let Drupal calculate toolbar displacement with the header in normal flow.

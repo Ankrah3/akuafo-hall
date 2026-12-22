@@ -64,3 +64,12 @@ img { height: auto; }
   .announcement-slide__content { padding-block: 48px 88px; }
   .home-story__year { right: 10px; bottom: 0; }
 }
+
+/* Core manages the toolbar tray and its horizontal and vertical displacement. */
+body.toolbar-fixed, body.toolbar-tray-open {
+  width: auto;
+  overflow-x: visible;
+}
+.site-header { position: relative; }
+html { scroll-padding-top: var(--drupal-displace-offset-top, 0px); }
+.skip-link:focus { top: calc(var(--drupal-displace-offset-top, 0px) + 10px); }
