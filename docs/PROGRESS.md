@@ -56,3 +56,7 @@ Replaced legacy templates, assets, settings and regions. Placed blocks and disab
 ## Phase 5 and 2.11: verify the rebuild, editor access and all reference routes
 
 Completed the 82-URL review checklist, editor and rebuild guides. The final browser run passed 18 page and viewport combinations and the intentional 404. All 60 non-home snapshot pages matched normalized main text. Configuration is exported. Next is owner review of the checklist and outstanding placeholders, plus resolution of the core advisory before deployment.
+
+## Review A1: verify toolbar access and allow editing shared blocks
+
+Verified all three modules and both roles. Next, restore the document and toolbar spacing.

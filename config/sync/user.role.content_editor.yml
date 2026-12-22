@@ -3,6 +3,9 @@ langcode: en
 status: true
 dependencies:
   config:
+    - block_content.type.brand_tagline
+    - block_content.type.contact_info
+    - block_content.type.enquiry
     - filter.format.basic_html
     - media.type.document
     - media.type.image
@@ -20,6 +23,7 @@ dependencies:
     - node.type.person
     - taxonomy.vocabulary.tags
   module:
+    - block_content
     - comment
     - contextual
     - file
@@ -38,6 +42,7 @@ weight: 2
 is_admin: false
 permissions:
   - 'access administration pages'
+  - 'access block library'
   - 'access content overview'
   - 'access contextual links'
   - 'access files overview'
@@ -65,8 +70,11 @@ permissions:
   - 'delete own page content'
   - 'delete page revisions'
   - 'edit any announcement content'
+  - 'edit any brand_tagline block content'
+  - 'edit any contact_info block content'
   - 'edit any document media'
   - 'edit any download content'
+  - 'edit any enquiry block content'
   - 'edit any event content'
   - 'edit any facility content'
   - 'edit any faq content'

@@ -21,3 +21,7 @@ Retain content, header and footer responsibilities. Replace the old search, spot
 - The isolated install used a fresh SQLite database inside the project to avoid touching the DDEV database. Only the database driver entry differed for that test. The committed sync directory targets MySQL. Persisted display and Redirect defaults were normalized after comparing both exports.
 - Composer's machine-specific installed package inventories are excluded from Git so a new checkout does not advertise missing contributed modules as installed. The lockfile pins packages. Guzzle and Twig were updated within their existing constraints. Composer still reports PKSA-jny8-frgs-hf8q for Drupal core 10.6.24. A trial core update could not resolve a compatible version under the requested constraints. Resolve this before production deployment.
 - Placeholder details retain the original wording. The missing gallery slots share the crest, and the three unlabeled slideshow images use descriptions based on local inspection. The event section keeps its heading and archive link when no date qualifies. The notice carousel has an extra pause control and sizes to the longest notice to avoid mobile overlap.
+
+### Review A1: verify toolbar access and allow editing shared blocks
+
+Administrator inherits all permissions. Editors can update the three existing Hall block types without administering block placement or Views.
