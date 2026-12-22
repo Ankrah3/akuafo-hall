@@ -109,3 +109,7 @@ No docs/reference-grasag export was present. Public GRASAG markup shows hero, co
 ### Regions 2: create Homepage slide nodes and a hero View
 
 Use homepage_slide with photo, optional heading, copy, link and weight. Keep the mirrored image descriptions as administrative titles. Editors can publish or reorder slides individually.
+
+### Regions 3: add native page displays and contextual filters
+
+Use the public GRASAG block_1 and page_1 convention within the established hall_ namespace. Keep existing sort, access, roster and date rules. People has additional pages for Council and past Masters.

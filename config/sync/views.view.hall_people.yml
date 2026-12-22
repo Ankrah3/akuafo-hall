@@ -82,6 +82,101 @@ display:
         - 'user.node_grants:view'
         - user.permissions
       tags: {  }
+  block_1:
+    id: block_1
+    display_title: Jcr
+    display_plugin: block
+    position: 6
+    display_options:
+      pager:
+        type: none
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: none
+      sorts:
+        field_weight_value:
+          id: field_weight_value
+          table: paragraph__field_weight
+          field: field_weight_value
+          relationship: field_appointments
+          plugin_id: standard
+          order: ASC
+        nid:
+          id: nid
+          table: node_field_data
+          field: nid
+          relationship: none
+          plugin_id: standard
+          order: ASC
+      arguments:
+        field_group_target_id:
+          id: field_group_target_id
+          table: paragraph__field_group
+          field: field_group_target_id
+          relationship: field_appointments
+          plugin_id: entity_target_id
+          default_action: 'not found'
+          target_entity_type_id: taxonomy_term
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          relationship: none
+          plugin_id: boolean
+          value: '1'
+          group: 1
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          relationship: none
+          plugin_id: bundle
+          value:
+            person: person
+          group: 1
+        field_welcome_value:
+          id: field_welcome_value
+          table: paragraph__field_welcome
+          field: field_welcome_value
+          relationship: field_appointments
+          plugin_id: string
+          operator: empty
+          group: 1
+      style:
+        type: default
+      row:
+        type: 'entity:node'
+        options:
+          view_mode: card
+      query:
+        type: views_query
+      defaults:
+        pager: false
+        sorts: false
+        arguments: false
+        filters: false
+        filter_groups: false
+      relationships:
+        field_appointments:
+          id: field_appointments
+          table: node__field_appointments
+          field: field_appointments
+          relationship: none
+          plugin_id: standard
+          required: true
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }
   council:
     id: council
     display_title: Council
@@ -343,6 +438,276 @@ display:
           plugin_id: standard
           required: true
       display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }
+  page_1:
+    id: page_1
+    display_title: 'Page /management/management'
+    display_plugin: page
+    position: 7
+    display_options:
+      title: Management
+      pager:
+        type: none
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: none
+      sorts:
+        field_weight_value:
+          id: field_weight_value
+          table: paragraph__field_weight
+          field: field_weight_value
+          relationship: field_appointments
+          plugin_id: standard
+          order: ASC
+        nid:
+          id: nid
+          table: node_field_data
+          field: nid
+          relationship: none
+          plugin_id: standard
+          order: ASC
+      arguments:
+        field_group_target_id:
+          id: field_group_target_id
+          table: paragraph__field_group
+          field: field_group_target_id
+          relationship: field_appointments
+          plugin_id: entity_target_id
+          default_action: 'not found'
+          target_entity_type_id: taxonomy_term
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          relationship: none
+          plugin_id: boolean
+          value: '1'
+          group: 1
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          relationship: none
+          plugin_id: bundle
+          value:
+            person: person
+          group: 1
+      style:
+        type: default
+      row:
+        type: 'entity:node'
+        options:
+          view_mode: card
+      query:
+        type: views_query
+      defaults:
+        title: false
+        pager: false
+        sorts: false
+        arguments: false
+        filters: false
+        filter_groups: false
+      relationships:
+        field_appointments:
+          id: field_appointments
+          table: node__field_appointments
+          field: field_appointments
+          relationship: none
+          plugin_id: standard
+          required: true
+      display_extenders: {  }
+      path: management/management
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }
+  page_2:
+    id: page_2
+    display_title: 'Page /management/hall-council'
+    display_plugin: page
+    position: 8
+    display_options:
+      title: 'Hall council'
+      pager:
+        type: none
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: none
+      sorts:
+        field_weight_value:
+          id: field_weight_value
+          table: paragraph__field_weight
+          field: field_weight_value
+          relationship: field_appointments
+          plugin_id: standard
+          order: ASC
+        nid:
+          id: nid
+          table: node_field_data
+          field: nid
+          relationship: none
+          plugin_id: standard
+          order: ASC
+      arguments:
+        field_group_target_id:
+          id: field_group_target_id
+          table: paragraph__field_group
+          field: field_group_target_id
+          relationship: field_appointments
+          plugin_id: entity_target_id
+          default_action: 'not found'
+          target_entity_type_id: taxonomy_term
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          relationship: none
+          plugin_id: boolean
+          value: '1'
+          group: 1
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          relationship: none
+          plugin_id: bundle
+          value:
+            person: person
+          group: 1
+      style:
+        type: default
+      row:
+        type: 'entity:node'
+        options:
+          view_mode: card
+      query:
+        type: views_query
+      defaults:
+        title: false
+        pager: false
+        sorts: false
+        arguments: false
+        filters: false
+        filter_groups: false
+      relationships:
+        field_appointments:
+          id: field_appointments
+          table: node__field_appointments
+          field: field_appointments
+          relationship: none
+          plugin_id: standard
+          required: true
+      display_extenders: {  }
+      path: management/hall-council
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags: {  }
+  page_3:
+    id: page_3
+    display_title: 'Page /about/past-hall-masters'
+    display_plugin: page
+    position: 9
+    display_options:
+      title: 'Past hall masters'
+      pager:
+        type: none
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: none
+      sorts:
+        field_start_year_value:
+          id: field_start_year_value
+          table: paragraph__field_start_year
+          field: field_start_year_value
+          relationship: field_appointments
+          plugin_id: standard
+          order: ASC
+        nid:
+          id: nid
+          table: node_field_data
+          field: nid
+          relationship: none
+          plugin_id: standard
+          order: ASC
+      arguments:
+        field_group_target_id:
+          id: field_group_target_id
+          table: paragraph__field_group
+          field: field_group_target_id
+          relationship: field_appointments
+          plugin_id: entity_target_id
+          default_action: 'not found'
+          target_entity_type_id: taxonomy_term
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          relationship: none
+          plugin_id: boolean
+          value: '1'
+          group: 1
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          relationship: none
+          plugin_id: bundle
+          value:
+            person: person
+          group: 1
+      style:
+        type: default
+      row:
+        type: 'entity:node'
+        options:
+          view_mode: card
+      query:
+        type: views_query
+      defaults:
+        title: false
+        pager: false
+        sorts: false
+        arguments: false
+        filters: false
+        filter_groups: false
+      relationships:
+        field_appointments:
+          id: field_appointments
+          table: node__field_appointments
+          field: field_appointments
+          relationship: none
+          plugin_id: standard
+          required: true
+      display_extenders: {  }
+      path: about/past-hall-masters
     cache_metadata:
       max-age: -1
       contexts:

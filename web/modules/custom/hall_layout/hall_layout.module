@@ -22,3 +22,65 @@ function hall_layout_contextual_links_view_alter(&$element, $items) {
     $element['#links']['hall-items'] = ['title' => t('Manage listed content'), 'url' => $url];
   }
 }
+
+/** Map standard display IDs to the card variants used by the Hall theme. */
+function hall_layout_displays() {
+  return [
+    'news' => ['block_1' => ['latest', NULL], 'page_1' => ['all', '/news']],
+    'announcements' => ['block_1' => ['home', NULL], 'page_1' => ['all', '/announcements']],
+    'newsletters' => ['block_1' => ['latest', NULL], 'page_1' => ['all', '/newsletters']],
+    'events' => ['block_1' => ['upcoming', NULL], 'page_1' => ['all', '/events']],
+    'facilities' => ['block_1' => ['home', NULL], 'page_1' => ['all', '/about/facilities']],
+    'people' => [
+      'block_1' => ['jcr', NULL],
+      'page_1' => ['management', '/management/management'],
+      'page_2' => ['council', '/management/hall-council'],
+      'page_3' => ['past', '/about/past-hall-masters'],
+    ],
+    'offices' => ['page_1' => ['all', '/management/offices']],
+    'faqs' => ['page_1' => ['all', '/faqs']],
+    'downloads' => ['page_1' => ['all', '/forms-downloads']],
+    'slides' => ['page_1' => ['block_1', '/homepage-slides']],
+  ];
+}
+
+function hall_layout_mode($view, $display) {
+  return hall_layout_displays()[substr($view->id(), 5)][$display][0] ?? $display;
+}
+
+/** Supply roster, current node and category filters to actual block and page displays. */
+function hall_layout_views_pre_view($view, $display_id, &$args) {
+  if (!str_starts_with($view->id(), 'hall_')) {
+    return;
+  }
+  $mode = hall_layout_mode($view, $display_id);
+  $node = Drupal::routeMatch()->getParameter('node');
+  if ($view->id() === 'hall_people' && empty($args[0])) {
+    $groups = ['past' => 'Past Hall Masters', 'management' => 'Akuafo Hall Management', 'council' => 'Hall Council Members', 'jcr' => 'JCR Executives', 'staff' => 'Officers'];
+    if (isset($groups[$mode])) {
+      $terms = Drupal::entityTypeManager()->getStorage('taxonomy_term')->loadByProperties(['vid' => 'person_group', 'name' => $groups[$mode]]);
+      $args = [$terms ? reset($terms)->id() : 0];
+      if ($mode === 'staff') {
+        $args[] = $node instanceof Drupal\node\NodeInterface ? $node->id() : 0;
+      }
+    }
+  }
+  if ($mode === 'related' && empty($args[0]) && $node instanceof Drupal\node\NodeInterface) {
+    $args = [$node->id()];
+  }
+  if ($view->id() === 'hall_news' && $mode === 'all' && ($category = Drupal::request()->query->getInt('category'))) {
+    $args = [$category];
+  }
+}
+
+function hall_layout_block_build_alter(&$build, $plugin) {
+  if (str_starts_with($plugin->getPluginId(), 'views_block:hall_')) {
+    $build['#cache']['contexts'][] = 'route';
+    $build['#cache']['contexts'][] = 'url.query_args';
+    $build['#cache']['tags'][] = 'taxonomy_term_list';
+    $build['#cache']['tags'][] = 'node_list';
+    if (in_array($plugin->getDerivativeId(), ['hall_events-block_1','hall_events-past','hall_announcements-block_1'])) {
+      $build['#cache']['max-age'] = 300;
+    }
+  }
+}

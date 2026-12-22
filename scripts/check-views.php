@@ -11,9 +11,10 @@ foreach (Drupal\views\Entity\View::loadMultiple() as $id => $view) {
     if ($display === 'default') {
       continue;
     }
+    $mode = hall_layout_mode($view, $display);
     $args = [];
     if ($id === 'hall_people') {
-      $terms = Drupal::entityTypeManager()->getStorage('taxonomy_term')->loadByProperties(['vid' => 'person_group','name' => $groups[$display]]);
+      $terms = Drupal::entityTypeManager()->getStorage('taxonomy_term')->loadByProperties(['vid' => 'person_group','name' => $groups[$mode]]);
       $args[] = reset($terms)->id();
       if ($display === 'staff') {
         $args[] = current(Drupal::entityQuery('node')->accessCheck(FALSE)->condition('field_source_key', 'hall:91')->execute());

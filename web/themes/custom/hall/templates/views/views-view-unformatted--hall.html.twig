@@ -1,4 +1,11 @@
 {{ title_prefix }}{{ title_suffix }}
+{% if display == 'slides_block_1' %}
+  {{ attach_library('hall/carousel') }}
+  <section class="hero" data-slider="7000" aria-label="{{ 'Featured images'|t }}">
+    <div class="hero__slides">{% for row in rows %}{{ row.content }}{% endfor %}</div>
+    <div class="hero__dots">{% include '@hall/components/controls.html.twig' with {total:rows|length} %}</div>
+  </section>
+{% else %}
 {% set grids = {
   news_latest:'news-layout', newsletters_latest:'home-newsletters__grid', newsletters_all:'newsletter-library-list',
   events_upcoming:'events-layout', announcements_home:'announcement-carousel__slides',
@@ -19,3 +26,4 @@
   {% endfor %}
 </div>
 {% if display == 'announcements_home' %}<div class="announcement-carousel__dots">{% include '@hall/components/controls.html.twig' with {total:rows|length} %}</div>{% endif %}
+{% endif %}

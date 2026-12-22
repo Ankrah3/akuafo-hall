@@ -144,3 +144,7 @@ Verified 79 placements on the 25 source landing pages before replacement. Added 
 ## Regions 2: create Homepage slide nodes and a hero View
 
 Created three weighted slide nodes referencing the original Media. Next, archive page displays and route ownership.
+
+## Regions 3: add native page displays and contextual filters
+
+Added page displays to all ten list Views and block_1 for primary homepage and JCR lists. Next, switch paths to native routes and placements.

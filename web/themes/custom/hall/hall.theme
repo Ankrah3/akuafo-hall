@@ -220,15 +220,16 @@ function hall_preprocess_views_view_unformatted(&$variables) {
   if (!str_starts_with($view->id(), 'hall_')) {
     return;
   }
-  $variables['display'] = substr($view->id(), 5) . '_' . $view->current_display;
-  $variables['mode'] = $view->current_display;
+  $mode = hall_layout_mode($view, $view->current_display);
+  $variables['display'] = substr($view->id(), 5) . '_' . $mode;
+  $variables['mode'] = $mode;
   foreach ($view->result as $i => $row) {
     $card = hall_card($row->_entity, $view->args[0] ?? NULL, $view->args[1] ?? NULL);
     $variables['cards'][] = $card;
     $build = &$variables['rows'][$i]['content'];
     $build['#hall_row'] = [
       'c' => $card, 'index' => $i + 1, 'reverse' => $i % 2,
-      'mode' => $view->current_display, 'display' => $variables['display'],
+      'mode' => $mode, 'display' => $variables['display'],
     ];
     // The same record has different markup by display, position and roster.
     unset($build['#cache']['keys']);
