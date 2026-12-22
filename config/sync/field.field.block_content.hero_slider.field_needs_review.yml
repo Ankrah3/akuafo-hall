@@ -1,0 +1,21 @@
+uuid: 0d35783d-66f1-4ca3-ba96-d5a8a94a1a18
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.hero_slider
+    - field.storage.block_content.field_needs_review
+id: block_content.hero_slider.field_needs_review
+field_name: field_needs_review
+entity_type: block_content
+bundle: hero_slider
+label: 'Needs review'
+description: 'Flag incomplete, provisional or conflicting source material.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

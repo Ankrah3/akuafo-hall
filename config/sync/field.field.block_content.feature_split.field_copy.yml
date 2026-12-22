@@ -1,0 +1,22 @@
+uuid: d16d9b8c-317e-49c3-9018-b2a19c90ec3b
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.feature_split
+    - field.storage.block_content.field_copy
+  module:
+    - text
+id: block_content.feature_split.field_copy
+field_name: field_copy
+entity_type: block_content
+bundle: feature_split
+label: Copy
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

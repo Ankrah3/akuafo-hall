@@ -1,0 +1,28 @@
+uuid: d342770f-51e1-4072-b17e-15f73881b4ab
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.listing
+    - field.storage.block_content.field_category
+    - taxonomy.vocabulary.download_category
+    - taxonomy.vocabulary.faq_category
+    - taxonomy.vocabulary.news_category
+id: block_content.listing.field_category
+field_name: field_category
+entity_type: block_content
+bundle: listing
+label: Category
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      news_category: news_category
+      faq_category: faq_category
+      download_category: download_category
+field_type: entity_reference

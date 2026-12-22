@@ -1,0 +1,38 @@
+uuid: bb8ce7b7-9c86-4e59-903a-e3c63f3f7f13
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.hero_slider
+    - field.field.block_content.hero_slider.field_interval
+    - field.field.block_content.hero_slider.field_needs_review
+    - field.field.block_content.hero_slider.field_slides
+    - field.field.block_content.hero_slider.field_source_key
+  module:
+    - entity_reference_revisions
+id: block_content.hero_slider.default
+targetEntityType: block_content
+bundle: hero_slider
+mode: default
+content:
+  field_interval:
+    type: number_integer
+    label: hidden
+    settings:
+      thousand_separator: ''
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_slides:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_needs_review: true
+  field_source_key: true

@@ -45,3 +45,7 @@ Core one-column sections cover the mirror. Editors can override landing pages on
 ### Review B1 revision: remove Layout Builder and restore type displays
 
 The latest instruction supersedes B1. Use core entity displays for detail types and an ordered list of reusable content blocks on each landing node. This keeps page ordering in the editor form without site configuration privileges. Theme regions retain global block placements.
+
+### Review B2: create reusable block types and ordered page references
+
+Use a field formatter backed by Drupal’s BlockViewBuilder to preserve plugin access checks, cache metadata, contextual actions and theme hooks. The listing block selects an existing Views block display. Site-wide blocks remain under Block layout.

@@ -1,0 +1,24 @@
+uuid: a1b6703c-7191-46a0-b1ba-8e340fb3961d
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.message_spotlight
+    - field.storage.block_content.field_person
+    - node.type.person
+id: block_content.message_spotlight.field_person
+field_name: field_person
+entity_type: block_content
+bundle: message_spotlight
+label: Person
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      person: person
+field_type: entity_reference

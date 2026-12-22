@@ -4,8 +4,19 @@ status: true
 dependencies:
   config:
     - block_content.type.brand_tagline
+    - block_content.type.callout
     - block_content.type.contact_info
+    - block_content.type.cta_banner
     - block_content.type.enquiry
+    - block_content.type.feature_split
+    - block_content.type.figure
+    - block_content.type.hero_slider
+    - block_content.type.listing
+    - block_content.type.message_spotlight
+    - block_content.type.page_hero
+    - block_content.type.rich_text
+    - block_content.type.section_heading
+    - block_content.type.social_links
     - filter.format.basic_html
     - media.type.document
     - media.type.image
@@ -50,18 +61,29 @@ permissions:
   - 'access toolbar'
   - 'create announcement content'
   - 'create article content'
+  - 'create callout block content'
+  - 'create cta_banner block content'
   - 'create document media'
   - 'create download content'
   - 'create event content'
   - 'create facility content'
   - 'create faq content'
+  - 'create feature_split block content'
+  - 'create figure block content'
+  - 'create hero_slider block content'
   - 'create image media'
   - 'create landing_page content'
+  - 'create listing block content'
+  - 'create message_spotlight block content'
   - 'create news content'
   - 'create newsletter content'
   - 'create office content'
   - 'create page content'
+  - 'create page_hero block content'
   - 'create person content'
+  - 'create rich_text block content'
+  - 'create section_heading block content'
+  - 'create social_links block content'
   - 'create terms in tags'
   - 'create url aliases'
   - 'delete article revisions'
@@ -71,19 +93,30 @@ permissions:
   - 'delete page revisions'
   - 'edit any announcement content'
   - 'edit any brand_tagline block content'
+  - 'edit any callout block content'
   - 'edit any contact_info block content'
+  - 'edit any cta_banner block content'
   - 'edit any document media'
   - 'edit any download content'
   - 'edit any enquiry block content'
   - 'edit any event content'
   - 'edit any facility content'
   - 'edit any faq content'
+  - 'edit any feature_split block content'
+  - 'edit any figure block content'
+  - 'edit any hero_slider block content'
   - 'edit any image media'
   - 'edit any landing_page content'
+  - 'edit any listing block content'
+  - 'edit any message_spotlight block content'
   - 'edit any news content'
   - 'edit any newsletter content'
   - 'edit any office content'
+  - 'edit any page_hero block content'
   - 'edit any person content'
+  - 'edit any rich_text block content'
+  - 'edit any section_heading block content'
+  - 'edit any social_links block content'
   - 'edit own announcement content'
   - 'edit own article content'
   - 'edit own comments'

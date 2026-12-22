@@ -1,0 +1,25 @@
+uuid: 1704e2e2-2f0c-49cf-85ac-11ea4b70f41d
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.social_links
+    - field.field.block_content.social_links.field_heading
+    - field.field.block_content.social_links.field_needs_review
+    - field.field.block_content.social_links.field_source_key
+id: block_content.social_links.default
+targetEntityType: block_content
+bundle: social_links
+mode: default
+content:
+  field_heading:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_needs_review: true
+  field_source_key: true

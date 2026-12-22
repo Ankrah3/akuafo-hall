@@ -1,0 +1,21 @@
+uuid: 83296c81-34ae-42fd-b45e-fe571f3631f8
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.listing
+    - field.storage.block_content.field_display
+  module:
+    - options
+id: block_content.listing.field_display
+field_name: field_display
+entity_type: block_content
+bundle: listing
+label: Display
+description: 'Choose a live list. Empty lists are hidden.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

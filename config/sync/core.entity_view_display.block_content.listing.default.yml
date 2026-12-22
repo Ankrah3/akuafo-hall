@@ -1,0 +1,76 @@
+uuid: b5fa61e2-d53f-4ad2-9c4c-91480efefec8
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.listing
+    - field.field.block_content.listing.field_category
+    - field.field.block_content.listing.field_display
+    - field.field.block_content.listing.field_heading
+    - field.field.block_content.listing.field_interval
+    - field.field.block_content.listing.field_intro
+    - field.field.block_content.listing.field_link
+    - field.field.block_content.listing.field_needs_review
+    - field.field.block_content.listing.field_source_key
+  module:
+    - link
+    - options
+id: block_content.listing.default
+targetEntityType: block_content
+bundle: listing
+mode: default
+content:
+  field_category:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_display:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_heading:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_interval:
+    type: number_integer
+    label: hidden
+    settings:
+      thousand_separator: ''
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_intro:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden:
+  field_needs_review: true
+  field_source_key: true

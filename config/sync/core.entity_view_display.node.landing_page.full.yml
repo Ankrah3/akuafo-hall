@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.full
+    - field.field.node.landing_page.field_blocks
     - field.field.node.landing_page.field_needs_review
     - field.field.node.landing_page.field_sections
     - field.field.node.landing_page.field_source_key
@@ -11,12 +12,20 @@ dependencies:
     - node.type.landing_page
   module:
     - entity_reference_revisions
+    - hall_layout
     - user
 id: node.landing_page.full
 targetEntityType: node
 bundle: landing_page
 mode: full
 content:
+  field_blocks:
+    type: hall_blocks
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
   field_sections:
     type: entity_reference_revisions_entity_view
     label: hidden
@@ -26,13 +35,6 @@ content:
     third_party_settings: {  }
     weight: 1
     region: content
-  field_summary:
-    type: basic_string
-    label: hidden
-    settings: {  }
-    third_party_settings: {  }
-    weight: 0
-    region: content
   links:
     settings: {  }
     third_party_settings: {  }
@@ -41,4 +43,4 @@ content:
 hidden:
   field_needs_review: true
   field_source_key: true
-  layout_builder__layout: true
+  field_summary: true

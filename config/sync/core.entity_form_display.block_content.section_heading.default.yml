@@ -1,0 +1,59 @@
+uuid: 8ad5515d-22d4-4bc0-871d-546ce3ca634b
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.section_heading
+    - field.field.block_content.section_heading.field_heading
+    - field.field.block_content.section_heading.field_intro
+    - field.field.block_content.section_heading.field_link
+    - field.field.block_content.section_heading.field_needs_review
+    - field.field.block_content.section_heading.field_source_key
+  module:
+    - link
+id: block_content.section_heading.default
+targetEntityType: block_content
+bundle: section_heading
+mode: default
+content:
+  field_heading:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_intro:
+    type: string_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_link:
+    type: link_default
+    weight: 4
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_needs_review:
+    type: boolean_checkbox
+    weight: 6
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  info:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  field_source_key: true

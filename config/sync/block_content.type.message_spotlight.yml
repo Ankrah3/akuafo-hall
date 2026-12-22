@@ -1,0 +1,8 @@
+uuid: 518265c4-d0f3-4871-8285-90267442ff17
+langcode: en
+status: true
+dependencies: {  }
+id: message_spotlight
+label: 'Message spotlight'
+revision: true
+description: null

@@ -1,0 +1,8 @@
+uuid: 242595e8-7e9b-4a5d-9342-0ac8b7872155
+langcode: en
+status: true
+dependencies: {  }
+id: page_hero
+label: 'Page hero'
+revision: true
+description: null

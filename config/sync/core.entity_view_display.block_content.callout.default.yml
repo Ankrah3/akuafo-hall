@@ -1,0 +1,44 @@
+uuid: 6903b7a7-c779-4260-bd2c-31f5645d8d01
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.callout
+    - field.field.block_content.callout.field_badge
+    - field.field.block_content.callout.field_copy
+    - field.field.block_content.callout.field_heading
+    - field.field.block_content.callout.field_needs_review
+    - field.field.block_content.callout.field_source_key
+  module:
+    - text
+id: block_content.callout.default
+targetEntityType: block_content
+bundle: callout
+mode: default
+content:
+  field_badge:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_copy:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_heading:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_needs_review: true
+  field_source_key: true

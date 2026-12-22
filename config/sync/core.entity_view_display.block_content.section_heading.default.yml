@@ -1,0 +1,48 @@
+uuid: 1538d5e0-edfa-436d-bfc7-2b9cd94445fb
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.section_heading
+    - field.field.block_content.section_heading.field_heading
+    - field.field.block_content.section_heading.field_intro
+    - field.field.block_content.section_heading.field_link
+    - field.field.block_content.section_heading.field_needs_review
+    - field.field.block_content.section_heading.field_source_key
+  module:
+    - link
+id: block_content.section_heading.default
+targetEntityType: block_content
+bundle: section_heading
+mode: default
+content:
+  field_heading:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_intro:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  field_needs_review: true
+  field_source_key: true

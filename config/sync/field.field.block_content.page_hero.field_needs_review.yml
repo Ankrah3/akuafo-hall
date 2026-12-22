@@ -1,0 +1,21 @@
+uuid: 17cb2c2e-5c3d-4f7a-8768-b9fac3927a5c
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.page_hero
+    - field.storage.block_content.field_needs_review
+id: block_content.page_hero.field_needs_review
+field_name: field_needs_review
+entity_type: block_content
+bundle: page_hero
+label: 'Needs review'
+description: 'Flag incomplete, provisional or conflicting source material.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

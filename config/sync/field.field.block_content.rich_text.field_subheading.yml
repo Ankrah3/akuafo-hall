@@ -1,0 +1,21 @@
+uuid: 64dc3336-c4ee-4d17-afd9-8418257d39af
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.rich_text
+    - field.storage.block_content.field_subheading
+id: block_content.rich_text.field_subheading
+field_name: field_subheading
+entity_type: block_content
+bundle: rich_text
+label: Subheading
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

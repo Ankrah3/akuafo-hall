@@ -1,0 +1,19 @@
+uuid: 8274e564-d8c6-4010-a5a9-adf932e65f04
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.listing
+    - field.storage.block_content.field_intro
+id: block_content.listing.field_intro
+field_name: field_intro
+entity_type: block_content
+bundle: listing
+label: Intro
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

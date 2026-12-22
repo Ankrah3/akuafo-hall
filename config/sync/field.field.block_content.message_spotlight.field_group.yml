@@ -1,0 +1,24 @@
+uuid: c3f73bc4-095d-4b53-a12a-3e4dcdf51ca7
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.message_spotlight
+    - field.storage.block_content.field_group
+    - taxonomy.vocabulary.person_group
+id: block_content.message_spotlight.field_group
+field_name: field_group
+entity_type: block_content
+bundle: message_spotlight
+label: Group
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      person_group: person_group
+field_type: entity_reference

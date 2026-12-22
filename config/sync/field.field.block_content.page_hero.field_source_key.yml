@@ -1,0 +1,19 @@
+uuid: 38a1c61c-d1aa-4d50-bb97-991913a45334
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.page_hero
+    - field.storage.block_content.field_source_key
+id: block_content.page_hero.field_source_key
+field_name: field_source_key
+entity_type: block_content
+bundle: page_hero
+label: 'Source key'
+description: 'Managed by the mirror importer.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,19 @@
+uuid: f2ef8a11-1e4c-4b9d-816a-05a7a3c97947
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.message_spotlight
+    - field.storage.block_content.field_heading
+id: block_content.message_spotlight.field_heading
+field_name: field_heading
+entity_type: block_content
+bundle: message_spotlight
+label: Heading
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

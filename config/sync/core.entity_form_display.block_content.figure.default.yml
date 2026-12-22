@@ -1,0 +1,59 @@
+uuid: e88af4a5-0326-4fba-91d7-149cb4ae7b55
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.figure
+    - field.field.block_content.figure.field_caption
+    - field.field.block_content.figure.field_copy
+    - field.field.block_content.figure.field_image
+    - field.field.block_content.figure.field_needs_review
+    - field.field.block_content.figure.field_source_key
+  module:
+    - media_library
+    - text
+id: block_content.figure.default
+targetEntityType: block_content
+bundle: figure
+mode: default
+content:
+  field_caption:
+    type: string_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_copy:
+    type: text_textarea
+    weight: 4
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_image:
+    type: media_library_widget
+    weight: 2
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_needs_review:
+    type: boolean_checkbox
+    weight: 6
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  info:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  field_source_key: true

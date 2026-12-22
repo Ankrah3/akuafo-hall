@@ -1,0 +1,8 @@
+uuid: b6e85c45-a732-4208-8ff2-dc85fc6a7768
+langcode: en
+status: true
+dependencies: {  }
+id: hero_slider
+label: 'Hero slider'
+revision: true
+description: null

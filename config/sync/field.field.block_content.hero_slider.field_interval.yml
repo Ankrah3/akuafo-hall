@@ -1,0 +1,23 @@
+uuid: d5f60717-acb7-4302-a5de-981dfb5b099c
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.hero_slider
+    - field.storage.block_content.field_interval
+id: block_content.hero_slider.field_interval
+field_name: field_interval
+entity_type: block_content
+bundle: hero_slider
+label: Interval
+description: 'Time between slides in milliseconds.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

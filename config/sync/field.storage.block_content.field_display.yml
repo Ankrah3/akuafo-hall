@@ -1,0 +1,84 @@
+uuid: 7cb1dbdb-79c3-44bc-85e1-31025bd308ff
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+    - options
+id: block_content.field_display
+field_name: field_display
+entity_type: block_content
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: news_latest
+      label: 'News — latest'
+    -
+      value: news_all
+      label: 'News — all'
+    -
+      value: news_combined
+      label: 'News — combined'
+    -
+      value: events_upcoming
+      label: 'Events — upcoming'
+    -
+      value: events_all
+      label: 'Events — all'
+    -
+      value: events_past
+      label: 'Events — past'
+    -
+      value: events_combined
+      label: 'Events — combined'
+    -
+      value: announcements_home
+      label: 'Announcements — home'
+    -
+      value: announcements_all
+      label: 'Announcements — all'
+    -
+      value: announcements_combined
+      label: 'Announcements — combined'
+    -
+      value: newsletters_latest
+      label: 'Newsletters — latest'
+    -
+      value: newsletters_all
+      label: 'Newsletters — all'
+    -
+      value: facilities_home
+      label: 'Facilities — home'
+    -
+      value: facilities_all
+      label: 'Facilities — all'
+    -
+      value: people_management
+      label: 'People — management'
+    -
+      value: people_council
+      label: 'People — council'
+    -
+      value: people_past
+      label: 'People — past'
+    -
+      value: people_jcr
+      label: 'People — jcr'
+    -
+      value: offices_all
+      label: 'Offices — all'
+    -
+      value: faqs_all
+      label: 'Faqs — all'
+    -
+      value: downloads_all
+      label: 'Downloads — all'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

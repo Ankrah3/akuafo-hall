@@ -1,0 +1,58 @@
+uuid: 832747f1-860a-47e7-9c7d-206b9639ed18
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.message_spotlight
+    - field.field.block_content.message_spotlight.field_group
+    - field.field.block_content.message_spotlight.field_heading
+    - field.field.block_content.message_spotlight.field_link
+    - field.field.block_content.message_spotlight.field_needs_review
+    - field.field.block_content.message_spotlight.field_person
+    - field.field.block_content.message_spotlight.field_source_key
+  module:
+    - link
+id: block_content.message_spotlight.default
+targetEntityType: block_content
+bundle: message_spotlight
+mode: default
+content:
+  field_group:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_heading:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_person:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_needs_review: true
+  field_source_key: true

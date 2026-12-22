@@ -1,0 +1,19 @@
+uuid: e05622a8-38ac-4125-b27f-6ffb146134c1
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.page_hero
+    - field.storage.block_content.field_intro
+id: block_content.page_hero.field_intro
+field_name: field_intro
+entity_type: block_content
+bundle: page_hero
+label: Intro
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

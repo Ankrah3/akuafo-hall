@@ -1,0 +1,21 @@
+uuid: 8c653d44-43a4-4959-9111-59936e276592
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.feature_split
+    - field.storage.block_content.field_image_left
+id: block_content.feature_split.field_image_left
+field_name: field_image_left
+entity_type: block_content
+bundle: feature_split
+label: 'Image left'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

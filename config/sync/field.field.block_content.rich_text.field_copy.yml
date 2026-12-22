@@ -1,0 +1,22 @@
+uuid: 22dddda0-c320-4959-8416-fd57622eeb5d
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.rich_text
+    - field.storage.block_content.field_copy
+  module:
+    - text
+id: block_content.rich_text.field_copy
+field_name: field_copy
+entity_type: block_content
+bundle: rich_text
+label: Copy
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

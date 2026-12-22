@@ -1,0 +1,19 @@
+uuid: 47846496-0a00-4274-94a7-3eac762585e9
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.figure
+    - field.storage.block_content.field_caption
+id: block_content.figure.field_caption
+field_name: field_caption
+entity_type: block_content
+bundle: figure
+label: Caption
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

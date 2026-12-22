@@ -1,0 +1,8 @@
+uuid: 28fe017c-4b2e-4e3e-958e-1b54116c0fd3
+langcode: en
+status: true
+dependencies: {  }
+id: feature_split
+label: 'Feature split'
+revision: true
+description: null

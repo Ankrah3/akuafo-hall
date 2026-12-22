@@ -80,3 +80,7 @@ Enabled overrides on landing pages and limited editor layout permission to pages
 ## Review B1 revision: remove Layout Builder and restore type displays
 
 Verified zero overrides before disabling both layout modules. Next, reusable blocks and ordered references on landing pages.
+
+## Review B2: create reusable block types and ordered page references
+
+Added eleven block types, editor permissions and an ordered Blocks field. Next, migrate the homepage and verify rendering.

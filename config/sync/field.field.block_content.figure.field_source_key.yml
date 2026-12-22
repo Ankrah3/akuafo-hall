@@ -1,0 +1,19 @@
+uuid: ce0dc5f9-ca59-41ef-bde2-09a4613e53b2
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.figure
+    - field.storage.block_content.field_source_key
+id: block_content.figure.field_source_key
+field_name: field_source_key
+entity_type: block_content
+bundle: figure
+label: 'Source key'
+description: 'Managed by the mirror importer.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

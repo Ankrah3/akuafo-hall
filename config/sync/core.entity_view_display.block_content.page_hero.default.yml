@@ -1,0 +1,57 @@
+uuid: 098ff2a4-65c7-49ea-8016-e9eabda68b05
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.page_hero
+    - field.field.block_content.page_hero.field_heading
+    - field.field.block_content.page_hero.field_image
+    - field.field.block_content.page_hero.field_intro
+    - field.field.block_content.page_hero.field_link
+    - field.field.block_content.page_hero.field_needs_review
+    - field.field.block_content.page_hero.field_source_key
+  module:
+    - link
+id: block_content.page_hero.default
+targetEntityType: block_content
+bundle: page_hero
+mode: default
+content:
+  field_heading:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_image:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_intro:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden:
+  field_needs_review: true
+  field_source_key: true

@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.teaser
+    - field.field.node.landing_page.field_blocks
     - field.field.node.landing_page.field_needs_review
     - field.field.node.landing_page.field_sections
     - field.field.node.landing_page.field_source_key
@@ -39,5 +40,6 @@ content:
     weight: 100
     region: content
 hidden:
+  field_blocks: true
   field_needs_review: true
   field_source_key: true

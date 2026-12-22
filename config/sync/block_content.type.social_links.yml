@@ -1,0 +1,8 @@
+uuid: 624b024e-5453-4ebd-8149-8c8df208f444
+langcode: en
+status: true
+dependencies: {  }
+id: social_links
+label: 'Social links'
+revision: true
+description: null
