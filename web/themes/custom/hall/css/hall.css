@@ -112,3 +112,18 @@ html { scroll-padding-top: var(--drupal-displace-offset-top, 0px); }
   background: var(--hall-green-dark);
   color: var(--white);
 }
+
+.home-hall-master__role,
+.hall-master-welcome__role {
+  color: var(--hall-green);
+}
+.home-hall-master .home-hall-master__link {
+  background: var(--hall-green);
+  border-color: var(--hall-green);
+  color: var(--white);
+}
+.home-hall-master .home-hall-master__link:is(:hover, :focus-visible) {
+  background: var(--hall-green-dark);
+  border-color: var(--hall-green-dark);
+  color: var(--white);
+}

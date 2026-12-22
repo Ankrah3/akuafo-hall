@@ -165,3 +165,7 @@ Scope Hall green to the homepage banner placement. A solid dot identifies the se
 ### Welcome message ownership
 
 The block pencil opens the message_spotlight edit form. Store the formatted Message directly on that block so editing the Hall Master welcome from either placement updates both. Resolve identity and portrait through the selected appointment. Preserve previous appointment data for revision history and the existing JCR roster filter. The one-time migration copies the live value and format without overwriting later edits.
+
+### Hall Master welcome colours
+
+Use the theme’s green for the Hall Master role on both welcome placements. Scope the solid green button with white text and darker hover and focus states to the homepage Hall Master section so the shared JCR template keeps its existing styling.

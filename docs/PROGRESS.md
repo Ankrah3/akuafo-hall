@@ -204,3 +204,7 @@ Verified all three green dot states at 360 and 1280 pixels. Announcement dots st
 ## Welcome message editing
 
 Migrated both live formatted welcomes to their respective blocks and updated the import manifest. Verified through the homepage pencil that Content editor and Administrator can edit the populated Message field and that the Management page shows the same text. Configuration export and status passed.
+
+## Hall Master welcome colours
+
+Verified the green role on the homepage and Management page and the green View full message button in Chromium at 360 and 1280 px, including hover and the /management destination. Cache rebuild, config export and status passed. Ready for review.
