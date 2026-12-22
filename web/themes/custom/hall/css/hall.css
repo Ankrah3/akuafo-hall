@@ -142,3 +142,12 @@ html { scroll-padding-top: var(--drupal-displace-offset-top, 0px); }
 }
 
 .home-newsletters .section-heading h2::after { display: none; }
+
+.home-newsletters .hall-feed-card__read {
+  color: var(--hall-green);
+  font-size: 1.125rem;
+}
+.newsletter-download .button {
+  font-size: 1.25rem;
+  text-align: center;
+}

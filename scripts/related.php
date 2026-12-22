@@ -14,7 +14,15 @@ foreach ($links as $name => $link) {
   }
   $paths = ["/$name/*"];
   placeHallRegion("hall_more_$name", 'related', "views_block:hall_$name-related", 0, $paths, $link['fields']['heading']);
-  placeHallRegion("hall_return_$name", 'related', 'block_content:' . $link['uuid'], 1, $paths);
+  if ($name === 'newsletters') {
+    $return = Drupal\block\Entity\Block::load('hall_return_newsletters');
+    if ($return?->status()) {
+      $return->disable()->save();
+    }
+  }
+  else {
+    placeHallRegion("hall_return_$name", 'related', 'block_content:' . $link['uuid'], 1, $paths);
+  }
 }
 placeHallRegion('hall_officers', 'related', 'views_block:hall_people-staff', 0, ['/management/offices/*'], 'Officers');
 

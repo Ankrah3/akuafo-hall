@@ -232,3 +232,7 @@ Verified green hover lines on all five main menu links, the removed heading rule
 ## Newsletter cards using Views fields
 
 The homepage shows one published issue with room for three. Verified matching News, Event and Newsletter widths and alignment at 360, 768 and 1280 px, the issue link and the local PDF. All three Views, the homepage text comparison and configuration checks passed. Ready for review.
+
+## Newsletter links and cover
+
+Verified the larger green Read newsletter label, larger Download newsletter button, working PDF and absence of the issue return link at 360 and 1280 px. Config export and status passed. The supplied building photo is visible in chat but missing from the project and Media library. Await the original file to populate the issue cover.

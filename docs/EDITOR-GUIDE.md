@@ -39,7 +39,7 @@ Search Content for the name before creating a Person. Enter the portrait and bio
 ## Edit a page in place
 
 1. Open a public page while signed in. Hover over the section or turn on **Edit** in the toolbar. Use the pencil on a block for text and links, or the pencil on a card to edit the underlying record.
-2. For a heading or **View all** link, edit the **Section heading** block. Change the heading, link text and destination. News and Event detail pages omit the related list and return link. On other detail pages, edit the return link below the related list.
+2. For a heading or **View all** link, edit the **Section heading** block. Change the heading, link text and destination. News and Event detail pages omit the related list and return link. Newsletter issues also omit the return link. On other detail pages, edit the return link below the related list.
 3. Use **Manage listed content** on a View to find records. Administrators also have **Edit view** for filters, ordering and limits.
 4. Use the homepage banner pencil and choose **Edit**. The **Banner slides** table shows each picture. Choose **Edit** beside a slide, change its photo using Media Library and update the row. Repeat for other pictures, drag rows to reorder them and **Save** the banner. You can create a slide here or select an existing one. Removing a row keeps the slide and its Media for reuse. The **Interval** is in milliseconds (7000 is seven seconds).
 5. Use **Content → Blocks** to find a library block by description. The Hall Master spotlight, Leadership banner, address and social links appear in several places. Check the [placement checklist](REVIEW-CHECKLIST.md) before changing shared material.

@@ -193,3 +193,7 @@ Use hall green for the main menu underline on hover and for the active page. Rem
 ### Latest Newsletters cards
 
 Keep the existing Hall newsletters View and homepage placement. Use Views fields for block_1 with the same three-card grid and linked title as News and Events. Sort by descending issue date. Show the series name for issues without a cover. Leave the PDF archive on its own page display.
+
+### Newsletter calls to action
+
+Keep View all newsletters on the homepage and disable the archive return block on individual issues. Keep the PDF download and related issues available. Use 18 px green text for Read newsletter and 20 px for the issue download at the default browser font size.
