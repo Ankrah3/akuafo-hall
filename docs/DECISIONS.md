@@ -33,3 +33,7 @@ The inherited Classy template already included top and bottom attachments. Keep 
 ### Review A3: restore contextual regions for blocks, Views and node rows
 
 Each card uses its node render array with per-display context. The editor View action opens the filtered content list while administrators retain Edit view. No Views administration grant was added.
+
+### Review A4: verify authenticated toolbar and contextual actions
+
+Test Drupal Edit mode and count rendered trigger buttons by contextual group, including combined block and block_content groups. Keep single-use logins out of files.

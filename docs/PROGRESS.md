@@ -68,3 +68,7 @@ Added Hall HTML and restricted navigation markup to site menus. Next, contextual
 ## Review A3: restore contextual regions for blocks, Views and node rows
 
 Rendered original Views rows and Drupal title attachments. Next, verify the editing controls in both roles.
+
+## Review A4: verify authenticated toolbar and contextual actions
+
+Chromium loaded / and /news as both Administrator and Content editor. Both displayed the toolbar above the header and pencils on custom blocks, Views and nodes. QA sessions closed and accounts blocked. A pre-migration backup passed gzip validation. Next, enable Layout Builder.
