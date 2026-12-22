@@ -25,6 +25,12 @@ def media(url, alt):
     file = root / path.lstrip("/")
     assert file.is_file(), path
     key = sha256(file.read_bytes()).hexdigest()
+    if re.search("avatar|placeholder",path,re.I):
+        alt = "Portrait placeholder"
+    elif "/pages/AKUAFO" in path:
+        alt = "Aerial view of Akuafo Hall"
+    elif "/offices/logo" in path:
+        alt = "Akuafo Hall crest"
     data["media"].setdefault(key, dict(path=path, alt=alt.strip(),
         review=bool(re.search("avatar|placeholder|sample",path,re.I))))
     return "media:" + key
@@ -164,9 +170,14 @@ for i,(q,a) in enumerate(re.findall("<h3>(.*?)</h3>(.*?)(?=<h3>|$)",routes["/faq
     add("faq-"+str(i),"faq",clean(q),answer=a,category="term:Common questions",weight=i)
 
 welcome, story = home["welcome"], home["story"]
+slide_descriptions = [
+    "Akuafo Hall group portrait with members in patterned cloth",
+    "Guests at an indoor gathering with green and white balloons",
+    "Group outside the Akuafo Hall Comfort Zone",
+]
 page("/home","Akuafo Hall",
     part("hero_slider",interval=home["carousel_interval"],slides=[
-        part("hero_slide",image=image(s,fallback="Akuafo Hall campus")) for s in home["slides"]]),
+        part("hero_slide",image=media(s["image_url"],desc)) for s,desc in zip(home["slides"],slide_descriptions,strict=True)]),
     part("cta_banner",heading=welcome["heading"],copy=welcome["description"],link=link(welcome["link_url"],welcome["link_label"])),
     embed("news_latest","Latest News","/news","View all news"),spotlight(cta=True),
     embed("announcements_home",interval=home["announcement_interval"]),
@@ -227,7 +238,7 @@ page("/news-events","News & Events",hero("News & Events"),
     embed("events_combined","Events","/events","View all events"),
     embed("announcements_combined","Announcements","/announcements","View all announcements"))
 page("/page-not-found","Page not found",part("cta_banner",heading="Page not found",
-    copy="The page may have moved. Use the navigation above or return to the homepage.",link=link("<front>","Return home")))
+    copy="The page may have moved. Use the navigation above or return to the homepage.",link=link("/","Return home")))
 data["aliases"] = {"/facilities":"/about/facilities","/student-life":"/jcr"}
 review += [("/contact","Footer and Contact","Replace +233 30 000 0000 and check generic social destinations."),
            ("/faqs","Forms guidance","Confirm availability of the listed documents."),

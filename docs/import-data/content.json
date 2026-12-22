@@ -52,12 +52,12 @@
     },
     "a3eb3aa92bb0a4234e751e16da019f444896b65284cf2b1aa640aa768286efe3": {
       "path": "/media/akuafo/offices/logo.jpg",
-      "alt": "Hall Master's Office",
+      "alt": "Akuafo Hall crest",
       "review": false
     },
     "40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9": {
       "path": "/media/akuafo/pages/AKUAFO.jpg",
-      "alt": "Overview",
+      "alt": "Aerial view of Akuafo Hall",
       "review": false
     },
     "69a36aadfc9fda07b43e86316461cee0b0ec122c86bde25a208d95f82b033222": {
@@ -97,7 +97,7 @@
     },
     "8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c": {
       "path": "/media/akuafo/offices/staff/Avatar_0.png",
-      "alt": "Dr. Margaret Ismaila",
+      "alt": "Portrait placeholder",
       "review": true
     },
     "a29c30036b34d9aba4bdb50fc7b66c4280ab8f9e027cb6964d053440ffb964f6": {
@@ -137,17 +137,17 @@
     },
     "2f5b9a2d344d2b0830659c20b12b4f0ee3e2fb528f7a29576f79b3a73f3491d7": {
       "path": "/media/akuafo/homepage-slide/261A9088.jpg",
-      "alt": "Read about our identity",
+      "alt": "Akuafo Hall group portrait with members in patterned cloth",
       "review": false
     },
     "d681bee5f76991e84efdb9795a4832cb20e0733127b398014c16f2a637f29e60": {
       "path": "/media/akuafo/homepage-slide/2.jpg",
-      "alt": "2",
+      "alt": "Guests at an indoor gathering with green and white balloons",
       "review": false
     },
     "0df6f0ac109154deedd63cc5e693c26378c764335a62f480537afa1bde9392c4": {
       "path": "/media/akuafo/homepage-slide/3.jpg",
-      "alt": "3",
+      "alt": "Group outside the Akuafo Hall Comfort Zone",
       "review": false
     },
     "01eb684dd220a5128a47bfae9abe28bce789028adf1317c133f167bb3a79d5a4": {
@@ -2549,7 +2549,7 @@
               "heading": "Page not found",
               "copy": "The page may have moved. Use the navigation above or return to the homepage.",
               "link": {
-                "uri": "internal:<front>",
+                "uri": "internal:/",
                 "title": "Return home"
               }
             }

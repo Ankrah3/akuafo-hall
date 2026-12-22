@@ -1,0 +1,42 @@
+# Rebuilding Akuafo Hall
+
+Use a new, empty database for the installation command. The populated Akuafo Hall project only needs the import command when intentionally refreshing source data. Never run site installation against the populated database.
+
+From the project root, with DDEV running for this checkout, run the following on a fresh installation.
+
+```sh
+ddev composer install
+ddev drush site:install --existing-config --account-name=hall-owner
+ddev drush php:script ../scripts/import.php
+ddev drush cr
+ddev drush config:status
+```
+
+Drupal reads `../config/sync` relative to web. The export is profile-free and uses DDEV's MySQL driver. Site installation imports all structure. The numbered setup scripts are retained as implementation history. Do not rerun them during a normal installation.
+
+The importer reads `docs/import-data/` and copies files from `docs/reference-site/akuafo-hall.vercel.app/`. It seeds terms, copies and deduplicates files by SHA-256, reserves legacy numeric details, builds office and people relationships, and resolves page sections, aliases, shared blocks and menus. The home alias is /home and public front path is /. Source IDs, hashes, paths and UUIDs match existing records. Reimporting resets mapped values. Back up editorial changes before a refresh.
+
+To regenerate the content and review manifest from this specific mirror format, run `python3 scripts/extract.py` at the project root. Footer and navigation values are recorded separately in footer.json and menus.json. Run `python3 scripts/checklist.py` to refresh the review table.
+
+## Checks
+
+```sh
+ddev drush php:script ../scripts/check-views.php
+ddev drush php:script ../scripts/editor-check.php
+ddev exec node /var/www/html/scripts/crawl.mjs
+ddev drush status
+ddev drush watchdog:show --count=50
+ddev drush config:status
+```
+
+The editor check validates and saves drafts through Drupal under the Content editor role in a rolled-back database transaction. The crawler targets only the local DDEV origin. Browser coverage and review exceptions are recorded in [PROGRESS.md](PROGRESS.md) and [NEEDS-REVIEW.md](NEEDS-REVIEW.md).
+
+To compare page text after a fresh source import, run these extra checks. The comparison collapses whitespace and strips tags in the main region. Time filtering and the extra pause control make the homepage an expected exception.
+
+```sh
+mkdir -p .qa/pages
+ddev exec env HALL_CAPTURE=1 node /var/www/html/scripts/crawl.mjs
+python3 scripts/compare.py
+```
+
+For the optional browser check, copy scripts/responsive.mjs to a local QA directory with playwright-core 1.66.1 and @sparticuz/chromium 158.0.1 installed. Run the script there via DDEV Node with Chromium’s runtime libraries available. It checks six pages at three widths, exercises navigation and both pause controls and checks a deliberately unknown path for HTTP 404. Screenshots stay in the QA directory.

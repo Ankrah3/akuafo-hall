@@ -43,3 +43,16 @@ Imported twice with stable counts of 93 nodes, 136 paragraphs, 36 Media, six ter
 ## Phase 4 and 2.10: replace school theme with responsive Hall components
 
 Replaced legacy templates, assets, settings and regions. Placed blocks and disabled the extra Standard Home link. Chromium checked six pages at 360, 768 and 1280 px with no horizontal overflow or browser errors. Both carousels and mobile navigation worked. Next, Phase 5 crawl and editor checks.
+
+### Phase 5 verification notes
+
+- Standard was removed with approval after testing a separate installation and verifying the local backup at `.backups/pre-profile.sql.gz`. Repeated imports before and after removal returned the same entity counts. An isolated Composer install, profile-free existing-config installation and import reproduced those counts. The test used SQLite with the matching driver entry. After synchronizing normalized defaults the test copy reported clean configuration.
+- Reviewed the actual HTML for all 61 saved pages against their Drupal main regions. The homepage omits the expired event card and adds a pause control. Confirmed the office staff joins, hero slider, contact form, archive download and aliases. All 144 checked page and asset requests passed after repairing the 404 page return link.
+- A non-admin editor signed in and reached the news, event, newsletter, FAQ, person and landing page forms. A browser added a Page hero. All six draft saves passed validation and rolled back, including two landing sections. The browser account is blocked and its session closed.
+- Browser tests covered home, management directory, story, news, JCR and organogram at 360, 768 and 1280 px. No console errors or horizontal overflow were seen. Human comparison remains in REVIEW-CHECKLIST.md.
+- Historical watchdog entries recorded assets requested during theme replacement, a simultaneous image derivative request and an invalid 404 return link. The files and 404 link are fixed and the assets passed the crawl. Logs are retained.
+- Composer audit dropped from six advisories to one after targeted Guzzle and Twig updates. Core PKSA-jny8-frgs-hf8q remains unresolved on the requested 10.6.x series. See DECISIONS.md. Owner content and image checks are listed in NEEDS-REVIEW.md.
+
+## Phase 5 and 2.11: verify the rebuild, editor access and all reference routes
+
+Completed the 82-URL review checklist, editor and rebuild guides. The final browser run passed 18 page and viewport combinations and the intentional 404. All 60 non-home snapshot pages matched normalized main text. Configuration is exported. Next is owner review of the checklist and outstanding placeholders, plus resolution of the core advisory before deployment.

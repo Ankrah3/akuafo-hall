@@ -1,0 +1,82 @@
+"""Generate a URL-by-URL owner review from the structured mirror manifest."""
+import json
+from pathlib import Path
+
+data = json.loads(Path('docs/import-data/content.json').read_text())
+base = "https://akuafo-hall.ddev.site:8443"
+mirror = Path("docs/reference-site/akuafo-hall.vercel.app")
+saved = {"/" + str(f.relative_to(mirror).with_suffix("")) for f in mirror.rglob("*.html")}
+saved.remove("/index")
+saved.add("/")
+rows = {}
+for key, node in data["items"].items():
+    path = node["path"]
+    if not path:
+        continue
+    kind, values = node["type"], node["fields"]
+    sections = values.get("sections", [])
+    paragraphs = [x["type"] for x in sections]
+    views = [x["fields"]["display"] for x in sections if x["type"] == "view_embed"]
+    compare = [x["fields"]["heading"] for x in sections if x["fields"].get("heading")]
+    if kind == "person":
+        paragraphs = ["appointment"]
+        a = values["appointments"][0]["fields"]
+        compare = [a.get("tenure", a["role"]), "portrait and archive return", "biography" if values.get("bio") else "shared avatar"]
+    elif kind == "office":
+        staff = [p["title"] for p in data["items"].values() for a in p["fields"].get("appointments", []) if a["fields"].get("office") == "node:" + key]
+        compare = ["banner, remit and officer links", *staff]
+        views.append("people_staff")
+    elif kind != "landing_page":
+        views.append(dict(news="news", facility="facilities", newsletter="newsletters", event="events", announcement="announcements")[kind]+"_related")
+        compare = [dict(news="lead photo, story paragraphs and other article",
+                        facility="photo, available description and three related cards",
+                        event="10 December 2026, Quadrangle, lead image and copy",
+                        newsletter="issue introduction and sample PDF",
+                        announcement="starter copy, two other notices and archive link")[kind]]
+    notes = {
+        "/home":"three slides, both rotation controls, 2 news, 3 notices, archive link in place of past event, 1 issue, 4 facilities and 1955 badge",
+        "/about":"profile, Latin motto and logo instruction",
+        "/about/facilities":"5 images, first two descriptions and order",
+        "/about/past-hall-masters":"20 portraits, exact tenure ranges and links",
+        "/management":"same welcome as home without CTA",
+        "/management/hall-council":"17 static cards, including variant titles",
+        "/management/management":"7 profile links in source order",
+        "/management/offices":"6 alternating unit cards and summaries",
+        "/management/organogram":"uncropped chart, hierarchy, all five units and nested lists",
+        "/jcr":"president and three separate executive cards",
+        "/contact":"shared address, phone, email and mail client draft",
+        "/faqs":"two visible answers in order",
+        "/news":"new residents then Farmers’ Market",
+        "/events":"one archived Christmas event",
+        "/newsletters":"cover, issue link and direct PDF",
+        "/announcements":"3 linked notices with crest fallback",
+        "/news-events":"2 articles, 1 event and 3 notices",
+        "/forms-downloads":"retain starter copy and no invented files",
+    }
+    compare.append(notes.get(path,"check body, spacing and return links"))
+    if path == "/management/offices/68":
+        compare.append("retain conflicting bursary description")
+    if "hero_slider" in paragraphs:
+        paragraphs.insert(1, "hero_slide")
+    row = (kind, ", ".join(dict.fromkeys(paragraphs)) or "—", ", ".join(views) or "—", node["title"]+" · "+" · ".join(dict.fromkeys(compare)))
+    if path != "/page-not-found":
+        actual = "/" if path == "/home" else path
+        if kind != "newsletter":
+            rows[actual] = (actual, row)
+        if node.get("nid"):
+            rows["/node/"+str(node["nid"])] = (actual, row)
+for alias, primary in data["aliases"].items():
+    rows[alias] = (alias, rows[primary][1])
+assert not saved - rows.keys()
+lines = ["# Akuafo Hall review checklist", "",
+    "Compare each local mirror page with Drupal at 360, 768 and 1280 pixels. Check the crest, main and section menus, mobile toggle, social icons, footer columns, focus order and image cropping throughout. Boxes are for owner sign-off. Automated checks do not mark them complete.", "",
+    "View names omit the hall_ prefix and use the last underscore to separate the display. A related display stays hidden with no other items. The newsletter also retains its numeric route. The homepage event has passed. Review outstanding copy and media in [NEEDS-REVIEW.md](NEEDS-REVIEW.md)."]
+for title, paths in [("Saved pages",saved), ("Additional router paths and numeric variants",rows.keys()-saved)]:
+    lines += ["","## "+title, "", "| Reviewed | Reference URL | Drupal URL | Node type | Paragraphs | Views | What to compare |","|---|---|---|---|---|---|---|"]
+    for path in sorted(paths):
+        target, row = rows[path]
+        lines.append("| ☐ | ["+path+"](https://akuafo-hall.vercel.app"+path+") | ["+target+"]("+base+target+") | "+" | ".join(row)+" |")
+lines += ["", "Also open an unknown URL. Confirm HTTP 404, the shared header and footer and the working Return home link from the CTA on /page-not-found."]
+Path("docs/REVIEW-CHECKLIST.md").write_text("\n".join(lines)+"\n")
+print(len(rows),"review rows")
+

@@ -49,3 +49,18 @@ img { height: auto; }
   line-height: 1;
 }
 .hero__dots { align-items: center; }
+/* Size the notice area to the longest slide, including at higher text zoom. */
+.announcement-carousel__slides {
+  display: grid;
+  position: relative;
+  min-height: 440px;
+}
+.announcement-slide {
+  position: relative;
+  grid-area: 1 / 1;
+}
+.announcement-carousel__dots { align-items: center; }
+@media (max-width: 720px) {
+  .announcement-slide__content { padding-block: 48px 88px; }
+  .home-story__year { right: 10px; bottom: 0; }
+}

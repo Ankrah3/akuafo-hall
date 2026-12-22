@@ -1,4 +1,8 @@
 {% set n = c.node %}
+{% if c.type == 'newsletter' %}
+  {% set words = n.field_series.value|split(' ') %}
+  {% set series = words|slice(0,-1)|join(' ') %}
+{% endif %}
 {% if c.type == 'person' %}
   {% set past = display == 'people_past' %}
   {% if c.linked and mode != 'staff' %}<a class="{{ past ? 'master-card' : 'person-card' }}" href="{{ c.url }}">{% else %}<article class="person-card person-card--static">{% endif %}
@@ -28,12 +32,12 @@
   </a>
 {% elseif display == 'newsletters_latest' %}
   <article class="home-newsletter">
-    <a class="home-newsletter__cover" href="{{ c.url }}">{% if c.image %}{{ c.image }}{% else %}<span class="home-newsletter__placeholder">{{ n.field_series.value }}</span>{% endif %}</a>
+    <a class="home-newsletter__cover" href="{{ c.url }}">{% if c.image %}{{ c.image }}{% else %}<span class="home-newsletter__placeholder">{{ series }}<br><strong>{{ words|last }}</strong></span>{% endif %}</a>
     <div class="home-newsletter__details"><p class="meta">{{ c.date }}</p><h3><a href="{{ c.url }}">{{ c.title }}</a></h3><p>{{ c.summary }}</p><a class="text-link" href="{{ c.url }}">{{ 'Read newsletter'|t }}</a></div>
   </article>
 {% elseif display == 'newsletters_all' %}
   <article class="newsletter-document-card"><div class="newsletter-document-card__cover">
-    {% if c.image %}{{ c.image }}{% else %}<div class="newsletter-cover-placeholder"><span>{{ n.field_series.value }}</span></div>{% endif %}</div>
+    {% if c.image %}{{ c.image }}{% else %}<div class="newsletter-cover-placeholder"><span>{{ series|upper }}</span><strong>{{ words|last }}</strong></div>{% endif %}</div>
     <div class="newsletter-document-card__details"><h2><a href="{{ c.url }}">{{ c.title }}</a></h2><a class="newsletter-document-card__download" href="{{ c.file }}" download>{{ 'Download Newsletter'|t }} ↓</a></div>
   </article>
 {% elseif display in ['news_latest','events_upcoming'] %}
