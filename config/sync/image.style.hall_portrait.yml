@@ -1,0 +1,15 @@
+uuid: 72f5a0a5-020a-42b1-9d3b-9c98672b8b2a
+langcode: en
+status: true
+dependencies: {  }
+name: hall_portrait
+label: 'Hall portrait'
+effects:
+  66c1bd83-0bdc-4cff-a4da-910f2c8b42c4:
+    uuid: 66c1bd83-0bdc-4cff-a4da-910f2c8b42c4
+    id: image_scale
+    weight: null
+    data:
+      width: 600
+      height: null
+      upscale: false

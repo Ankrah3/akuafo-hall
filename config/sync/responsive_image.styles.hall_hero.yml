@@ -1,0 +1,23 @@
+uuid: d1fcdb95-f14f-4784-bfea-b18d6b12a003
+langcode: en
+status: true
+dependencies:
+  config:
+    - image.style.hall_hero
+    - image.style.hall_mobile
+    - image.style.hall_tablet
+id: hall_hero
+label: 'Hall hero'
+image_style_mappings:
+  -
+    image_mapping_type: sizes
+    image_mapping:
+      sizes: 100vw
+      sizes_image_styles:
+        - hall_mobile
+        - hall_tablet
+        - hall_hero
+    breakpoint_id: responsive_image.viewport_sizing
+    multiplier: 1x
+breakpoint_group: responsive_image
+fallback_image_style: hall_tablet

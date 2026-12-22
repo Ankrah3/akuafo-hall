@@ -1,0 +1,15 @@
+uuid: ea43d228-a728-44c9-9b53-f87fdd8d7511
+langcode: en
+status: true
+dependencies: {  }
+name: hall_mobile
+label: 'Hall mobile'
+effects:
+  441d4953-d0a7-4d94-b15f-dbe8270d4e81:
+    uuid: 441d4953-d0a7-4d94-b15f-dbe8270d4e81
+    id: image_scale
+    weight: null
+    data:
+      width: 768
+      height: null
+      upscale: false

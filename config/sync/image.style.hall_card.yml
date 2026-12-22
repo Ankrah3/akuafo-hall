@@ -1,0 +1,15 @@
+uuid: 19de8ae6-c49f-4c07-bbc2-db6e0caab4e7
+langcode: en
+status: true
+dependencies: {  }
+name: hall_card
+label: 'Hall card'
+effects:
+  36839031-1236-40fd-86fb-92299bf7675f:
+    uuid: 36839031-1236-40fd-86fb-92299bf7675f
+    id: image_scale
+    weight: null
+    data:
+      width: 800
+      height: null
+      upscale: false

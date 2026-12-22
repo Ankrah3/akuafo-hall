@@ -1,0 +1,15 @@
+uuid: 66db66e5-0696-424d-ad4d-921e261544f1
+langcode: en
+status: true
+dependencies: {  }
+name: hall_gallery
+label: 'Hall gallery'
+effects:
+  ae4f130d-7cdd-4b33-a126-7b2a9f72f978:
+    uuid: ae4f130d-7cdd-4b33-a126-7b2a9f72f978
+    id: image_scale
+    weight: null
+    data:
+      width: 1440
+      height: null
+      upscale: false

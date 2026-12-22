@@ -1,0 +1,15 @@
+uuid: 683c84b0-29bd-49ac-90f3-43716b8ec562
+langcode: en
+status: true
+dependencies: {  }
+name: hall_tablet
+label: 'Hall tablet'
+effects:
+  8ba76d08-4fcb-4461-b390-3249a044c9a2:
+    uuid: 8ba76d08-4fcb-4461-b390-3249a044c9a2
+    id: image_scale
+    weight: null
+    data:
+      width: 1200
+      height: null
+      upscale: false

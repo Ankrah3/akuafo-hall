@@ -1,0 +1,15 @@
+uuid: c4af6b65-cbc0-46b2-8b3b-bb25db4dc74c
+langcode: en
+status: true
+dependencies: {  }
+name: hall_hero
+label: 'Hall hero'
+effects:
+  17c1772a-f4b4-40a6-8034-be411c4ac792:
+    uuid: 17c1772a-f4b4-40a6-8034-be411c4ac792
+    id: image_scale
+    weight: null
+    data:
+      width: 1920
+      height: null
+      upscale: false

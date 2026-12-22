@@ -1,0 +1,15 @@
+uuid: 55bf08fb-fdcc-4f51-b8c9-402c812845c7
+langcode: en
+status: true
+dependencies: {  }
+name: hall_thumbnail
+label: 'Hall thumbnail'
+effects:
+  dbf1fc2e-5071-467c-b459-dbcfbbf26e18:
+    uuid: dbf1fc2e-5071-467c-b459-dbcfbbf26e18
+    id: image_scale
+    weight: null
+    data:
+      width: 240
+      height: null
+      upscale: false

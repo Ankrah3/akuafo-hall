@@ -16,10 +16,17 @@
     ],
     "require": {
         "composer/installers": "^2.0",
+        "drupal/admin_toolbar": "^3.8",
         "drupal/classy": "^2.0",
         "drupal/core-composer-scaffold": "^10.6",
         "drupal/core-project-message": "^10.6",
         "drupal/core-recommended": "^10.6",
+        "drupal/field_group": "^4.1",
+        "drupal/metatag": "^2.2",
+        "drupal/paragraphs": "^1.23",
+        "drupal/pathauto": "^1.16",
+        "drupal/redirect": "^1.14",
+        "drupal/token": "^1.18",
         "drush/drush": "^13.8"
     },
     "conflict": {
