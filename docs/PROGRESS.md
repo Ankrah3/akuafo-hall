@@ -35,3 +35,7 @@ Added block displays for landing pages, related items and rosters. The event cut
 ## Phase 2.8: configure Pathauto and resolve field display defaults
 
 Created eight patterns. Explicit mirror aliases attach at node creation. Next, Phase 3 and step 2.9, import and repeatability checks.
+
+## Phase 3 and 2.9: import pages and deduplicated local Media
+
+Imported twice with stable counts of 93 nodes, 136 paragraphs, 36 Media, six terms, three blocks, 30 links and 72 aliases. All Views executed. Administration returned three staff. Front page HTTP check passed after cache rebuild. The sole event has passed. Next, Phase 4 theme.

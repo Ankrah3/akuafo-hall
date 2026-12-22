@@ -1,0 +1,2566 @@
+{
+  "media": {
+    "ed9d004d9518a0d85c34f02e77f8cb023fe9c7c7814e95e8366b462682676a5e": {
+      "path": "/media/akuafo/event/fountain.jpg",
+      "alt": "Christmas Around the Fountain",
+      "review": false
+    },
+    "30927d2cefd630ae567e0087e713baa6fa866c7d1f0b4dd3629d470fbc066721": {
+      "path": "/media/akuafo/facility/AKUAFO 1_1.jpg",
+      "alt": "Akuafo Hall Library",
+      "review": false
+    },
+    "2f6dd2777b17ba6f18360cc1dc8b50c058c7a453d79ca408d054ef4d18a9bffe": {
+      "path": "/media/akuafo/facility/AKUAFO 1_3.jpg",
+      "alt": "Chapel",
+      "review": false
+    },
+    "0b973e5025f526bf40c87445a7ec418478a0a3bf485602891e78a3dbbf25bdbe": {
+      "path": "/media/akuafo/facility/AKUAFO 1_2.jpg",
+      "alt": "Reading Room",
+      "review": false
+    },
+    "16107099921555fff5d117e2dfc472e4d863b8ed6ab3801d3b9309bfee3a57d0": {
+      "path": "/media/akuafo/facility/AKUAFO 1.jpg",
+      "alt": "IT Lab",
+      "review": false
+    },
+    "b17e67ad0e55233488dedfe33b10df1973711111430da322bf6e46143273a85e": {
+      "path": "/media/akuafo/facility/akuafo fountain 3.png",
+      "alt": "TV Room",
+      "review": false
+    },
+    "d77f9e14edcec4f68e98d533bc1d4d84332f775722723391bb2dc3c5d63e92ff": {
+      "path": "/media/akuafo/news/Akuafo Hall Farmers Expo MAIN Flyer.jpg (1).jpeg",
+      "alt": "Akuafo Hall Hosts Farmers’ Market",
+      "review": false
+    },
+    "7fdb92e3d5ec8b4b79203f6d9b38e5a71641ca34fbf0e0c4c2ada48b1be30d23": {
+      "path": "/images/akuafo-hall-logo.png",
+      "alt": "Akuafo Hall logo",
+      "review": false
+    },
+    "d7c160f5cc7275cf4bf1f259677365967a00e3777e28093bd3493935bcb07d71": {
+      "path": "/media/akuafo/news/You thought manual registration was just 5 mins 😭💀Room allocation, bed allocation, then go and (3).jpg",
+      "alt": "Akuafo Hall Welcomes New Residents",
+      "review": false
+    },
+    "8dd56b1a876e5260a2ce0b5f7d0e6039525aa18fa3b34a18154625a9a425fd91": {
+      "path": "/media/akuafo/newsletters/documents/sample-akuafo-newsletter.pdf",
+      "alt": "Academic and Student Life Bulletin",
+      "review": true
+    },
+    "a3eb3aa92bb0a4234e751e16da019f444896b65284cf2b1aa640aa768286efe3": {
+      "path": "/media/akuafo/offices/logo.jpg",
+      "alt": "Hall Master's Office",
+      "review": false
+    },
+    "40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9": {
+      "path": "/media/akuafo/pages/AKUAFO.jpg",
+      "alt": "Overview",
+      "review": false
+    },
+    "69a36aadfc9fda07b43e86316461cee0b0ec122c86bde25a208d95f82b033222": {
+      "path": "/media/akuafo/management/WhatsApp Image 2026-09-10 at 10.09.00 AM.jpeg",
+      "alt": "Master",
+      "review": false
+    },
+    "9381fbd4017bb503c6ae38cc24d7953ab3645a31a16c179adc38f2d72109f034": {
+      "path": "/media/akuafo/management/WhatsApp Image 2026-10-13 at 5.46.12 AM_1.jpeg",
+      "alt": "Tutor",
+      "review": false
+    },
+    "3c56a1333c4ccbc24aa60e0d994ebdecfa05d901d3259d5dc141a68e7bd8767b": {
+      "path": "/media/akuafo/management/IMG_20260806_144434183_AE_0.jpg",
+      "alt": "Deputy Tutor",
+      "review": false
+    },
+    "1fe8aceb6a83d237226e6fc9ae79d3d0f88c9d7f1b1d86afbbfb3ef0a41d9671": {
+      "path": "/media/akuafo/management/WhatsApp Image 2026-09-29 at 5.27.53 PM.jpeg",
+      "alt": "bursar",
+      "review": false
+    },
+    "44b050aefd29aa82c8f2fd93386e7c81a337563da8c8c535d503062aed4b0cf0": {
+      "path": "/media/akuafo/management/WhatsApp Image 2026-10-13 at 5.45.48 AM_0.jpeg",
+      "alt": "Rev. Dr. Godfred Nsiah",
+      "review": false
+    },
+    "a5b349cb9e275c1b6508168aa6679d74532e91795105b200074906554a4499e0": {
+      "path": "/media/akuafo/management/WhatsApp Image 2026-10-13 at 5.46.27 AM_0.jpeg",
+      "alt": "Dr. Justice Eddie Quainoo",
+      "review": false
+    },
+    "be617ec189b6e18ba041b8ca0faed5a43df194b6986b624671ef3a04fc2c907a": {
+      "path": "/media/akuafo/management/MR. BEDIAKO.jpg",
+      "alt": "LIBRARIAN",
+      "review": false
+    },
+    "8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c": {
+      "path": "/media/akuafo/offices/staff/Avatar_0.png",
+      "alt": "Dr. Margaret Ismaila",
+      "review": true
+    },
+    "a29c30036b34d9aba4bdb50fc7b66c4280ab8f9e027cb6964d053440ffb964f6": {
+      "path": "/media/akuafo/offices/staff/WhatsApp Image 2026-09-29 at 5.30.32 PM.jpeg",
+      "alt": "mr Botchway",
+      "review": false
+    },
+    "d2304181a398f6365aca0d3d5b98d2a42531637dcb45ff945ef6f6a922efa39e": {
+      "path": "/media/akuafo/offices/staff/WhatsApp Image 2026-09-29 at 5.29.51 PM.jpeg",
+      "alt": "Mr. Isaac Baidoo",
+      "review": false
+    },
+    "8d604c976f3b9d2cafd96943531aafc194e6ea9f4a725eddb26eb5ffdd91370e": {
+      "path": "/media/akuafo/management/WhatsApp Image 2026-10-13 at 5.46.20 AM.jpeg",
+      "alt": "Master",
+      "review": false
+    },
+    "2ce4be7da7c871a1aaf1fb596ccee9172744aa680466e32de5d70843687b0b10": {
+      "path": "/media/akuafo/management/WhatsApp Image 2026-10-13 at 5.46.21 AM.jpeg",
+      "alt": "Ms. Naomi Amofah-Serwaa",
+      "review": false
+    },
+    "d10f366165cd9898d4d82ee3759644214652ce1b188a6c3ca6d796770f6eb4ee": {
+      "path": "/media/akuafo/management/WhatsApp Image 2026-10-13 at 5.46.22 AM.jpeg",
+      "alt": "Dr Eyram",
+      "review": false
+    },
+    "9b427e8c6f39573d9584c3ed04ad5c95447b05bafac5eab112a01c0f1de93a07": {
+      "path": "/media/akuafo/management/WhatsApp Image 2026-10-13 at 5.46.21 AM (1).jpeg",
+      "alt": "Mr Sewe",
+      "review": false
+    },
+    "a03e8e2b8dcd3f2ef98910882b253f1fb0d37e2e26ba18cda0aaddfa57c791d0": {
+      "path": "/media/akuafo/management/WhatsApp Image 2026-10-13 at 5.46.25 AM.jpeg",
+      "alt": "Dr. Kallah",
+      "review": false
+    },
+    "2f5b9a2d344d2b0830659c20b12b4f0ee3e2fb528f7a29576f79b3a73f3491d7": {
+      "path": "/media/akuafo/homepage-slide/261A9088.jpg",
+      "alt": "Read about our identity",
+      "review": false
+    },
+    "d681bee5f76991e84efdb9795a4832cb20e0733127b398014c16f2a637f29e60": {
+      "path": "/media/akuafo/homepage-slide/2.jpg",
+      "alt": "2",
+      "review": false
+    },
+    "0df6f0ac109154deedd63cc5e693c26378c764335a62f480537afa1bde9392c4": {
+      "path": "/media/akuafo/homepage-slide/3.jpg",
+      "alt": "3",
+      "review": false
+    },
+    "01eb684dd220a5128a47bfae9abe28bce789028adf1317c133f167bb3a79d5a4": {
+      "path": "/media/akuafo/homepage/story/akuafo-story.jpg",
+      "alt": "Akuafo Hall",
+      "review": false
+    },
+    "ca1128c48e626b6f273940eaf1837ce15e1645933f80cb47c5685ed5d9254431": {
+      "path": "/media/akuafo/about/profile/AKUAFO_5.jpg",
+      "alt": "Entrance",
+      "review": false
+    },
+    "10d4cdc2ba7304298b9615b99d26842620a240a2aeeece6da301786bcfb0e2c4": {
+      "path": "/media/akuafo/about/story-banner/AKUAFO_1.jpg",
+      "alt": "fountain 1",
+      "review": false
+    },
+    "e6fb6658e2ea2dcb67ed5788e4109b755445dd489cf4610910228111c9e1bf5f": {
+      "path": "/media/akuafo/story/AKUAFO_2.jpg",
+      "alt": "fountain",
+      "review": false
+    },
+    "71165a6dfdb579c2fd210a8d2af8a743c617d17c1591a31ab25776efb95fd749": {
+      "path": "/media/akuafo/story/AKUAFO_7.jpg",
+      "alt": "plan",
+      "review": false
+    },
+    "9013eb6b59d325f65cf0551a4623c5f75c812d47e63c226dcc99fb819eb9e169": {
+      "path": "/media/akuafo/leadership/content/Akuafo_Hall_Organogram_1200x800.png",
+      "alt": "organogram",
+      "review": false
+    }
+  },
+  "items": {
+    "79": {
+      "type": "announcement",
+      "title": "Residential Registration Notice",
+      "path": "/announcements/residential-registration-notice",
+      "fields": {
+        "copy": "<p>Residents are reminded to complete the required residential registration process within the announced period. Replace this starter notice with the approved dates, requirements and contact information.</p>",
+        "photo": null,
+        "published": "2026-09-28",
+        "pin": 1,
+        "weight": "79",
+        "needs_review": 1
+      },
+      "nid": 79,
+      "created": 1790601982
+    },
+    "80": {
+      "type": "announcement",
+      "title": "Hall Meeting Announcement",
+      "path": "/announcements/hall-meeting-announcement",
+      "fields": {
+        "copy": "<p>An Akuafo Hall community meeting will be held to discuss current residential matters and upcoming activities. Replace this starter text with the confirmed venue, date and time.</p>",
+        "photo": null,
+        "published": "2026-09-27",
+        "pin": 1,
+        "weight": "80",
+        "needs_review": 1
+      },
+      "nid": 80,
+      "created": 1790515582
+    },
+    "81": {
+      "type": "announcement",
+      "title": "Maintenance and Facilities Update",
+      "path": "/announcements/maintenance-and-facilities-update",
+      "fields": {
+        "copy": "<p>This is a starter announcement for scheduled maintenance and facilities information. Update it with the affected areas, expected duration and any guidance for residents.</p>",
+        "photo": null,
+        "published": "2026-09-26",
+        "pin": 1,
+        "weight": "81",
+        "needs_review": 1
+      },
+      "nid": 81,
+      "created": 1790429182
+    },
+    "49": {
+      "type": "event",
+      "title": "Christmas Around the Fountain",
+      "path": "/events/christmas-around-fountain",
+      "fields": {
+        "copy": "<p>As the festive season approaches, Akuafo Hall is looking forward to its upcoming “Christmas Around the Fountain” celebration, an occasion for residents to come together and share in the joy of Christmas.</p><p>The event promises an opportunity for members of the hall community to take a break from their academic routines, spend time with friends and build new connections. With the fountain serving as the gathering point, the celebration will bring a festive spirit to a familiar part of hall life.</p><p>Beyond the festivities, Christmas is a time to reflect on kindness, gratitude and togetherness. The upcoming celebration will offer residents a chance to embrace these values and strengthen the sense of belonging within the Akuafo Hall community.</p><p>Residents are encouraged to look forward to the occasion and join in making Christmas Around the Fountain a memorable celebration. Details of the date, time and activities will be shared once confirmed.</p>",
+        "photo": "media:ed9d004d9518a0d85c34f02e77f8cb023fe9c7c7814e95e8366b462682676a5e",
+        "start": "2026-12-10T17:00:00",
+        "venue": "Akuafo Hall Quadrangle",
+        "needs_review": 1
+      },
+      "nid": 49,
+      "created": 1790678872
+    },
+    "34": {
+      "type": "facility",
+      "title": "Akuafo Hall Library",
+      "path": "/facilities/akuafo-hall-library",
+      "fields": {
+        "copy": "<p>A quiet and welcoming space for individual study, reading and academic preparation.</p>",
+        "photo": "media:30927d2cefd630ae567e0087e713baa6fa866c7d1f0b4dd3629d470fbc066721",
+        "weight": "1",
+        "needs_review": 0
+      },
+      "nid": 34,
+      "created": 1790612073
+    },
+    "35": {
+      "type": "facility",
+      "title": "Chapel",
+      "path": "/facilities/chapel",
+      "fields": {
+        "copy": "",
+        "photo": "media:2f6dd2777b17ba6f18360cc1dc8b50c058c7a453d79ca408d054ef4d18a9bffe",
+        "weight": "3",
+        "needs_review": 0
+      },
+      "nid": 35,
+      "created": 1790612073
+    },
+    "36": {
+      "type": "facility",
+      "title": "Reading Room",
+      "path": "/facilities/reading-room",
+      "fields": {
+        "copy": "",
+        "photo": "media:0b973e5025f526bf40c87445a7ec418478a0a3bf485602891e78a3dbbf25bdbe",
+        "weight": "4",
+        "needs_review": 0
+      },
+      "nid": 36,
+      "created": 1790612073
+    },
+    "37": {
+      "type": "facility",
+      "title": "IT Lab",
+      "path": "/facilities/it-lab",
+      "fields": {
+        "copy": "<p>A practical learning environment where residents can work, research and collaborate.</p>",
+        "photo": "media:16107099921555fff5d117e2dfc472e4d863b8ed6ab3801d3b9309bfee3a57d0",
+        "weight": "2",
+        "needs_review": 0
+      },
+      "nid": 37,
+      "created": 1790612073
+    },
+    "39": {
+      "type": "facility",
+      "title": "TV Room",
+      "path": "/facilities/tv-room",
+      "fields": {
+        "copy": "",
+        "photo": "media:b17e67ad0e55233488dedfe33b10df1973711111430da322bf6e46143273a85e",
+        "weight": "5",
+        "needs_review": 0
+      },
+      "nid": 39,
+      "created": 1790612073
+    },
+    "9": {
+      "type": "news",
+      "title": "Akuafo Hall Hosts Farmers’ Market",
+      "path": "/news/akuafo-hall-hosts-farmers-market",
+      "fields": {
+        "copy": "<p>The Akuafo Hall quadrangle came alive on 22 and 23 October as the hall hosted a two-day Farmers’ Market, bringing together a display of farm produce and products from participating vendors.</p><p>The event provided an opportunity to showcase agricultural produce while also creating space for other vendors to display their goods. The variety of products on display added to the occasion, giving visitors the chance to explore the different offerings at the market.</p><p>With agriculture at the heart of Akuafo Hall’s identity, the Farmers’ Market offered a fitting way to celebrate the hall’s connection to farming while making room for other forms of enterprise. By bringing farm produce and vendors’ products into one space, the event highlighted both agriculture and entrepreneurship within the hall community.</p><p>The two-day event formed part of activities at Akuafo Hall following the resumption of school, providing an occasion for residents and vendors to connect at the quadrangle.</p>",
+        "photo": "media:d77f9e14edcec4f68e98d533bc1d4d84332f775722723391bb2dc3c5d63e92ff",
+        "published": "2026-09-22",
+        "featured": 0,
+        "needs_review": 1
+      },
+      "nid": 9,
+      "created": 1790091732
+    },
+    "45": {
+      "type": "news",
+      "title": "Akuafo Hall Welcomes New Residents",
+      "path": "/news/akuafo-hall-welcomes-new-residents",
+      "fields": {
+        "copy": "<p>Akuafo Hall welcomed new and continuing residents following the resumption of school on 19 October. For freshers, the occasion marked the beginning of a new chapter as they arrived to complete their residential registration and settle into university life.</p><p>The registration exercise was an important first step in helping new students find their feet within the hall. Members of the Junior Common Room (JCR) were on hand to assist students throughout the process, providing guidance and helping them navigate the registration procedures. Their support contributed to a welcoming atmosphere for the freshers.</p><p>The tutorial officers also played a vital role in the exercise, handling the registration professionally and ensuring that students received the necessary attention. Their coordination, together with the assistance provided by the JCR, helped the process run smoothly.</p><p>As residents settle in, the hall looks forward to an engaging academic year. The welcome and support offered during registration set a positive tone for freshers as they become part of the Akuafo Hall community.</p>",
+        "photo": "media:d7c160f5cc7275cf4bf1f259677365967a00e3777e28093bd3493935bcb07d71",
+        "published": "2026-09-28",
+        "featured": 1,
+        "gallery": [
+          "media:7fdb92e3d5ec8b4b79203f6d9b38e5a71641ca34fbf0e0c4c2ada48b1be30d23",
+          "media:7fdb92e3d5ec8b4b79203f6d9b38e5a71641ca34fbf0e0c4c2ada48b1be30d23",
+          "media:7fdb92e3d5ec8b4b79203f6d9b38e5a71641ca34fbf0e0c4c2ada48b1be30d23"
+        ],
+        "needs_review": 1
+      },
+      "nid": 45,
+      "created": 1790591921
+    },
+    "78": {
+      "type": "newsletter",
+      "title": "Academic and Student Life Bulletin",
+      "path": "/newsletters/academic-and-student-life-bulletin",
+      "fields": {
+        "copy": "<p>This bulletin brings together academic support information, student-life highlights and notices for residents.</p>",
+        "photo": null,
+        "series": "Akuafo Hall Newsletter",
+        "pdf": "media:8dd56b1a876e5260a2ce0b5f7d0e6039525aa18fa3b34a18154625a9a425fd91",
+        "needs_review": 1,
+        "issue": "2026-09-08"
+      },
+      "nid": 78,
+      "created": 1788873723
+    },
+    "66": {
+      "type": "office",
+      "title": "Hall Master's Office",
+      "path": "/management/offices/66",
+      "fields": {
+        "weight": 0,
+        "summary": "Overall leadership and strategic direction for the effective administration and development of Akuafo Hall.",
+        "responsibilities": "<p>The Hall Master’s Office serves as the principal leadership office of Akuafo Hall and provides direction for the overall administration and development of the Hall. The Office oversees the implementation of University policies within the Hall and works to ensure that its academic, residential, administrative and developmental activities are effectively coordinated.</p><p>The Office works closely with the Senior Hall Tutor, Deputy Hall Tutor, Bursar, Administration, Hall Librarian, Chapel Warden, Senior and Junior Common Rooms, and other officers to address matters relating to student welfare, staff, facilities and the general functioning of the Hall. It also promotes effective communication and collaboration among the various units and members of the Hall community.</p><p>Beyond the day-to-day administration of the Hall, the Hall Master’s Office provides leadership for long-term development and stakeholder engagement. It works with the University administration, alumni, students, staff and external partners to support initiatives that improve facilities, strengthen the Akuafo community and preserve the Hall’s heritage while positioning it for continued growth and excellence.</p>",
+        "photo": "media:a3eb3aa92bb0a4234e751e16da019f444896b65284cf2b1aa640aa768286efe3",
+        "banner": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9",
+        "needs_review": 0
+      }
+    },
+    "67": {
+      "type": "office",
+      "title": "Senior Tutor’s Office",
+      "path": "/management/offices/67",
+      "fields": {
+        "weight": 1,
+        "summary": "Oversees student welfare, discipline and mentorship, helping to maintain a supportive and conducive residential environment within Akuafo Hall.",
+        "responsibilities": "<p>The Senior Tutor’s Office promotes the academic progress, personal development and general wellbeing of residents. It provides students with an accessible source of guidance throughout their residential and university experience.</p><p>Its responsibilities include coordinating tutorial support, mentorship and welfare referrals; working with tutors and student leaders; supporting programmes that encourage academic achievement; and responding appropriately to concerns affecting students’ studies or residential life.</p>",
+        "photo": "media:a3eb3aa92bb0a4234e751e16da019f444896b65284cf2b1aa640aa768286efe3",
+        "banner": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9",
+        "needs_review": 0
+      }
+    },
+    "68": {
+      "type": "office",
+      "title": "Deputy Hall Tutor",
+      "path": "/management/offices/68",
+      "fields": {
+        "weight": 2,
+        "summary": "Supports the Senior Hall Tutor in coordinating student welfare, discipline and other residential matters to promote the well-being of members of the Hall.",
+        "responsibilities": "<p>The Hall Bursary supports the responsible financial administration of Akuafo Hall and helps ensure that the Hall’s resources are managed in accordance with approved University procedures.</p><p>Its responsibilities include maintaining financial records, supporting budget preparation and monitoring, processing authorised payments, providing information on approved financial matters and assisting management with the accountable use of Hall resources.</p>",
+        "photo": "media:a3eb3aa92bb0a4234e751e16da019f444896b65284cf2b1aa640aa768286efe3",
+        "banner": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9",
+        "needs_review": 1
+      }
+    },
+    "87": {
+      "type": "office",
+      "title": "Bursar's office",
+      "path": "/management/offices/87",
+      "fields": {
+        "weight": 3,
+        "summary": "The Bursar’s Office oversees the financial administration and responsible management of Akuafo Hall’s financial resources.",
+        "responsibilities": "<p>The Bursar’s Office oversees the financial administration and responsible management of Akuafo Hall’s financial resources.</p><p>The Bursar’s Office plays a central role in the financial administration of Akuafo Hall. It is responsible for supporting the preparation and management of the Hall’s budget, maintaining financial records, monitoring income and expenditure, and ensuring that financial transactions are properly documented and processed in accordance with the financial policies and procedures of the University of Ghana.</p><p>The Office works closely with the Hall Master, Hall Management and relevant University units to support effective financial planning and decision-making. Through appropriate financial controls, reporting and monitoring, the Bursar’s Office promotes accountability, transparency and the prudent use of resources allocated to the Hall.</p><p>Beyond its day-to-day financial responsibilities, the Bursar’s Office contributes to the implementation of Hall programmes, projects and development initiatives by providing the necessary financial guidance and administrative support. Its work helps ensure that available resources are effectively managed to support the operations, facilities, student welfare and continued development of Akuafo Hall.</p>",
+        "photo": "media:a3eb3aa92bb0a4234e751e16da019f444896b65284cf2b1aa640aa768286efe3",
+        "banner": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9",
+        "needs_review": 0
+      }
+    },
+    "91": {
+      "type": "office",
+      "title": "Administration",
+      "path": "/management/offices/91",
+      "fields": {
+        "weight": 4,
+        "summary": "The Administration oversees the day-to-day operations of Akuafo Hall and provides essential administrative support for the effective functioning of the Hall.",
+        "responsibilities": "<p>The Administration of Akuafo Hall plays a key role in coordinating the daily activities and administrative functions of the Hall. It supports Hall Management in implementing policies, maintaining official records, managing correspondence and ensuring that administrative processes are carried out efficiently and in accordance with the regulations of the University of Ghana.</p><p>The Administration also serves as an important point of contact between Hall Management, students, staff, residents and other units of the University. It facilitates communication, responds to enquiries and supports the processing of various Hall-related requests and services, helping to ensure that members of the Hall community receive the necessary administrative assistance.</p><p>Through effective coordination, record management and service delivery, the Administration contributes to the smooth operation and continued development of Akuafo Hall. It works closely with the Hall Master, tutors, Bursar and other offices to support student welfare, residential services, Hall programmes and the overall objectives of the Hall.</p>",
+        "photo": "media:a3eb3aa92bb0a4234e751e16da019f444896b65284cf2b1aa640aa768286efe3",
+        "banner": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9",
+        "needs_review": 0
+      }
+    },
+    "95": {
+      "type": "office",
+      "title": "Tutorial Office",
+      "path": "/management/offices/95",
+      "fields": {
+        "weight": 5,
+        "summary": "The Tutorial Office supports student welfare, discipline, mentorship and residential life, helping to create a supportive and conducive environment for members of Akuafo Hall.",
+        "responsibilities": "<p>The Tutorial Office of Akuafo Hall plays an important role in promoting the welfare and development of students within the Hall. Working under the leadership of the Senior Hall Tutor and with the support of the Deputy Hall Tutor and Hall Tutors, the Office provides guidance and mentorship to students and assists them in addressing issues that may affect their residential and university experience.</p><p>The Office is also responsible for supporting the maintenance of discipline and harmonious community life within the Hall. It engages with students on matters relating to Hall regulations, responsible conduct and interpersonal concerns, while working with student leaders and other relevant offices to address welfare and residential matters that require attention.</p><p>Through regular interaction with students, the Tutorial Office helps strengthen communication between residents and Hall Management. It works closely with the Hall Master, Administration, Junior Common Room and other units to promote student well-being, responsible citizenship and a safe, respectful and inclusive residential environment within Akuafo Hall.</p>",
+        "photo": "media:a3eb3aa92bb0a4234e751e16da019f444896b65284cf2b1aa640aa768286efe3",
+        "banner": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9",
+        "needs_review": 0
+      }
+    },
+    "63": {
+      "type": "person",
+      "title": "Dr. George Kodie Frimpong",
+      "path": "/management/63",
+      "fields": {
+        "photo": "media:69a36aadfc9fda07b43e86316461cee0b0ec122c86bde25a208d95f82b033222",
+        "bio": "<p><strong>Hall Master, Akuafo Hall | Senior Lecturer, Department of English, University of Ghana</strong></p><p>Dr. George Kodie Frimpong is the Hall Master of Akuafo Hall, University of Ghana, and a Senior Lecturer in the Department of English, School of Languages, College of Humanities. He is an academic, researcher and university administrator with extensive experience in teaching, research, student mentorship and university administration.</p><p>Dr. Frimpong holds a Bachelor of Arts (BA), Master of Philosophy (MPhil) and Doctor of Philosophy (PhD) degrees from the University of Ghana. He has taught in the Department of English since 2009 and was promoted to the rank of Senior Lecturer with effect from September 2020.</p><p>His academic and research interests are situated broadly within stylistics and linguistics, with particular interest in the relationship between language and the contexts in which it is produced and used. His scholarly work has drawn on approaches such as Systemic Functional Linguistics and register studies to examine grammatical choices, newspaper discourse and other forms of written communication.</p><p>Dr. Frimpong has a longstanding association with Akuafo Hall and has served the Hall in various leadership capacities. Before becoming Hall Master, he served as President of the Senior Common Room and subsequently as Senior Tutor of Akuafo Hall. These roles provided him with extensive experience in the administration of the Hall and in matters relating to student welfare, staff engagement and the development of the Hall community.</p><p>As Hall Master, Dr. Frimpong provides leadership for the administration and development of Akuafo Hall. His responsibilities encompass the general welfare of members of the Hall, the effective functioning of its administrative structures, and the advancement of initiatives that contribute to a conducive residential and academic environment.</p><p>His leadership builds on his years of service to the Hall and his commitment to strengthening relationships among students, staff, alumni and other stakeholders. He continues to support initiatives aimed at improving facilities, enhancing the student experience and positioning Akuafo Hall to contribute effectively to the broader strategic objectives of the University of Ghana.</p><p>Through his combined roles as an academic and Hall administrator, Dr. George Kodie Frimpong continues to contribute to scholarship, student development and institutional leadership at the University of Ghana.</p>",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Akuafo Hall Management",
+              "role": "Hall Master",
+              "weight": 0,
+              "source_key": "63",
+              "profile_link": 1,
+              "welcome": "<p>Welcome to Akuafo Hall, a distinguished residential community of the University of Ghana. Our Hall is founded on scholarship, discipline, service and a strong sense of belonging.</p><p>I invite every resident to participate fully in Hall life, support one another and contribute to the proud legacy that generations of Farmers have built.</p>"
+            }
+          },
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Officers",
+              "role": "Hall Master",
+              "weight": 0,
+              "source_key": "89",
+              "office": "node:66",
+              "image": "media:69a36aadfc9fda07b43e86316461cee0b0ec122c86bde25a208d95f82b033222",
+              "profile_link": 1
+            }
+          },
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Hall Council Members",
+              "role": "Hall Master",
+              "weight": 0,
+              "source_key": "123",
+              "image": "media:8d604c976f3b9d2cafd96943531aafc194e6ea9f4a725eddb26eb5ffdd91370e"
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "64": {
+      "type": "person",
+      "title": "Dr. Margaret Ismaila",
+      "path": "/management/64",
+      "fields": {
+        "photo": "media:9381fbd4017bb503c6ae38cc24d7953ab3645a31a16c179adc38f2d72109f034",
+        "bio": "<p><strong>Senior Hall Tutor, Akuafo Hall | Senior Lecturer, Department of Theatre Arts, University of Ghana</strong></p><p>Dr. Margaret Ismaila is the Senior Hall Tutor of Akuafo Hall, University of Ghana, and a Senior Lecturer in the Department of Theatre Arts, School of Performing Arts, College of Humanities. She is an academic, researcher and theatre practitioner whose work spans theatre education, applied theatre, performance studies and African theatre history.</p><p>As an academic in the Department of Theatre Arts, Dr. Ismaila has developed research interests around African theatre, applied theatre, performance studies, theatre history and the use of performance as a tool for education and community engagement. Her scholarship reflects a strong interest in the relationship between theatre, culture, education and society.</p><p>Her research and creative work have addressed a range of social and educational issues. These include the use of storytelling as an instructional method in Ghanaian classrooms, African theatre historiography, creative teaching, educational policy and the role of performance in addressing social and environmental challenges. She has also participated in projects that use theatre and creative practice to engage communities and promote learning.</p><p>Beyond teaching and research, Dr. Ismaila has contributed to mentorship and the professional development of students within the Department of Theatre Arts. She has served as the Department's Internship and Mentorship Coordinator, supporting initiatives that provide students with opportunities to translate classroom knowledge into practical and community-based experiences.</p><p>Dr. Ismaila also has a longstanding association with Akuafo Hall. Before assuming her current role as Senior Hall Tutor, she served as Deputy Senior Tutor, contributing to the administration of the Hall and initiatives aimed at improving student welfare. During her tenure in Hall administration, she has been involved in efforts to address student accommodation and welfare needs, including engagements with alumni and other stakeholders to mobilise support for students.</p><p>As Senior Hall Tutor of Akuafo Hall, Dr. Ismaila contributes to the academic, administrative and residential life of the Hall. Her role involves supporting student welfare and discipline, providing guidance and mentorship, and working with the Hall Master, tutors and administrative staff to foster a supportive environment for members of the Hall.</p><p>Through her work in both the Department of Theatre Arts and Akuafo Hall, Dr. Margaret Ismaila continues to contribute to teaching, research, creative practice, student development and university administration at the University of Ghana.</p>",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Akuafo Hall Management",
+              "role": "Senior Hall Tutor",
+              "weight": 1,
+              "source_key": "64",
+              "profile_link": 1,
+              "welcome": null
+            }
+          },
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Officers",
+              "role": "Senior Tutor",
+              "weight": 0,
+              "source_key": "71",
+              "office": "node:67",
+              "image": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+              "profile_link": 1
+            }
+          },
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Hall Council Members",
+              "role": "Senior Hall Tutor",
+              "weight": 1,
+              "source_key": "124",
+              "image": "media:9381fbd4017bb503c6ae38cc24d7953ab3645a31a16c179adc38f2d72109f034"
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "82": {
+      "type": "person",
+      "title": "Rev. Dr. Kwaku Boamah",
+      "path": "/management/82",
+      "fields": {
+        "photo": "media:3c56a1333c4ccbc24aa60e0d994ebdecfa05d901d3259d5dc141a68e7bd8767b",
+        "bio": "<p><strong>Deputy Hall Tutor, Akuafo Hall | Senior Lecturer, Department for the Study of Religions, University of Ghana</strong></p><p>Rev. Dr. Kwaku Boamah is the Deputy Hall Tutor of Akuafo Hall and a Senior Lecturer in the Department for the Study of Religions, School of Arts, College of Humanities, University of Ghana. He is an academic, researcher and ordained minister whose work combines scholarship, Christian ministry, mentorship and service to the University community.</p><p>Rev. Dr. Boamah holds a PhD in the Study of Religions from the University of Ghana, a Master of Arts degree in Religious Roots of Europe from Aarhus University, Denmark, and a Bachelor of Arts degree in Religions and Sociology. His academic training and research have established his expertise in the history and development of Christianity, particularly the Early Church.</p><p>His principal areas of research include Early Church History, Patristic Studies, minority groups, and the persecution and martyrdom of early Christians. He currently serves as Convenor of the History and Missions Section in the Department for the Study of Religions. Through his teaching and research, he contributes to scholarly understanding of the historical development of Christianity and its continuing significance within contemporary religious contexts.</p><p>In addition to his academic career, Rev. Dr. Boamah is an ordained minister of the Methodist Church Ghana. His ministerial background complements his academic work and has contributed significantly to his involvement in the spiritual development, mentorship and pastoral support of members of the University community.</p><p>Rev. Dr. Boamah has a longstanding association with Akuafo Hall, where he has served as Chaplain and Chapel Warden. In these capacities, he has contributed to the spiritual life of the Hall and participated in several important Hall and University activities.</p><p>As Deputy Hall Tutor of Akuafo Hall, Rev. Dr. Boamah contributes to the administration and residential life of the Hall, working alongside the Hall Master, Senior Hall Tutor, tutors and administrative staff. His role includes supporting student welfare, mentorship and discipline while contributing to efforts aimed at creating a supportive environment for the academic and personal development of students.</p><p>Through his combined responsibilities as an academic, minister and Hall administrator, Rev. Dr. Kwaku Boamah continues to contribute to scholarship, student development, mentorship and service at the University of Ghana.</p>",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Akuafo Hall Management",
+              "role": "Deputy Hall Tutor",
+              "weight": 2,
+              "source_key": "82",
+              "profile_link": 1,
+              "welcome": null
+            }
+          },
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Officers",
+              "role": "Deputy Hall Tutor",
+              "weight": 0,
+              "source_key": "90",
+              "office": "node:68",
+              "image": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "83": {
+      "type": "person",
+      "title": "Ms. Jennifer Awusi Bawuah",
+      "path": "/management/83",
+      "fields": {
+        "photo": "media:1fe8aceb6a83d237226e6fc9ae79d3d0f88c9d7f1b1d86afbbfb3ef0a41d9671",
+        "bio": "<p><strong>Bursar, Akuafo Hall | Accountant, University of Ghana</strong></p><p>Mrs. Jennifer Awusi Bawuah is the Bursar of Akuafo Hall, University of Ghana, and an accounting professional with experience in financial administration within the University.</p><p>As Bursar, Mrs. Bawuah is responsible for supporting the effective financial management of Akuafo Hall. Her work encompasses financial planning and administration, budgeting, expenditure monitoring, financial reporting and the maintenance of appropriate financial controls in accordance with the policies and procedures of the University of Ghana.</p><p>Prior to her current role at Akuafo Hall, Mrs. Bawuah served within other administrative units of the University, including the School of Graduate Studies. Her experience across the University has contributed to her understanding of institutional financial processes and the important role sound financial administration plays in supporting academic and administrative operations.</p><p>University of Ghana records also document her professional progression within the University's financial administration system, including her appointment to the position of Accountant. Her professional experience enables her to contribute to the prudent management of the Hall's financial resources and to support management in financial planning and decision-making.</p><p>As a member of the Akuafo Hall Management Team, Mrs. Bawuah works closely with the Hall Master and other officers to support the effective administration and development of the Hall. Through her role, she contributes to financial accountability, responsible resource management and the implementation of programmes and initiatives aimed at improving the residential experience and welfare of members of Akuafo Hall.</p><p>Mrs. Jennifer Awusi Bawuah continues to contribute her expertise in accounting and financial administration towards the efficient management and sustainable development of Akuafo Hall and the University of Ghana.</p>",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Akuafo Hall Management",
+              "role": "Bursar ",
+              "weight": 3,
+              "source_key": "83",
+              "profile_link": 1,
+              "welcome": null
+            }
+          },
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Officers",
+              "role": "Bursar ",
+              "weight": 0,
+              "source_key": "88",
+              "office": "node:87",
+              "image": "media:1fe8aceb6a83d237226e6fc9ae79d3d0f88c9d7f1b1d86afbbfb3ef0a41d9671",
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "84": {
+      "type": "person",
+      "title": "Rev. Dr. Godfred Nsiah",
+      "path": "/management/84",
+      "fields": {
+        "photo": "media:44b050aefd29aa82c8f2fd93386e7c81a337563da8c8c535d503062aed4b0cf0",
+        "bio": "<p><strong>Chapel Warden, Akuafo Hall | Senior Lecturer, Department for the Study of Religions, University of Ghana</strong></p><p>Rev. Dr. Godfred Nsiah is the Chapel Warden of Akuafo Hall, University of Ghana, and a Senior Lecturer in the Department for the Study of Religions, School of Arts, College of Humanities. He is a scholar, theologian and minister whose academic and pastoral work contributes to teaching, research, spiritual development and mentorship within the University community.</p><p>Rev. Dr. Nsiah specialises in Biblical Studies, with particular emphasis on New Testament Studies. His academic interests include African Biblical Hermeneutics, contextual and intercultural approaches to biblical interpretation, Pentecostal Hermeneutics, Pauline literature, ecological hermeneutics and biblical theology. His scholarship explores ways in which biblical texts interact with contemporary African religious, social and environmental contexts.</p><p>He holds a PhD in the Study of Religions (Biblical Studies) and an MPhil in Religions (Biblical Studies) from the University of Ghana. His academic and theological training also includes a Bachelor of Arts in Theology with Administration and a Diploma in Theology.</p><p>Through his teaching and research at the University of Ghana, Rev. Dr. Nsiah contributes to the study and interpretation of biblical texts while encouraging critical engagement with their relevance to contemporary society. His research has addressed themes relating to religion, African Christianity, biblical interpretation and environmental responsibility.</p><p>As Chapel Warden of Akuafo Hall, Rev. Dr. Nsiah provides leadership and support for the spiritual life of the Hall community. He contributes to the coordination of chapel activities, worship and other faith-based programmes while providing pastoral guidance and mentorship to students and members of the Hall.</p><p>Working alongside the Hall's management, staff and student leadership, he contributes to efforts aimed at promoting the holistic development of students and fostering a Hall community founded on academic excellence, responsible citizenship, service and strong moral values.</p><p>Through his combined responsibilities as an academic, theologian, minister and Chapel Warden, Rev. Dr. Godfred Nsiah continues to contribute to scholarship, spiritual development and student mentorship at Akuafo Hall and the wider University of Ghana.</p>",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Akuafo Hall Management",
+              "role": "Chapel Warden",
+              "weight": 4,
+              "source_key": "84",
+              "profile_link": 1,
+              "welcome": null
+            }
+          },
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Hall Council Members",
+              "role": "Chapel Warden",
+              "weight": 5,
+              "source_key": "126",
+              "image": "media:44b050aefd29aa82c8f2fd93386e7c81a337563da8c8c535d503062aed4b0cf0"
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "85": {
+      "type": "person",
+      "title": "Dr. Justice Eddie Quainoo",
+      "path": "/management/85",
+      "fields": {
+        "photo": "media:a5b349cb9e275c1b6508168aa6679d74532e91795105b200074906554a4499e0",
+        "bio": "<p><strong>President, Senior Common Room, Akuafo Hall | Lecturer, Department of English, University of Ghana</strong></p><p>Dr. Justice Eddie Quainoo is the President of the Senior Common Room (SCR) of Akuafo Hall, University of Ghana, and a Lecturer in the Department of English, School of Languages, College of Humanities. He is an academic and researcher whose work focuses on language, discourse and communication within social and political contexts.</p><p>Dr. Quainoo holds a PhD in English, an MPhil in English and a BA in English, all from the University of Ghana. His academic training and research have provided a strong foundation for his work in language and discourse studies.</p><p>His principal research interests include Discourse Analysis, Corpus Linguistics, Political Discourse, Systemic Functional Linguistics, Political Communication, and Language and Society. His scholarship examines the relationship between language and social meaning, with particular attention to how discourse contributes to the construction and communication of identity, ideology, power and national belonging.</p><p>His doctoral research focused on a corpus-driven discourse analysis of Ghanaian presidential inaugural addresses, examining political language and the ways in which discourse operates within Ghana's democratic and national context. He has also contributed to collaborative research in Systemic Functional Linguistics and register studies.</p><p>Beyond research and teaching, Dr. Quainoo contributes to academic mentorship and student development within the Department of English.</p><p>As President of the Senior Common Room of Akuafo Hall, Dr. Quainoo provides leadership to the Hall's senior members and contributes to the wider administration and community life of the Hall. In this capacity, he supports collaboration and engagement among senior members while working with Hall Management and other stakeholders towards the continued development of Akuafo Hall.</p><p>Through his roles as an academic, researcher, mentor and Senior Common Room President, Dr. Justice Eddie Quainoo continues to contribute to scholarship, university service and the development of the Akuafo Hall community.</p>",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Akuafo Hall Management",
+              "role": "President, Senior Common Room",
+              "weight": 5,
+              "source_key": "85",
+              "profile_link": 1,
+              "welcome": null
+            }
+          },
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Hall Council Members",
+              "role": "SCR President",
+              "weight": 4,
+              "source_key": "127",
+              "image": "media:a5b349cb9e275c1b6508168aa6679d74532e91795105b200074906554a4499e0"
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "65": {
+      "type": "person",
+      "title": "Mr. Moses Bediako",
+      "path": "/management/65",
+      "fields": {
+        "photo": "media:be617ec189b6e18ba041b8ca0faed5a43df194b6986b624671ef3a04fc2c907a",
+        "bio": "<p><strong>Hall Librarian, Akuafo Hall | Assistant Librarian, University of Ghana</strong></p><p>Mr. Moses Bediako is the Hall Librarian of Akuafo Hall, University of Ghana, and an Assistant Librarian within the University of Ghana Library System. He is a library and information professional whose work contributes to the provision of academic resources, information services and a conducive learning environment for students and other members of the University community.</p><p>As Hall Librarian, Mr. Bediako is responsible for supporting the effective administration and operation of the Akuafo Hall Library. His role involves facilitating access to learning and information resources, supporting students in their academic work, and contributing to the maintenance of an organised and supportive environment for study and research.</p><p>His professional experience within the University of Ghana Library System provides him with a strong foundation in library services and information management. University records identify him as an Assistant Librarian, reflecting his contribution to the University's broader efforts to provide accessible and effective library and information services to its academic community.</p><p>Beyond the day-to-day management of library services, Mr. Bediako contributes to the wider administration and development of Akuafo Hall. As a member of the Hall community, he works with Hall management and other staff to support initiatives aimed at improving the academic and residential experience of students.</p><p>Through his role as Hall Librarian, Mr. Moses Bediako continues to promote access to knowledge, effective use of learning resources and an environment that supports academic development within Akuafo Hall.</p>",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Akuafo Hall Management",
+              "role": "Librarian",
+              "weight": 6,
+              "source_key": "65",
+              "profile_link": 1,
+              "welcome": null
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "92": {
+      "type": "person",
+      "title": "Mr. Kenneth Botchway",
+      "path": "",
+      "fields": {
+        "photo": "media:a29c30036b34d9aba4bdb50fc7b66c4280ab8f9e027cb6964d053440ffb964f6",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Officers",
+              "role": "Chief Administrative Assistant",
+              "weight": 0,
+              "source_key": "92",
+              "office": "node:91",
+              "image": "media:a29c30036b34d9aba4bdb50fc7b66c4280ab8f9e027cb6964d053440ffb964f6",
+              "profile_link": 0
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "93": {
+      "type": "person",
+      "title": "Mr. Isaac Baidoo",
+      "path": "",
+      "fields": {
+        "photo": "media:d2304181a398f6365aca0d3d5b98d2a42531637dcb45ff945ef6f6a922efa39e",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Officers",
+              "role": "Senior Administrative Assistant",
+              "weight": 1,
+              "source_key": "93",
+              "office": "node:91",
+              "image": "media:d2304181a398f6365aca0d3d5b98d2a42531637dcb45ff945ef6f6a922efa39e",
+              "profile_link": 0
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "94": {
+      "type": "person",
+      "title": "Lilian Yeboah",
+      "path": "",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Officers",
+              "role": "National Service Personnel",
+              "weight": 2,
+              "source_key": "94",
+              "office": "node:91",
+              "image": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+              "profile_link": 0
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "96": {
+      "type": "person",
+      "title": "Mrs Veronica Naa Sakley",
+      "path": "",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Officers",
+              "role": "Senior Administrative Assistant",
+              "weight": 0,
+              "source_key": "96",
+              "office": "node:95",
+              "image": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+              "profile_link": 0
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "125": {
+      "type": "person",
+      "title": "Very Rev. Dr. Kwaku Boamah",
+      "path": "",
+      "fields": {
+        "photo": "media:3c56a1333c4ccbc24aa60e0d994ebdecfa05d901d3259d5dc141a68e7bd8767b",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Hall Council Members",
+              "role": "Deputy Senior Tutor",
+              "weight": 2,
+              "source_key": "125",
+              "image": "media:3c56a1333c4ccbc24aa60e0d994ebdecfa05d901d3259d5dc141a68e7bd8767b"
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "128": {
+      "type": "person",
+      "title": "Mrs. Jennifer Awusi Bawuah",
+      "path": "",
+      "fields": {
+        "photo": "media:1fe8aceb6a83d237226e6fc9ae79d3d0f88c9d7f1b1d86afbbfb3ef0a41d9671",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Hall Council Members",
+              "role": "Hall Bursar",
+              "weight": 3,
+              "source_key": "128",
+              "image": "media:1fe8aceb6a83d237226e6fc9ae79d3d0f88c9d7f1b1d86afbbfb3ef0a41d9671"
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "129": {
+      "type": "person",
+      "title": "Dr. Moses Bediako",
+      "path": "",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Hall Council Members",
+              "role": "Hall Librarian",
+              "weight": 6,
+              "source_key": "129",
+              "image": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c"
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "133": {
+      "type": "person",
+      "title": "Ms. Naomi Amofah-Serwaa",
+      "path": "",
+      "fields": {
+        "photo": "media:2ce4be7da7c871a1aaf1fb596ccee9172744aa680466e32de5d70843687b0b10",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Hall Council Members",
+              "role": "Elected Member",
+              "weight": 7,
+              "source_key": "133",
+              "image": "media:2ce4be7da7c871a1aaf1fb596ccee9172744aa680466e32de5d70843687b0b10"
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "131": {
+      "type": "person",
+      "title": "Dr. Eyram Eric Kwasi Fiagbedzi",
+      "path": "",
+      "fields": {
+        "photo": "media:d10f366165cd9898d4d82ee3759644214652ce1b188a6c3ca6d796770f6eb4ee",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Hall Council Members",
+              "role": "Elected Member",
+              "weight": 8,
+              "source_key": "131",
+              "image": "media:d10f366165cd9898d4d82ee3759644214652ce1b188a6c3ca6d796770f6eb4ee"
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "136": {
+      "type": "person",
+      "title": "Mr. Kwesi Sewe",
+      "path": "",
+      "fields": {
+        "photo": "media:9b427e8c6f39573d9584c3ed04ad5c95447b05bafac5eab112a01c0f1de93a07",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Hall Council Members",
+              "role": "Elected Member",
+              "weight": 9,
+              "source_key": "136",
+              "image": "media:9b427e8c6f39573d9584c3ed04ad5c95447b05bafac5eab112a01c0f1de93a07"
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "132": {
+      "type": "person",
+      "title": "Dr. Gabriel Kallah-Dagadu",
+      "path": "",
+      "fields": {
+        "photo": "media:a03e8e2b8dcd3f2ef98910882b253f1fb0d37e2e26ba18cda0aaddfa57c791d0",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Hall Council Members",
+              "role": "Elected Member",
+              "weight": 10,
+              "source_key": "132",
+              "image": "media:a03e8e2b8dcd3f2ef98910882b253f1fb0d37e2e26ba18cda0aaddfa57c791d0"
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "130": {
+      "type": "person",
+      "title": "Dr. Peace Korshiwor Amoatey",
+      "path": "",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Hall Council Members",
+              "role": "Elected Member",
+              "weight": 11,
+              "source_key": "130",
+              "image": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c"
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "134": {
+      "type": "person",
+      "title": "Dr. John Kofie Anoku",
+      "path": "",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Hall Council Members",
+              "role": "Elected Member",
+              "weight": 12,
+              "source_key": "134",
+              "image": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c"
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "135": {
+      "type": "person",
+      "title": "Mr. Setor Donne Novieto",
+      "path": "",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Hall Council Members",
+              "role": "Elected Member",
+              "weight": 13,
+              "source_key": "135",
+              "image": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c"
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "137": {
+      "type": "person",
+      "title": "Mr. Gabriel Amanor",
+      "path": "",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Hall Council Members",
+              "role": "Staff Representative",
+              "weight": 14,
+              "source_key": "137",
+              "image": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c"
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "138": {
+      "type": "person",
+      "title": "Mr. Prince Kofi Sarfo",
+      "path": "",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Hall Council Members",
+              "role": "JCR President",
+              "weight": 15,
+              "source_key": "138",
+              "image": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c"
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "139": {
+      "type": "person",
+      "title": "Ms. Cassandra A. Ayelazuno",
+      "path": "",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:Hall Council Members",
+              "role": "JCR General Secretary",
+              "weight": 16,
+              "source_key": "139",
+              "image": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c"
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "103": {
+      "type": "person",
+      "title": "Prof. Davis A. Taylor",
+      "path": "/about/past-hall-masters/103",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "role": "Hall Master",
+              "source_key": "/about/past-hall-masters/103",
+              "group": "term:Past Hall Masters",
+              "start_year": "1955",
+              "end_year": "1959",
+              "tenure": "1955-1959",
+              "weight": 1955,
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "104": {
+      "type": "person",
+      "title": "Dr. David Bryant Kimble",
+      "path": "/about/past-hall-masters/104",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "role": "Hall Master",
+              "source_key": "/about/past-hall-masters/104",
+              "group": "term:Past Hall Masters",
+              "start_year": "1960",
+              "end_year": "1962",
+              "tenure": "1960-1962",
+              "weight": 1960,
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "105": {
+      "type": "person",
+      "title": "Prof. Lawrence H. Ofosu-Appiah",
+      "path": "/about/past-hall-masters/105",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "role": "Hall Master",
+              "source_key": "/about/past-hall-masters/105",
+              "group": "term:Past Hall Masters",
+              "start_year": "1962",
+              "end_year": "1965",
+              "tenure": "1962-1965",
+              "weight": 1962,
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "106": {
+      "type": "person",
+      "title": "Mr. Raphael S. Amegashie",
+      "path": "/about/past-hall-masters/106",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "role": "Hall Master",
+              "source_key": "/about/past-hall-masters/106",
+              "group": "term:Past Hall Masters",
+              "start_year": "1966",
+              "end_year": "1968",
+              "tenure": "1966-1968",
+              "weight": 1966,
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "107": {
+      "type": "person",
+      "title": "Dr. Thomas A. Mensah",
+      "path": "/about/past-hall-masters/107",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "role": "Hall Master",
+              "source_key": "/about/past-hall-masters/107",
+              "group": "term:Past Hall Masters",
+              "start_year": "1968",
+              "end_year": "1968",
+              "tenure": "1968-1968",
+              "weight": 1968,
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "108": {
+      "type": "person",
+      "title": "Mr. Herbert C. A. Bulley",
+      "path": "/about/past-hall-masters/108",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "role": "Hall Master",
+              "source_key": "/about/past-hall-masters/108",
+              "group": "term:Past Hall Masters",
+              "start_year": "1968",
+              "end_year": "1975",
+              "tenure": "1968-1975",
+              "weight": 1968,
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "109": {
+      "type": "person",
+      "title": "Rev. Prof. Gilbert Ansre",
+      "path": "/about/past-hall-masters/109",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "role": "Hall Master",
+              "source_key": "/about/past-hall-masters/109",
+              "group": "term:Past Hall Masters",
+              "start_year": "1975",
+              "end_year": "1979",
+              "tenure": "1975-1979",
+              "weight": 1975,
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "110": {
+      "type": "person",
+      "title": "Prof. George C. Clark",
+      "path": "/about/past-hall-masters/110",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "role": "Hall Master",
+              "source_key": "/about/past-hall-masters/110",
+              "group": "term:Past Hall Masters",
+              "start_year": "1979",
+              "end_year": "1980",
+              "tenure": "1979-1980",
+              "weight": 1979,
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "111": {
+      "type": "person",
+      "title": "Prof. Kwamina B. Dickson",
+      "path": "/about/past-hall-masters/111",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "role": "Hall Master",
+              "source_key": "/about/past-hall-masters/111",
+              "group": "term:Past Hall Masters",
+              "start_year": "1980",
+              "end_year": "1980",
+              "tenure": "1980-1980",
+              "weight": 1980,
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "112": {
+      "type": "person",
+      "title": "Prof. Samuel K. Gaisie",
+      "path": "/about/past-hall-masters/112",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "role": "Hall Master",
+              "source_key": "/about/past-hall-masters/112",
+              "group": "term:Past Hall Masters",
+              "start_year": "1981",
+              "end_year": "1986",
+              "tenure": "1981-1986",
+              "weight": 1981,
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "113": {
+      "type": "person",
+      "title": "Mr. Yaw Ofori-Anyinam",
+      "path": "/about/past-hall-masters/113",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "role": "Hall Master",
+              "source_key": "/about/past-hall-masters/113",
+              "group": "term:Past Hall Masters",
+              "start_year": "1986",
+              "end_year": "1988",
+              "tenure": "1986-1988",
+              "weight": 1986,
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "114": {
+      "type": "person",
+      "title": "Prof. Paul A.V. Ansah",
+      "path": "/about/past-hall-masters/114",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "role": "Hall Master",
+              "source_key": "/about/past-hall-masters/114",
+              "group": "term:Past Hall Masters",
+              "start_year": "1988",
+              "end_year": "1992",
+              "tenure": "1988-1992",
+              "weight": 1988,
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "115": {
+      "type": "person",
+      "title": "Prof. Jonathan N. Ayertey",
+      "path": "/about/past-hall-masters/115",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "role": "Hall Master",
+              "source_key": "/about/past-hall-masters/115",
+              "group": "term:Past Hall Masters",
+              "start_year": "1993",
+              "end_year": "1999",
+              "tenure": "1993-1999",
+              "weight": 1993,
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "116": {
+      "type": "person",
+      "title": "Mr. Emmanuel Asiedu Yirenkyi",
+      "path": "/about/past-hall-masters/116",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "role": "Hall Master",
+              "source_key": "/about/past-hall-masters/116",
+              "group": "term:Past Hall Masters",
+              "start_year": "1999",
+              "end_year": "2003",
+              "tenure": "1999-2003",
+              "weight": 1999,
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "117": {
+      "type": "person",
+      "title": "Rev. Prof. Cephas N. Omenyo",
+      "path": "/about/past-hall-masters/117",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "role": "Hall Master",
+              "source_key": "/about/past-hall-masters/117",
+              "group": "term:Past Hall Masters",
+              "start_year": "2003",
+              "end_year": "2007",
+              "tenure": "2003-2007",
+              "weight": 2003,
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "118": {
+      "type": "person",
+      "title": "Rev. Dr. Winfred S. K. Gbewonyo",
+      "path": "/about/past-hall-masters/118",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "role": "Hall Master",
+              "source_key": "/about/past-hall-masters/118",
+              "group": "term:Past Hall Masters",
+              "start_year": "2007",
+              "end_year": "2010",
+              "tenure": "2007-2010",
+              "weight": 2007,
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "119": {
+      "type": "person",
+      "title": "Dr. Vladimir Antwi Danso",
+      "path": "/about/past-hall-masters/119",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "role": "Hall Master",
+              "source_key": "/about/past-hall-masters/119",
+              "group": "term:Past Hall Masters",
+              "start_year": "2010",
+              "end_year": "2013",
+              "tenure": "2010-2013",
+              "weight": 2010,
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "120": {
+      "type": "person",
+      "title": "Prof. George Akanlig-Pare",
+      "path": "/about/past-hall-masters/120",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "role": "Hall Master",
+              "source_key": "/about/past-hall-masters/120",
+              "group": "term:Past Hall Masters",
+              "start_year": "2013",
+              "end_year": "2019",
+              "tenure": "2013-2019",
+              "weight": 2013,
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "121": {
+      "type": "person",
+      "title": "Prof. Clement K. I. Appah",
+      "path": "/about/past-hall-masters/121",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "role": "Hall Master",
+              "source_key": "/about/past-hall-masters/121",
+              "group": "term:Past Hall Masters",
+              "start_year": "2019",
+              "end_year": "2021",
+              "tenure": "2019-2021",
+              "weight": 2019,
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "122": {
+      "type": "person",
+      "title": "Prof. Kwaku Oppong Asante",
+      "path": "/about/past-hall-masters/122",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "role": "Hall Master",
+              "source_key": "/about/past-hall-masters/122",
+              "group": "term:Past Hall Masters",
+              "start_year": "2021",
+              "end_year": "2026",
+              "tenure": "2021-2026",
+              "weight": 2021,
+              "profile_link": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "99": {
+      "type": "person",
+      "title": "JCR President",
+      "path": "",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:JCR Executives",
+              "role": "JCR President",
+              "weight": 0,
+              "source_key": "99",
+              "welcome": "<p>Welcome to Akuafo Hall, a community built on scholarship, service and friendship. The JCR is committed to representing every resident, supporting student welfare and creating meaningful opportunities for participation and growth.</p><p>As you make Akuafo Hall your home, I encourage you to become involved, uphold our shared values and contribute to the proud legacy of the Hall.</p>"
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "100": {
+      "type": "person",
+      "title": "Vice President",
+      "path": "",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:JCR Executives",
+              "role": "JCR Vice President",
+              "weight": 1,
+              "source_key": "100",
+              "welcome": null
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "101": {
+      "type": "person",
+      "title": "General Secretary",
+      "path": "",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:JCR Executives",
+              "role": "JCR General Secretary",
+              "weight": 2,
+              "source_key": "101",
+              "welcome": null
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "102": {
+      "type": "person",
+      "title": "Treasurer",
+      "path": "",
+      "fields": {
+        "photo": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c",
+        "appointments": [
+          {
+            "type": "appointment",
+            "fields": {
+              "group": "term:JCR Executives",
+              "role": "JCR Treasurer",
+              "weight": 3,
+              "source_key": "102",
+              "welcome": null
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "faq-0": {
+      "type": "faq",
+      "title": "How do I contact the Hall administration?",
+      "path": "",
+      "fields": {
+        "answer": "<p>Use the details on the Contact page or visit the Hall office during working hours.</p>",
+        "category": "term:Common questions",
+        "weight": 0,
+        "needs_review": 0
+      }
+    },
+    "faq-1": {
+      "type": "faq",
+      "title": "Where can I find residential forms?",
+      "path": "",
+      "fields": {
+        "answer": "<p>Current forms and downloads are published in the Student Resources section.</p>",
+        "category": "term:Common questions",
+        "weight": 1,
+        "needs_review": 0
+      }
+    },
+    "/home": {
+      "type": "landing_page",
+      "title": "Akuafo Hall",
+      "path": "/home",
+      "fields": {
+        "sections": [
+          {
+            "type": "hero_slider",
+            "fields": {
+              "interval": 7000,
+              "slides": [
+                {
+                  "type": "hero_slide",
+                  "fields": {
+                    "image": "media:2f5b9a2d344d2b0830659c20b12b4f0ee3e2fb528f7a29576f79b3a73f3491d7"
+                  }
+                },
+                {
+                  "type": "hero_slide",
+                  "fields": {
+                    "image": "media:d681bee5f76991e84efdb9795a4832cb20e0733127b398014c16f2a637f29e60"
+                  }
+                },
+                {
+                  "type": "hero_slide",
+                  "fields": {
+                    "image": "media:0df6f0ac109154deedd63cc5e693c26378c764335a62f480537afa1bde9392c4"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "type": "cta_banner",
+            "fields": {
+              "heading": "Welcome to Akuafo Hall",
+              "copy": "A vibrant home for leadership, learning and lifelong friendships. Together, we build a stronger and brighter Akuafo community.",
+              "link": {
+                "uri": "internal:/about",
+                "title": "Discover Our Hall"
+              }
+            }
+          },
+          {
+            "type": "view_embed",
+            "fields": {
+              "display": "news_latest",
+              "heading": "Latest News",
+              "link": {
+                "uri": "internal:/news",
+                "title": "View all news"
+              }
+            }
+          },
+          {
+            "type": "message_spotlight",
+            "fields": {
+              "heading": "Welcome from the Hall Master",
+              "person": "node:63",
+              "group": "term:Akuafo Hall Management",
+              "link": {
+                "uri": "internal:/management",
+                "title": "View full message"
+              }
+            }
+          },
+          {
+            "type": "view_embed",
+            "fields": {
+              "display": "announcements_home",
+              "heading": "",
+              "link": null,
+              "interval": 7000
+            }
+          },
+          {
+            "type": "view_embed",
+            "fields": {
+              "display": "events_upcoming",
+              "heading": "Upcoming Events",
+              "link": {
+                "uri": "internal:/events",
+                "title": "View All Events"
+              }
+            }
+          },
+          {
+            "type": "view_embed",
+            "fields": {
+              "display": "newsletters_latest",
+              "heading": "Latest Newsletters",
+              "link": {
+                "uri": "internal:/newsletters",
+                "title": "View all newsletters"
+              }
+            }
+          },
+          {
+            "type": "view_embed",
+            "fields": {
+              "display": "facilities_home",
+              "heading": "Explore Our Facilities",
+              "link": {
+                "uri": "internal:/about/facilities",
+                "title": "All facilities"
+              }
+            }
+          },
+          {
+            "type": "feature_split",
+            "fields": {
+              "heading": "The story of Akuafo Hall",
+              "badge": "1955",
+              "image": "media:01eb684dd220a5128a47bfae9abe28bce789028adf1317c133f167bb3a79d5a4",
+              "image_left": 1,
+              "copy": "Built on service, scholarship and community, Akuafo Hall has shaped generations of students at the University of Ghana. Discover the people, traditions and defining moments behind our enduring identity.",
+              "link": {
+                "uri": "internal:/about/our-story",
+                "title": "Explore our story"
+              }
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "/about": {
+      "type": "landing_page",
+      "title": "About",
+      "path": "/about",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Overview",
+              "intro": "",
+              "image": "media:01eb684dd220a5128a47bfae9abe28bce789028adf1317c133f167bb3a79d5a4"
+            }
+          },
+          {
+            "type": "feature_split",
+            "fields": {
+              "heading": "Profile",
+              "copy": "<p><strong>Akuafo Hall</strong> is one of the traditional residential halls of the <strong>University of Ghana, Legon</strong>, established to provide accommodation and a supportive community for students of the University. The Hall has, over the years, developed a distinctive identity rooted in fellowship, discipline, service and a strong sense of community among its members.</p><p>The name <strong>“Akuafo,” meaning “farmers” in Akan</strong>, reflects the Hall's historical association with agriculture and the important contribution of farmers to national development. This heritage is represented in the identity and traditions of the Hall and remains an important part of the character that distinguishes Akuafo within the University community.</p><p>Beyond providing residential accommodation, Akuafo Hall serves as an important centre for <strong>student development, leadership, academic support, social interaction, sports, culture and community life</strong>. Through its management, Senior Common Room, Junior Common Room, alumni and other structures, the Hall provides opportunities for students to develop leadership skills, build lasting relationships and participate actively in the wider life of the University.</p><p>The Hall is administered by the <strong>Hall Master</strong>, supported by academic, administrative and professional officers responsible for areas including student welfare, finance, library services, spiritual development and residential administration. This structure promotes effective governance while ensuring that the academic, social and personal needs of members of the Hall receive appropriate attention.</p><p>Akuafo Hall has also built a strong community extending beyond its current residents. Its alumni remain an important part of the Hall's development, contributing their experience, networks and resources towards initiatives that enhance student welfare, infrastructure and the overall residential experience.</p><p>Today, Akuafo Hall continues to preserve its rich heritage while responding to the changing needs of students and the University. Through a commitment to <strong>academic excellence, responsible leadership, service and community</strong>, the Hall seeks to provide an environment where students can learn, grow and develop into responsible individuals prepared to contribute meaningfully to society.</p>",
+              "image": "media:ca1128c48e626b6f273940eaf1837ce15e1645933f80cb47c5685ed5d9254431"
+            }
+          },
+          {
+            "type": "callout",
+            "fields": {
+              "heading": "Motto",
+              "copy": "<p>The motto of Akuafo Hall, <strong>“Laboremus et Sapiamus,” </strong>meaning let us labour and be wise expresses the ideals of <strong>hard work and wisdom</strong> that lie at the heart of the Hall's identity. It calls on every member of the Akuafo community to approach life with diligence while allowing knowledge, sound judgement and wisdom to guide their actions. The motto reflects the belief that meaningful achievement is built not only through persistent effort, but also through thoughtful and responsible decision-making. It therefore serves as an enduring reminder to students, staff and alumni of Akuafo Hall to pursue excellence, contribute positively to society and combine purposeful work with wisdom in all their endeavours.</p>",
+              "badge": "Laboremus et Sapiamus"
+            }
+          },
+          {
+            "type": "feature_split",
+            "fields": {
+              "heading": "Logo",
+              "copy": "<p>The Hall’s visual identity reflects its historic relationship with Ghana’s farmers and the values of growth, knowledge, service and community.</p><p>Upload your completed logo explanation artwork alongside a fuller description of every symbol and colour.</p>",
+              "image": "media:7fdb92e3d5ec8b4b79203f6d9b38e5a71641ca34fbf0e0c4c2ada48b1be30d23",
+              "image_left": 1
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "/about/our-story": {
+      "type": "landing_page",
+      "title": "Our Story",
+      "path": "/about/our-story",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Our Story",
+              "intro": "",
+              "image": "media:10d4cdc2ba7304298b9615b99d26842620a240a2aeeece6da301786bcfb0e2c4"
+            }
+          },
+          {
+            "type": "feature_split",
+            "fields": {
+              "heading": "The Beginning — 1953–1956",
+              "copy": "<p>The story of Akuafo Hall began in 1953, when Professor D. A. Taylor was appointed Hall Master-designate and a Hall Council was established to oversee the development of the new residential hall. In 1954, the name “Akuafo,” meaning “farmers” in Akan, was adopted in recognition of the significant contribution made by the farmers of the Gold Coast towards the establishment and development of the University College. On 5 October 1955, the Hall welcomed its first 131 students, all of whom were male, marking the beginning of a new residential community at Legon. Akuafo Hall was subsequently officially opened on 17 February 1956.</p>",
+              "image_left": 0,
+              "image": "media:ca1128c48e626b6f273940eaf1837ce15e1645933f80cb47c5685ed5d9254431"
+            }
+          },
+          {
+            "type": "feature_split",
+            "fields": {
+              "heading": "An Identity Rooted in Work and Wisdom",
+              "copy": "<p>From its earliest years, Akuafo Hall developed an identity closely connected to agriculture, education and Ghanaian heritage. The Hall's crest incorporates the cocoa tree, an open book and a drum, symbols representing agriculture, knowledge and culture. At the heart of this identity is the motto “Laboremus et Sapiamus” — “Let us work and be wise.” The motto encourages every Farmer to combine hard work with wisdom and sound judgement. Together, the name, crest and motto preserve the Hall's historical connection to the farmers whose contribution helped make higher education at Legon possible.</p>",
+              "image_left": 1,
+              "image": "media:01eb684dd220a5128a47bfae9abe28bce789028adf1317c133f167bb3a79d5a4"
+            }
+          },
+          {
+            "type": "feature_split",
+            "fields": {
+              "heading": "A Growing and Changing Community",
+              "copy": "<p>For more than three decades, Akuafo operated as an all-male residential hall. An important transformation occurred in October 1991, when Akuafo became a mixed Hall of Residence, welcoming both male and female students into its community. As the University of Ghana expanded, Akuafo also evolved beyond simply providing accommodation. It became a community where students from different academic disciplines and backgrounds could live, learn, develop leadership skills, participate in sports and cultural activities, and form friendships that extended far beyond their years at the University.</p>",
+              "image_left": 0,
+              "image": "media:e6fb6658e2ea2dcb67ed5788e4109b755445dd489cf4610910228111c9e1bf5f"
+            }
+          },
+          {
+            "type": "feature_split",
+            "fields": {
+              "heading": "Generations of Farmers",
+              "copy": "<p>Over the decades, generations of students have passed through Akuafo Hall, proudly carrying the identity of “Farmers.” The Hall's Senior and Junior Common Rooms, management, staff, alumni and student leaders have each contributed to shaping its traditions and character. Akuafo alumni have gone on to contribute to academia, public service, business, industry and many other areas of society while maintaining their connection to the Hall. Through changing times, the sense of community, service and belonging associated with Akuafo has remained an important part of the experience of its residents.</p>",
+              "image_left": 1,
+              "image": "media:10d4cdc2ba7304298b9615b99d26842620a240a2aeeece6da301786bcfb0e2c4"
+            }
+          },
+          {
+            "type": "feature_split",
+            "fields": {
+              "heading": "Honouring the Past, Inspiring the Future",
+              "copy": "<p>More than seven decades after its establishment, Akuafo Hall remains one of the traditional residential halls of the University of Ghana, carrying forward a rich heritage while responding to the changing needs of new generations of students. In 2026, the Hall marked its 70th anniversary under the theme <em>“70 Years of Cultivating Excellence: Honouring Legacy, Inspiring Tomorrow.”</em> Today, Akuafo continues to build upon the foundations laid by its founders, farmers, students, staff and alumni. Guided by Laboremus et Sapiamus, each generation inherits the responsibility to work with purpose, act with wisdom and contribute to a stronger Akuafo for those who will come after them.</p><p>&nbsp;</p>",
+              "image_left": 0,
+              "image": "media:71165a6dfdb579c2fd210a8d2af8a743c617d17c1591a31ab25776efb95fd749"
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "/about/facilities": {
+      "type": "landing_page",
+      "title": "Facilities",
+      "path": "/about/facilities",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Facilities",
+              "intro": "",
+              "image": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9"
+            }
+          },
+          {
+            "type": "view_embed",
+            "fields": {
+              "display": "facilities_all",
+              "heading": "",
+              "link": null
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "/about/past-hall-masters": {
+      "type": "landing_page",
+      "title": "Past Hall Masters",
+      "path": "/about/past-hall-masters",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Past Hall Masters",
+              "intro": "",
+              "image": "media:e6fb6658e2ea2dcb67ed5788e4109b755445dd489cf4610910228111c9e1bf5f"
+            }
+          },
+          {
+            "type": "view_embed",
+            "fields": {
+              "display": "people_past",
+              "heading": "",
+              "link": null
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "/news": {
+      "type": "landing_page",
+      "title": "News",
+      "path": "/news",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "News",
+              "intro": "",
+              "image": null
+            }
+          },
+          {
+            "type": "view_embed",
+            "fields": {
+              "display": "news_all",
+              "heading": "",
+              "link": null
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "/events": {
+      "type": "landing_page",
+      "title": "Events",
+      "path": "/events",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Events",
+              "intro": "",
+              "image": null
+            }
+          },
+          {
+            "type": "view_embed",
+            "fields": {
+              "display": "events_all",
+              "heading": "",
+              "link": null
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "/newsletters": {
+      "type": "landing_page",
+      "title": "Akuafo Hall Newsletter",
+      "path": "/newsletters",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Akuafo Hall Newsletter",
+              "intro": "Find an edition below and download the newsletter document.",
+              "image": null
+            }
+          },
+          {
+            "type": "view_embed",
+            "fields": {
+              "display": "newsletters_all",
+              "heading": "",
+              "link": null
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "/announcements": {
+      "type": "landing_page",
+      "title": "Announcements",
+      "path": "/announcements",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Announcements",
+              "intro": "",
+              "image": null
+            }
+          },
+          {
+            "type": "view_embed",
+            "fields": {
+              "display": "announcements_all",
+              "heading": "",
+              "link": null
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "/management": {
+      "type": "landing_page",
+      "title": "Overview",
+      "path": "/management",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Overview",
+              "intro": "",
+              "image": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9"
+            }
+          },
+          {
+            "type": "message_spotlight",
+            "fields": {
+              "heading": "Welcome from the Hall Master",
+              "person": "node:63",
+              "group": "term:Akuafo Hall Management",
+              "link": null
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "/management/management": {
+      "type": "landing_page",
+      "title": "Management",
+      "path": "/management/management",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Leadership",
+              "intro": "",
+              "image": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9"
+            }
+          },
+          {
+            "type": "rich_text",
+            "fields": {
+              "heading": "Management",
+              "copy": "<p>The Management of Akuafo Hall is responsible for the overall administration, development and effective operation of the Hall. Under the leadership of the Hall Master, the Management team oversees student welfare and discipline, financial and administrative affairs, residential services, facilities, academic support and the general well-being of the Hall community. The team works to ensure that the Hall operates in accordance with the policies and regulations of the University of Ghana while maintaining the values, traditions and identity of Akuafo Hall.</p><p>Through its various offices and structures, including the Hall Master, Senior Hall Tutor, Deputy Hall Tutor, Bursar, Hall Librarian, Chapel Warden, Senior Common Room and other administrative units, Management promotes effective governance and collaboration within the Hall. It also works closely with students, staff, alumni, the University administration and other stakeholders to improve facilities, support student development and create a safe, inclusive and conducive environment for academic, personal and social growth.</p>",
+              "subheading": 0
+            }
+          },
+          {
+            "type": "view_embed",
+            "fields": {
+              "display": "people_management",
+              "heading": "Akuafo Hall Management",
+              "link": null
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "/management/hall-council": {
+      "type": "landing_page",
+      "title": "Hall Council",
+      "path": "/management/hall-council",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Leadership",
+              "intro": "",
+              "image": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9"
+            }
+          },
+          {
+            "type": "rich_text",
+            "fields": {
+              "heading": "Hall Council",
+              "copy": "<p>Providing governance, oversight and strategic direction for Akuafo Hall.</p><p>The Hall Council is responsible for the broad governance and strategic direction of Akuafo Hall. It considers policies affecting the Hall, supports responsible administration and helps ensure that the Hall operates in accordance with University regulations.</p><p>The Council reviews matters concerning development, finance, residential welfare, discipline and the preservation of the Hall’s identity. Its members bring together institutional experience and diverse perspectives to guide decisions in the long-term interest of the Hall community.</p>",
+              "subheading": 0
+            }
+          },
+          {
+            "type": "view_embed",
+            "fields": {
+              "display": "people_council",
+              "heading": "Hall Council Members",
+              "link": null
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "/management/offices": {
+      "type": "landing_page",
+      "title": "Offices",
+      "path": "/management/offices",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Leadership",
+              "intro": "",
+              "image": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9"
+            }
+          },
+          {
+            "type": "rich_text",
+            "fields": {
+              "heading": "Offices",
+              "copy": "<p>The Offices of Akuafo Hall form the administrative and operational backbone of the Hall, working together to provide effective leadership, student support and essential services to the Hall community. Each office performs a distinct role while contributing to the shared goal of maintaining a well-managed, supportive and vibrant residential environment.</p><p>From the strategic leadership provided by the Hall Master’s Office to the student-centred responsibilities of the Tutorial Office, the financial stewardship of the Bursar’s Office, and the coordination provided by the Administration, the Hall’s offices operate through collaboration and shared responsibility. This integrated structure ensures that matters relating to governance, student welfare, finance, residential life and daily administration are addressed effectively.</p><p>Beyond administrative functions, the offices serve as important points of engagement between students, staff, Hall Management and the wider University community. They provide guidance, respond to the needs of residents, facilitate communication and support the implementation of programmes and initiatives that enhance life within the Hall.</p><p>Together, the offices reflect Akuafo Hall’s commitment to service, accountability, efficiency and community. Through professional administration and a student-focused approach, they contribute to creating an environment in which members of the Hall can live, learn and thrive while supporting the continued growth and development of Akuafo Hall.</p>",
+              "subheading": 0
+            }
+          },
+          {
+            "type": "view_embed",
+            "fields": {
+              "display": "offices_all",
+              "heading": "",
+              "link": null
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "/management/organogram": {
+      "type": "landing_page",
+      "title": "Organogram",
+      "path": "/management/organogram",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Leadership",
+              "intro": "",
+              "image": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9"
+            }
+          },
+          {
+            "type": "rich_text",
+            "fields": {
+              "heading": "Organogram",
+              "copy": "<p>The leadership and reporting structure of Akuafo Hall.</p>",
+              "subheading": 0
+            }
+          },
+          {
+            "type": "figure",
+            "fields": {
+              "image": "media:9013eb6b59d325f65cf0551a4623c5f75c812d47e63c226dcc99fb819eb9e169"
+            }
+          },
+          {
+            "type": "rich_text",
+            "fields": {
+              "heading": "",
+              "copy": "<p>Akuafo Hall is organised as a hierarchy. Authority starts with the Governing Body and passes down through the Hall Council to the Master's Office. From there it divides into five units that run the Hall's day-to-day life. Each unit has its own head, supporting staff or members, and a clear reporting line. This keeps responsibilities well defined, so the academic, spiritual, financial, intellectual and student-leadership sides of the Hall can each be managed by the people responsible for them.</p>",
+              "subheading": 0
+            }
+          },
+          {
+            "type": "rich_text",
+            "fields": {
+              "heading": "Top-Level Authority",
+              "copy": "<p>The Governing Body is at the top of the structure. It is the highest authority in the Hall and sets the overall direction, policies and standards that everything below it must follow.</p><p>The Hall Council comes directly under the Governing Body. It acts as the link between the Governing Body and the people who manage the Hall, turning policy into decisions that can be carried out.</p><p>The Master's Office (the Master) sits below the Hall Council and is the centre of the Hall's administration. The Master is the head of the Hall and oversees all five units directly. Every unit in the chart reports through this office.</p>",
+              "subheading": 0
+            }
+          },
+          {
+            "type": "section_heading",
+            "fields": {
+              "heading": "The Five Units Under the Master"
+            }
+          },
+          {
+            "type": "rich_text",
+            "fields": {
+              "heading": "1. Senior Common Room (SCR)",
+              "copy": "<p>The Senior Common Room is the body for the Hall's senior members. It is led by the SCR President, who oversees two groups: the Fellows and the SCR Staff. Fellows are the senior members associated with the Hall. The SCR Staff support the running of the Senior Common Room.</p>",
+              "subheading": 1
+            }
+          },
+          {
+            "type": "rich_text",
+            "fields": {
+              "heading": "2. Chapel Facilities",
+              "copy": "<p>This unit looks after the Hall's spiritual and worship life. It is headed by the Chapel Warden, who is responsible for the chapel and its activities. The Chapel Steward works under the Warden and handles the daily upkeep and practical running of the chapel.</p>",
+              "subheading": 1
+            }
+          },
+          {
+            "type": "rich_text",
+            "fields": {
+              "heading": "3. Bursar's Office",
+              "copy": "<p>The Bursar's Office manages the Hall's finances and administration. It is led by the Bursar, who oversees two offices:</p><ul><li>The Accounts Office handles financial records and transactions.</li><li>The Admin. Assistants Office supports general administration. It also manages two groups of workers: the Artisans, who provide skilled maintenance and repair work, and the Cleaners, who keep the Hall clean and orderly.</li></ul><p>This makes the Bursar's Office the unit with the most layers of support staff, and it is responsible for the Hall's physical upkeep as well as its money.</p>",
+              "subheading": 1
+            }
+          },
+          {
+            "type": "rich_text",
+            "fields": {
+              "heading": "4. Tutorial Office",
+              "copy": "<p>The Tutorial Office covers the residential and student-welfare side of the Hall, and it has the largest and most detailed branch in the chart. It is headed by the Senior Tutor and Deputy Senior Tutor, who supervise three areas:</p><ul><li>The Tutorial Office, which handles residential affairs and support for students.</li><li>The Hall Assistants, who help with the Hall's daily operations.</li><li>The JCR (Junior Common Room), which is the organised body of the Hall's students.</li></ul><p>The JCR has its own internal structure. It is led by the Senate, headed by the JCR President, which oversees two bodies:</p><ul><li>The Traditional Council, which looks after the Hall's customs, traditions and heritage.</li><li>The JCR Executives, who manage student affairs and activities. They represent and serve the Junior Members, the students of the Hall, at the base of this branch.</li></ul>",
+              "subheading": 1
+            }
+          },
+          {
+            "type": "rich_text",
+            "fields": {
+              "heading": "5. Library",
+              "copy": "<p>The Library supports the academic work of the Hall's members. The Librarian heads it and manages its collections and services. The Library Assistants work under the Librarian and help users and keep the library running smoothly.</p><p>&nbsp;</p>",
+              "subheading": 1
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "/jcr": {
+      "type": "landing_page",
+      "title": "Junior Common Room",
+      "path": "/jcr",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Junior Common Room",
+              "intro": "",
+              "image": null
+            }
+          },
+          {
+            "type": "message_spotlight",
+            "fields": {
+              "heading": "Welcome from the JCR President",
+              "person": "node:99",
+              "group": "term:JCR Executives",
+              "link": null
+            }
+          },
+          {
+            "type": "view_embed",
+            "fields": {
+              "display": "people_jcr",
+              "heading": "JCR Executives",
+              "link": null
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "/student-support": {
+      "type": "landing_page",
+      "title": "Student Support",
+      "path": "/student-support",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Student Support",
+              "intro": "Support for welfare, academic progress, health and personal wellbeing.",
+              "image": null
+            }
+          },
+          {
+            "type": "rich_text",
+            "fields": {
+              "heading": "Support when you need it",
+              "copy": "<p>Residents can contact the Senior Tutor, Hall administration, student leadership and relevant University services for confidential guidance and practical support.</p>",
+              "subheading": 0
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "/residential-information": {
+      "type": "landing_page",
+      "title": "Residential Information",
+      "path": "/residential-information",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Residential Information",
+              "intro": "Practical guidance for residents before arrival and throughout the academic year.",
+              "image": null
+            }
+          },
+          {
+            "type": "rich_text",
+            "fields": {
+              "heading": "Preparing for residence",
+              "copy": "<p>Use this page for check-in procedures, room information, permitted items, vacation arrangements and other residential guidance.</p>",
+              "subheading": 0
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "/forms-downloads": {
+      "type": "landing_page",
+      "title": "Forms & Downloads",
+      "path": "/forms-downloads",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Forms & Downloads",
+              "intro": "Access residential forms, notices and useful Hall documents.",
+              "image": null
+            }
+          },
+          {
+            "type": "rich_text",
+            "fields": {
+              "heading": "Documents",
+              "copy": "<p>Add links to current application forms, handbooks, residential documents and official notices here.</p>",
+              "subheading": 0
+            }
+          },
+          {
+            "type": "view_embed",
+            "fields": {
+              "display": "downloads_all",
+              "heading": "",
+              "link": null
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "/hall-rules": {
+      "type": "landing_page",
+      "title": "Hall Rules",
+      "path": "/hall-rules",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Hall Rules",
+              "intro": "Essential standards that support a safe, respectful and disciplined residential community.",
+              "image": null
+            }
+          },
+          {
+            "type": "rich_text",
+            "fields": {
+              "heading": "Living responsibly",
+              "copy": "<p>Residents are expected to respect fellow students, Hall property, University regulations and all safety requirements. Update this page with the approved Hall rules and disciplinary procedures.</p>",
+              "subheading": 0
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "/faqs": {
+      "type": "landing_page",
+      "title": "Frequently Asked Questions",
+      "path": "/faqs",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Frequently Asked Questions",
+              "intro": "Quick answers to common questions about living and participating in Akuafo Hall.",
+              "image": null
+            }
+          },
+          {
+            "type": "view_embed",
+            "fields": {
+              "display": "faqs_all",
+              "heading": "Common questions",
+              "link": null
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "/privacy": {
+      "type": "landing_page",
+      "title": "Privacy",
+      "path": "/privacy",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Privacy",
+              "intro": "How Akuafo Hall handles information submitted through this website.",
+              "image": null
+            }
+          },
+          {
+            "type": "rich_text",
+            "fields": {
+              "heading": "Privacy notice",
+              "copy": "<p>This website should collect only information necessary to respond to enquiries and deliver Hall services. Replace this starter text with the approved University privacy notice.</p>",
+              "subheading": 0
+            }
+          }
+        ],
+        "needs_review": 1
+      }
+    },
+    "/accessibility": {
+      "type": "landing_page",
+      "title": "Accessibility",
+      "path": "/accessibility",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Accessibility",
+              "intro": "Our commitment to an inclusive website and residential community.",
+              "image": null
+            }
+          },
+          {
+            "type": "rich_text",
+            "fields": {
+              "heading": "Accessibility commitment",
+              "copy": "<p>Akuafo Hall aims to make its digital information usable by everyone. Contact the Hall if you encounter an accessibility barrier or require information in another format.</p>",
+              "subheading": 0
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "/contact": {
+      "type": "landing_page",
+      "title": "Contact Akuafo Hall",
+      "path": "/contact",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "Contact Akuafo Hall",
+              "intro": "",
+              "image": null
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "/news-events": {
+      "type": "landing_page",
+      "title": "News & Events",
+      "path": "/news-events",
+      "fields": {
+        "sections": [
+          {
+            "type": "page_hero",
+            "fields": {
+              "heading": "News & Events",
+              "intro": "",
+              "image": null
+            }
+          },
+          {
+            "type": "view_embed",
+            "fields": {
+              "display": "news_combined",
+              "heading": "Latest News",
+              "link": {
+                "uri": "internal:/news",
+                "title": "View all news"
+              }
+            }
+          },
+          {
+            "type": "view_embed",
+            "fields": {
+              "display": "events_combined",
+              "heading": "Events",
+              "link": {
+                "uri": "internal:/events",
+                "title": "View all events"
+              }
+            }
+          },
+          {
+            "type": "view_embed",
+            "fields": {
+              "display": "announcements_combined",
+              "heading": "Announcements",
+              "link": {
+                "uri": "internal:/announcements",
+                "title": "View all announcements"
+              }
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    },
+    "/page-not-found": {
+      "type": "landing_page",
+      "title": "Page not found",
+      "path": "/page-not-found",
+      "fields": {
+        "sections": [
+          {
+            "type": "cta_banner",
+            "fields": {
+              "heading": "Page not found",
+              "copy": "The page may have moved. Use the navigation above or return to the homepage.",
+              "link": {
+                "uri": "internal:<front>",
+                "title": "Return home"
+              }
+            }
+          }
+        ],
+        "needs_review": 0
+      }
+    }
+  },
+  "aliases": {
+    "/facilities": "/about/facilities",
+    "/student-life": "/jcr"
+  }
+}
