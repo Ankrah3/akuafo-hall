@@ -1,8 +1,8 @@
 # Akuafo Hall content model
 
-Phase 0 proposal for review · [Section inventory and source key](SECTION-INVENTORY.md)
+[Original section inventory](SECTION-INVENTORY.md) · [Current page and block checklist](REVIEW-CHECKLIST.md)
 
-The mirror determines the initial content and order. The tables below describe future Drupal structures. No installation, import or configuration changes are part of this audit.
+The mirror supplies the initial content and reading order. The approved review changes replace the original section paragraphs with reusable library blocks. Core Block layout handles global placements. Layout Builder is disabled. Administrators place blocks by path and region. Editors use contextual pencils on reusable blocks and nodes.
 
 ## Leadership and institutional history
 
@@ -20,7 +20,7 @@ Fields are logical names. `?` means optional, `[]` means multiple in editorial o
 
 | Type | Fields beyond common metadata | Purpose and displays |
 |---|---|---|
-| `landing_page` | Summary?, sections[] (revision references to allowed paragraphs) | No body field. Compose home, About, story, leadership sections, JCR, resources, archive introductions and generic pages. |
+| `homepage_slide` | Title for administration, photo, optional heading, formatted copy, link and integer weight | The three hero images appear in weight order through hall_slides.block_1. |
 | `person` | Title = display name or supplied role placeholder, portrait?, short bio?, bio? (formatted), appointments[] | Full linked profile, static card, linked card and welcome. Bio can be empty. |
 | `office` | Title = office name, card image?, banner?, summary, responsibilities (formatted), weight (integer) | Directory card and detail with Officers View. |
 | `facility` | Title, image, summary?, body? (formatted), facility type? (term), weight | Grid and detail. Use a short body as the summary fallback. Only Library and IT Lab have copy. |
@@ -31,14 +31,20 @@ Fields are logical names. `?` means optional, `[]` means multiple in editorial o
 | `faq` | Title = question, answer (formatted), category? (term), weight | Two question and answer pairs displayed expanded. |
 | `download` | Title, document, description?, category? (term), updated date?, weight | Future resource rows. No form records in this mirror. |
 
-Keep article prose, biographies and office responsibilities in their dedicated fields. Use paragraph sections for independently arranged landing content. Lists of records always come from Views.
+Keep article prose, biographies and office responsibilities in their dedicated fields. Use Block layout placements with request path visibility. Lists of records always come from Views.
 
-## Paragraphs
+## Repeating children
+
+| Paragraph | Fields | Use |
+|---|---|---|
+| `appointment` | Group → person_group, role, office? → office, weight, display name override?, portrait override?, start year?, end year?, printed tenure?, welcome message? (formatted), profile link enabled, source key | Person child only. Group and office identify the roster. Overrides preserve context. |
+
+## Page blocks
+
+All page blocks have an editor-facing description, an importer key and a review flag. Block layout stores each plugin UUID, theme, region, weight and path visibility. Changing a shared block affects all its placements. Drupal renders each placement with access checks, cache metadata and contextual links. The Leadership banner is shared by the four leadership subpages. A single Hall Master spotlight serves home and Management.
 
 | Type | Fields | Use |
 |---|---|---|
-| `hero_slider` | Slides[] → hero_slide, interval in milliseconds | Home image sequence, 7000 ms. |
-| `hero_slide` | Image, heading?, text?, link? | Child only. The three source slides are unlinked images. |
 | `page_hero` | Heading override?, intro?, banner image?, link? | Default to page title. Text-only variant for archives and resources. |
 | `cta_banner` | Heading, text, link | Home introduction and 404 recovery. |
 | `feature_split` | Heading, formatted text, image, image side, badge?, link? | About profile and logo, five story chapters, home story with 1955 badge. No forced year on undated chapters. |
@@ -46,9 +52,7 @@ Keep article prose, biographies and office responsibilities in their dedicated f
 | `section_heading` | Heading, intro?, link? | Standalone group labels such as the five units. |
 | `rich_text` | Heading?, heading level within section, formatted text | One topic per instance, including nested organogram lists and resource guidance. |
 | `figure` | Image, caption?, long description? | Organogram with adjacent explanatory text. |
-| `appointment` | Group → person_group, role, office? → office, weight, display name override?, portrait override?, start year?, end year?, printed tenure?, welcome message? (formatted), profile link enabled, source key | Person child only. Group and office identify the roster. Overrides preserve context. |
 | `message_spotlight` | Heading, person reference, group selector, link? | Resolve one matching welcome appointment. Home links to Leadership, which displays the same message. JCR uses its president. |
-| `view_embed` | Approved View and display, heading?, intro?, archive link?, category argument?, interval in milliseconds? | Live lists with editable surround. Homepage notices rotate every 7000 ms. Restrict to known block displays. |
 
 Use About navigation before the banner and Leadership navigation after it through menu block placement. Office and current management detail pages have back links instead. Historical profiles retain About navigation. Reuse the same heading and card rendering for matching displays. No separate timeline, statistics, manual card lists or FAQ accordion is needed for the observed layouts.
 
@@ -59,6 +63,7 @@ Use About navigation before the banner and Leadership navigation after it throug
 | Core site branding | Site name, logo, home destination | Header and linked footer identity. |
 | `brand_tagline` | Community statement, motto, copyright owner | Footer identity and closing line from one record. Supply current year at render. |
 | `contact_info` | Multiline address, email, phone, map link?, review flag | One instance shared by footer and Contact. Student Support currently has prose only. |
+| `social_links` | Footer heading and the shared Social menu | One block placed in the header and footer. |
 | `enquiry` | Heading, instructions, button label, reference to contact_info | Contact only. Form inputs are required name (120), email, subject (180) and message (10000). Compose a mailto draft in the visitor’s client. No stored submissions or server mail. |
 
 Every menu stores link label, destination, weight, enabled state and optional parent. Use menu block titles for column headings and accessible labels for icons. A single social menu serves both placements because order and destinations match.
@@ -85,11 +90,26 @@ Use `faq_category` for **Common questions**. Reserve `news_category`, `event_typ
 | `image` | Name, local image file, descriptive alt, optional credit and focal point, source key, review flag. Reuse identical files including the crest and avatar. Supply contextual alt for shared placeholders. |
 | `document` | Name, local file, description?, source key, review flag. Newsletter requires PDF. Allow office formats for future downloads. |
 
-Plan responsive hero sizes, card, thumbnail, portrait and gallery derivatives. Keep diagrams uncropped with a readable full-size option. Keep source paths for deduplication and copy assets only during a later authorized phase.
+Use responsive hero sizes, card, thumbnail, portrait and gallery derivatives. Keep diagrams uncropped with a readable full-size option. Keep source paths for deduplication and copy assets during import.
+
+## Stable Hall regions
+
+| Region | Contents |
+|---|---|
+| `university`, `networks`, `header`, `action` | University menu, shared Social links, main navigation and newsletter CTA |
+| `highlighted`, `section_nav` | Messages and tabs, About or Leadership menu |
+| `hero`, `welcome`, `news`, `master` | Slides View, introduction CTA, News heading and View, shared Hall Master spotlight |
+| `announcements`, `events`, `newsletters`, `facilities`, `story` | Pinned notices, events, newsletters, facilities and illustrated story. Heading blocks carry archive links. |
+| `banner`, `content`, `sidebar`, `related` | Inner banner, page blocks and system main content, optional sidebar, staff or related View and return link |
+| `footer`, `explore`, `resources`, `connect`, `closing`, `copyright` | Identity and address, menu columns, social menu, motto and copyright |
+
+The checkout contained no GRASAG config export. The [public GRASAG homepage](https://grasag.ug.edu.gh/) exposes named hero, content, navigation and footer regions and standard Views display identifiers. Hall preserves existing field names, Media references, the theme prefix and header/footer region IDs.
 
 ## Views and route ownership
 
-Use published, accessible records only. A landing page owns each curated URL and embeds the indicated block, including archive displays named `all`. This keeps banners, menus, resource instructions and introductions editable without competing page routes. Detail pages attach related blocks. Share card view modes across displays. Default to source order with a stable source key as tie-breaker. Hide empty blocks.
+Each View has the `hall_` prefix. The names below describe the underlying list variants. The five homepage lists use `block_1` and their archives use `page_1`. Slides use `hall_slides.block_1` and `page_1` at /homepage-slides. People uses `block_1` for JCR and `page_1`, `page_2`, `page_3` for Management, Council and past Masters. Offices, FAQs and downloads use `page_1`. Related, combined and staff blocks retain descriptive IDs.
+
+The Main content block renders each Views page or detail node. The other pages use named routes in hall_layout.routing.yml with an empty controller. Former landing nodes and section blocks are unpublished. Historical field definitions remain for revision preservation. Clean imports create no legacy content. Only Person appointments are active paragraphs.
 
 | View | Displays, fields and selection |
 |---|---|
@@ -105,12 +125,12 @@ Use published, accessible records only. A landing page owns each curated URL and
 
 Related displays exclude the current entity and return up to three same-type cards. The generic router also supports More Events and More Newsletters when a second item exists. Use equivalent related displays then. Combined displays show linked cards with up to 160 characters of summary. Related excerpts use up to 120 characters.
 
-## URL and import decisions for later phases
+## URL and import decisions
 
 - Preserve the paths in the inventory explicitly. Use Pathauto patterns /news/[slug], /events/[slug], /announcements/[slug], /facilities/[slug] and /newsletters/[slug] for new records. Retain source slugs where title generation differs, especially /events/christmas-around-fountain.
 - Preserve the numeric suffixes under /management, /management/offices and /about/past-hall-masters using source IDs. Use /about/facilities and /jcr as primary destinations with /facilities and /student-life as alternate paths. Keep bundle-only routes out of menus unless already linked.
 - Give the bulletin /newsletters/academic-and-student-life-bulletin. Reserve legacy numeric node paths before allocating content IDs. Map the numeric variants in the inventory to their intended entities and check collisions with Drupal’s own /node/{nid} routes before import. Never redirect an unrelated existing node.
-- Key records by source type and ID, or stable route and section key for inline material. Maintain a crosswalk for shared people. Import offices before dependent appointments and people before spotlights. Reuse existing assets and paragraph identities on subsequent runs.
+- Key records by source type and ID, or stable route and section key for inline material. Maintain a crosswalk for shared people. Import offices before dependent appointments and people before spotlights. Reuse existing assets, library block IDs and repeating child identities on subsequent runs.
 
 ## Review before publication
 

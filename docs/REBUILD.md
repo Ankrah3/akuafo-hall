@@ -14,13 +14,14 @@ ddev drush config:status
 
 Drupal reads `../config/sync` relative to web. The export is profile-free and uses DDEV's MySQL driver. Site installation imports all structure. The numbered setup scripts are retained as implementation history. Do not rerun them during a normal installation.
 
-The importer reads `docs/import-data/` and copies files from `docs/reference-site/akuafo-hall.vercel.app/`. It seeds terms, copies and deduplicates files by SHA-256, reserves legacy numeric details, builds office and people relationships, and resolves page sections, aliases, shared blocks and menus. The home alias is /home and public front path is /. Source IDs, hashes, paths and UUIDs match existing records. Reimporting resets mapped values. Back up editorial changes before a refresh.
+The importer reads `docs/import-data/` and copies files from `docs/reference-site/akuafo-hall.vercel.app/`. It seeds terms, copies and deduplicates files by SHA-256, reserves legacy numeric details, builds office and people relationships, and resolves placed block UUIDs, slide nodes, aliases, shared blocks and menus. The home alias is /home and public front path is /. Source IDs, hashes, paths and UUIDs match existing records. Reimporting resets mapped values. Back up editorial changes before a refresh.
 
 To regenerate the content and review manifest from this specific mirror format, run `python3 scripts/extract.py` at the project root. Footer and navigation values are recorded separately in footer.json and menus.json. Run `python3 scripts/checklist.py` to refresh the review table.
 
 ## Checks
 
 ```sh
+ddev drush php:script ../scripts/check-blocks.php
 ddev drush php:script ../scripts/check-views.php
 ddev drush php:script ../scripts/editor-check.php
 ddev exec node /var/www/html/scripts/crawl.mjs

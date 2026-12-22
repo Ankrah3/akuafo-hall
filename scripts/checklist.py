@@ -9,14 +9,20 @@ saved = {"/" + str(f.relative_to(mirror).with_suffix("")) for f in mirror.rglob(
 saved.remove("/index")
 saved.add("/")
 rows = {}
-for key, node in data["items"].items():
+for key, node in (data["items"] | data["pages"]).items():
     path = node["path"]
     if not path:
         continue
     kind, values = node["type"], node["fields"]
-    sections = values.get("sections", [])
-    paragraphs = [x["type"] for x in sections]
-    views = [x["fields"]["display"] for x in sections if x["type"] == "view_embed"]
+    sections = node.get("blocks", [])
+    placements = [x["region"]+" → "+x["placement"]+" ("+x["type"]+")" for x in sections]
+    paragraphs = []
+    views = [x['key'] for x in sections if x['type']=='view']
+    if 'view' in node:
+        views.append(node['view'])
+        placements.append("content → hall_main")
+    if path == '/home':
+        kind = 'block route + homepage_slide'
     compare = [x["fields"]["heading"] for x in sections if x["fields"].get("heading")]
     if kind == "person":
         paragraphs = ["appointment"]
@@ -25,9 +31,12 @@ for key, node in data["items"].items():
     elif kind == "office":
         staff = [p["title"] for p in data["items"].values() for a in p["fields"].get("appointments", []) if a["fields"].get("office") == "node:" + key]
         compare = ["banner, remit and officer links", *staff]
-        views.append("people_staff")
-    elif kind != "landing_page":
-        views.append(dict(news="news", facility="facilities", newsletter="newsletters", event="events", announcement="announcements")[kind]+"_related")
+        views.append("hall_people-staff")
+        placements.append("related → hall_officers")
+    elif not sections:
+        views.append("hall_"+dict(news="news", facility="facilities", newsletter="newsletters", event="events", announcement="announcements")[kind]+"-related")
+        group = views[-1][5:-8]
+        placements.append(f"related → hall_more_{group}, hall_return_{group}")
         compare = [dict(news="lead photo, story paragraphs and other article",
                         facility="photo, available description and three related cards",
                         event="10 December 2026, Quadrangle, lead image and copy",
@@ -56,9 +65,7 @@ for key, node in data["items"].items():
     compare.append(notes.get(path,"check body, spacing and return links"))
     if path == "/management/offices/68":
         compare.append("retain conflicting bursary description")
-    if "hero_slider" in paragraphs:
-        paragraphs.insert(1, "hero_slide")
-    row = (kind, ", ".join(dict.fromkeys(paragraphs)) or "—", ", ".join(views) or "—", node["title"]+" · "+" · ".join(dict.fromkeys(compare)))
+    row = (kind, "<br>".join(placements) or "content → hall_main", ", ".join(dict.fromkeys(paragraphs)) or "—", ", ".join(views) or "—", node["title"]+" · "+" · ".join(dict.fromkeys(compare)))
     if path != "/page-not-found":
         actual = "/" if path == "/home" else path
         if kind != "newsletter":
@@ -70,13 +77,13 @@ for alias, primary in data["aliases"].items():
 assert not saved - rows.keys()
 lines = ["# Akuafo Hall review checklist", "",
     "Compare each local mirror page with Drupal at 360, 768 and 1280 pixels. Check the crest, main and section menus, mobile toggle, social icons, footer columns, focus order and image cropping throughout. Boxes are for owner sign-off. Automated checks do not mark them complete.", "",
-    "View names omit the hall_ prefix and use the last underscore to separate the display. A related display stays hidden with no other items. The newsletter also retains its numeric route. The homepage event has passed. Review outstanding copy and media in [NEEDS-REVIEW.md](NEEDS-REVIEW.md)."]
+    "Use the pencil on each placed block for text or links and the card pencil for individual entries. Use Manage listed content for list records. Administrators can find placements under Structure → Block layout and edit display settings in Views. Node pages use content → hall_main. Shared header and footer placements are in the [region map](CONTENT-MODEL.md#stable-hall-regions). A related display stays hidden with no other items. The newsletter also retains its numeric route. The homepage event has passed. Review outstanding copy and media in [NEEDS-REVIEW.md](NEEDS-REVIEW.md)."]
 for title, paths in [("Saved pages",saved), ("Additional router paths and numeric variants",rows.keys()-saved)]:
-    lines += ["","## "+title, "", "| Reviewed | Reference URL | Drupal URL | Node type | Paragraphs | Views | What to compare |","|---|---|---|---|---|---|---|"]
+    lines += ["","## "+title, "", "| Reviewed | Reference URL | Drupal URL | Route or node | Region → placement | Paragraphs | Views | What to compare |","|---|---|---|---|---|---|---|---|"]
     for path in sorted(paths):
         target, row = rows[path]
         lines.append("| ☐ | ["+path+"](https://akuafo-hall.vercel.app"+path+") | ["+target+"]("+base+target+") | "+" | ".join(row)+" |")
-lines += ["", "Also open an unknown URL. Confirm HTTP 404, the shared header and footer and the working Return home link from the CTA on /page-not-found."]
+lines += ["", "Also open an unknown URL. Confirm HTTP 404, the shared header and footer and the working Return home link from the CTA in content → hall_page_not_found_01 on /page-not-found."]
 Path("docs/REVIEW-CHECKLIST.md").write_text("\n".join(lines)+"\n")
 print(len(rows),"review rows")
 

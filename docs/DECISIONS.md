@@ -125,3 +125,7 @@ Use path-scoped related region placements with current-node filters. Block title
 ### Regions 6: retire section widgets and remove paragraph and listing render shortcuts
 
 Keep pre-migration nodes and blocks unpublished, with former fields hidden to preserve revision data. Public pages render only through theme regions and main content. Only appointment paragraphs participate in current content. Existing source field names remain stable.
+
+### Regions 7: handoff and verification
+
+The checklist now reads the route and placement manifest directly. Each entry names the region and placement ID, the route owner or node type and the relevant Views display. The SQLite test copy used the SQLite driver instead of MySQL. The project export retains the DDEV MySQL configuration. Rebuild tests must use an isolated database.

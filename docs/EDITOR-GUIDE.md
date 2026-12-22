@@ -24,12 +24,20 @@ Search Content for the name before creating a Person. Enter the portrait and bio
 - Choose **Officers** and select the office to put a staff member on that office page.
 - Choose **Past Hall Masters** and enter the printed tenure plus numeric start and end years. Preserve single-year terms.
 - Use **Hall Council Members** for Council cards. A Council role can coexist with a management appointment.
-- Put a welcome message on the relevant management or JCR appointment. The JCR grid omits the person with a welcome. On a change of officeholder update the relevant spotlight references, including both home and Leadership for the Hall Master.
+- Put a welcome message on the relevant management or JCR appointment. The JCR grid omits the person with a welcome. On a change of officeholder update the relevant spotlight references, once for the shared Hall Master spotlight.
 
-## Landing pages
+## Edit a page in place
 
-Open the page and choose **Edit**. For new pages choose **Landing page**. Add sections in reading order from the Sections dropdown. A Page hero uses the page title unless overridden. Use Rich text for one topic, Feature split for text and an image, Figure for a diagram, Message spotlight for a person and View embed for a list. Select the required display and add a heading and archive link when applicable. Hero sliders contain ordered Hero slides. Intervals are milliseconds.
+1. Open a public page while signed in. Hover over the section or turn on **Edit** in the toolbar. Use the pencil on a block for text and links, or the pencil on a card to edit the underlying record.
+2. For a heading or **View all** link, edit the **Section heading** block. Change the heading, link text and destination. Both News links on home share one field. For a detail-page return link, edit the block below the related list.
+3. Use **Manage listed content** on a View to find records. Administrators also have **Edit view** for filters, ordering and limits.
+4. Use **Content → Add content → Homepage slide** for a new hero image. Set the administrative title, photo and weight. Heading, text and link are optional. Lower weights display first. Unpublish a slide to remove it from rotation.
+5. Use **Content → Blocks** to find a library block by description. The Hall Master spotlight, Leadership banner, address and social links appear in several places. Check the [placement checklist](REVIEW-CHECKLIST.md) before changing shared material.
 
-Drag sections or use row weights to reorder them. Preview desktop and mobile, check each link, add a revision note and save. Preserve existing URL aliases. The main and footer links are managed through **Structure → Menus** and shared contact and brand blocks through the block library by an authorized site manager. Contact opens a draft in the visitor’s email app.
+## Page structure for site managers
 
-The mirror importer restores source values on matched records. Run it only when you intend to refresh imported content.
+Open **Structure → Block layout → Hall** to move a block or place an existing library block or Views block. Select the [region](CONTENT-MODEL.md#stable-hall-regions), set **Visibility → Pages** to the exact paths, adjust weight and save. Use `<front>` and `/home` for homepage sections. Check another page to catch accidental global placement. Preserve Main content on Views pages and node details. Edit a related list title through Configure block. A new URL needs a Views page display or explicit route.
+
+Use **Structure → Menus** for navigation and social destinations. Social links supplies the footer heading. Contact opens an email draft in the visitor’s mail client. Former landing pages are unpublished archive copies. Do not publish them to change public sections.
+
+The importer restores source values for matched records. Back up editorial changes before refreshing.

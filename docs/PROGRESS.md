@@ -160,3 +160,11 @@ Staff cards matched each office. Enabled the Views hide-empty option after detec
 ## Regions 6: retire section widgets and remove paragraph and listing render shortcuts
 
 Removed active landing editing and paragraph section rendering. Replaced the duplicate News CTA with the heading block link. Next, final import and browser verification.
+
+## Regions 7: handoff and verification
+
+The content model, editor guide, rebuild instructions and 82-row checklist reflect the region-based build. Checked all 79 page placements against exported configuration. The live checks covered 25 routes, 65 distinct page blocks, 46 Views displays, six editor drafts and 140 successful HTTP requests including 55 assets. All 61 mirror comparisons passed with the recorded homepage exceptions for the elapsed event and extra pause control. Browser tests passed at 360, 768 and 1280 pixels, including the menu, carousels and 404. Both roles showed the toolbar and pencils on home and News.
+
+Regions 6 was the last successful configuration export. After the session changed, Docker was unavailable at /var/run/docker.sock. DDEV start, export and config status could not run. No Drupal code or configuration changed in this documentation checkpoint. The isolated SQLite database in .qa/blocks-install/second.sqlite contained all 853 exported configuration names and zero imported nodes at interruption.
+
+Next, restore access to the existing DDEV runtime. Verify the isolated database target before running the importer twice there, compare entity counts and check-blocks.php signatures, and verify config status. On the populated site, run Drush status, review the last 50 watchdog entries, export config and confirm clean config status. Do not reinstall the populated site.
