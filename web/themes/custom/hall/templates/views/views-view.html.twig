@@ -41,7 +41,12 @@
 %}
 <div{{ attributes.addClass(classes) }}>
   {{ title_prefix }}
-  {% if title %}
+  {% if section_title or section_link %}
+    <div class="section-heading">
+      {% if section_title %}<div><h2>{{ section_title }}</h2></div>{% endif %}
+      {{ section_link }}
+    </div>
+  {% elseif title %}
     {{ title }}
   {% endif %}
   {{ title_suffix }}

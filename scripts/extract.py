@@ -300,6 +300,9 @@ for path in list(items):
         def place(spec):
             name = re.sub('[^a-z0-9]+','_',path.strip('/'))
             spec.update(region=region, placement=f"hall_{name}_{len(page_data['blocks'])+1:02d}")
+            # Retain the old library entry and stable placement IDs for existing sites.
+            if spec['key'] == '/home/newsletters_latest/heading':
+                spec['disabled'] = True
             page_data['blocks'].append(spec)
         if block['type'] == 'listing':
             display = fields['display']

@@ -201,3 +201,7 @@ Keep View all newsletters on the homepage and disable the archive return block o
 ### Academic and Student Life Bulletin cover
 
 Store the supplied courtyard photograph in docs/assets-raw and reference it through the newsletter Photo field. Use the same Media item on the homepage, archive and issue page. Preserve the full square image on the card. The extractor and importer include the supplied file without changing the reference mirror.
+
+### Newsletter heading and archive link
+
+Use the native Title and More link settings of hall_newsletters block_1. Target the page_1 display and keep the link visible even with fewer than three issues. Disable hall_home_09 and preserve its library record and the other placement IDs. The archive retains its independent title.

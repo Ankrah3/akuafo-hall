@@ -148,6 +148,7 @@ display:
     display_plugin: block
     position: 4
     display_options:
+      title: 'Latest Newsletters'
       fields:
         field_photo:
           id: field_photo
@@ -296,7 +297,13 @@ display:
       query:
         type: views_query
       defaults:
+        title: false
         pager: false
+        use_more: false
+        use_more_always: false
+        use_more_text: false
+        link_display: false
+        link_url: false
         style: false
         row: false
         fields: false
@@ -304,6 +311,11 @@ display:
         arguments: false
         filters: false
         filter_groups: false
+      use_more: true
+      use_more_always: true
+      use_more_text: 'View all newsletters'
+      link_display: page_1
+      link_url: ''
       display_extenders: {  }
       block_hide_empty: true
     cache_metadata:

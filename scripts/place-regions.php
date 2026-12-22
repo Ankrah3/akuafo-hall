@@ -14,6 +14,13 @@ foreach ($data['pages'] as $path => $page) {
     $paths[] = '<front>';
   }
   foreach ($page['blocks'] as $i => $spec) {
+    if (!empty($spec['disabled'])) {
+      $old = Block::load($spec['placement']);
+      if ($old?->status()) {
+        $old->disable()->save();
+      }
+      continue;
+    }
     $plugin = $spec['type'] === 'view' ? 'views_block:' . $spec['key'] : 'block_content:' . $spec['uuid'];
     placeHallRegion($spec['placement'], $spec['region'], $plugin, $i - 30, $paths, $spec['fields']['heading'] ?? '');
   }

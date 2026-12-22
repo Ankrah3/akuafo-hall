@@ -1802,7 +1802,8 @@
           "key": "/home/newsletters_latest/heading",
           "uuid": "1d90ccba-b518-51a3-a117-7182017d1bce",
           "region": "newsletters",
-          "placement": "hall_home_09"
+          "placement": "hall_home_09",
+          "disabled": true
         },
         {
           "type": "view",

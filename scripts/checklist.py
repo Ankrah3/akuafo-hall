@@ -14,8 +14,10 @@ for key, node in (data["items"] | data["pages"]).items():
     if not path:
         continue
     kind, values = node["type"], node["fields"]
-    sections = node.get("blocks", [])
+    sections = [x for x in node.get("blocks", []) if not x.get("disabled")]
     placements = [x["region"]+" → "+x["placement"]+" ("+x["type"]+")" for x in sections]
+    if path == '/home':
+        placements = [entry.replace('hall_home_10 (view)', 'hall_home_10 (view with title and More link)') for entry in placements]
     paragraphs = []
     views = [x['key'] for x in sections if x['type']=='view']
     if 'view' in node:
@@ -23,7 +25,8 @@ for key, node in (data["items"] | data["pages"]).items():
         placements.append("content → hall_main")
     if path == '/home':
         kind = 'block route + homepage_slide'
-    compare = [x["fields"]["heading"] for x in sections if x["fields"].get("heading")]
+    # Keep original heading text for comparison even when the View now owns it.
+    compare = [x["fields"]["heading"] for x in node.get("blocks", []) if x["fields"].get("heading")]
     if kind == "person":
         paragraphs = ["appointment"]
         a = values["appointments"][0]["fields"]

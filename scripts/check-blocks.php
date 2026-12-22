@@ -17,6 +17,12 @@ foreach ($data['pages'] as $path => $page) {
   }
   foreach ($page['blocks'] as $spec) {
     $block = Block::load($spec['placement']);
+    if (!empty($spec['disabled'])) {
+      if ($block?->status()) {
+        throw new RuntimeException("Unexpected active placement " . $spec['placement']);
+      }
+      continue;
+    }
     $plugin = $spec['type'] === 'view' ? 'views_block:' . $spec['key'] : 'block_content:' . $spec['uuid'];
     if (!$block || !$block->status() || $block->getRegion() !== $spec['region']
       || $block->getPluginId() !== $plugin || !Drupal::service('plugin.manager.block')->hasDefinition($plugin)

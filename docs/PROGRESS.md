@@ -240,3 +240,7 @@ Verified the larger green Read newsletter label, larger Download newsletter butt
 ## Newsletter courtyard cover
 
 Added the supplied JPEG to the workspace and linked Media 37 to the Academic and Student Life Bulletin. Verified the file matches the original, the extractor reproduces the cover reference, the homepage and archive comparisons pass, and the card, detail photo and PDF work at 360 and 1280 px. Configuration export and status passed. Ready for review.
+
+## Newsletter heading inside the View
+
+Moved the heading and archive link to the homepage newsletter View. Confirmed a single heading and link inside the View at 360, 768 and 1280 px. Clicking the link opens the archive with its PDF download. The homepage comparison, 25 route checks, cache rebuild, configuration export and status passed. Ready for review.

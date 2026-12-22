@@ -34,6 +34,22 @@ foreach (['hall_news', 'hall_events', 'hall_newsletters'] as $id) {
   ])];
   if ($id === 'hall_newsletters') {
     $fields['field_series'] = hallCardField('field_series', 'string');
+    $heading = [
+      'title' => 'Latest Newsletters',
+      'use_more' => TRUE,
+      'use_more_always' => TRUE,
+      'use_more_text' => 'View all newsletters',
+      'link_display' => 'page_1',
+      'link_url' => '',
+    ];
+    foreach ($heading as $option => $value) {
+      $options['defaults'][$option] = FALSE;
+      $options[$option] ??= $value;
+    }
+    $old = Drupal\block\Entity\Block::load('hall_home_09');
+    if ($old?->status()) {
+      $old->disable()->save();
+    }
   }
   $date = match ($id) {
     'hall_news' => 'field_published',
