@@ -104,3 +104,7 @@ Verified the shared welcome. Next, JCR.
 ## Review B7: migrate JCR to reusable blocks
 
 Verified the president and executives. Next, Facilities.
+
+## Review B8: migrate Facilities to reusable blocks
+
+Verified the facility grid. Next, Hall Rules.

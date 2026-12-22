@@ -69,3 +69,7 @@ Reuse the homepage Hall Master block and suppress the self-link on Management.
 ### Review B7: migrate JCR to reusable blocks
 
 Use the same spotlight type for the JCR president and the people View for executives.
+
+### Review B8: migrate Facilities to reusable blocks
+
+The two facility paths share the same node and full grid display.
