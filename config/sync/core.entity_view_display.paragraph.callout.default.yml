@@ -7,26 +7,33 @@ dependencies:
     - field.field.paragraph.callout.field_copy
     - field.field.paragraph.callout.field_heading
     - paragraphs.paragraphs_type.callout
+  module:
+    - text
 id: paragraph.callout.default
 targetEntityType: paragraph
 bundle: callout
 mode: default
 content:
   field_badge:
+    type: string
     label: hidden
-    settings: {  }
+    settings:
+      link_to_entity: false
     third_party_settings: {  }
     weight: 1
     region: content
   field_copy:
+    type: text_default
     label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 2
     region: content
   field_heading:
+    type: string
     label: hidden
-    settings: {  }
+    settings:
+      link_to_entity: false
     third_party_settings: {  }
     weight: 0
     region: content

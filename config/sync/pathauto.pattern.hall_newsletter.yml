@@ -1,0 +1,23 @@
+uuid: dd3be70b-49af-411a-a973-619a230e287c
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.newsletter
+  module:
+    - node
+id: hall_newsletter
+label: 'Hall newsletter'
+type: 'canonical_entities:node'
+pattern: '/newsletters/[node:title]'
+selection_criteria:
+  15708ad2-0ad5-4179-833d-2a6f9ac66486:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      newsletter: newsletter
+selection_logic: and
+weight: 0
+relationships: {  }

@@ -33,9 +33,11 @@ content:
       preview_image_style: thumbnail
     third_party_settings: {  }
   field_needs_review:
+    type: boolean_checkbox
     weight: 3
     region: content
-    settings: {  }
+    settings:
+      display_label: true
     third_party_settings: {  }
   path:
     type: path

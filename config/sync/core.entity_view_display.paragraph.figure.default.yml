@@ -7,26 +7,32 @@ dependencies:
     - field.field.paragraph.figure.field_copy
     - field.field.paragraph.figure.field_image
     - paragraphs.paragraphs_type.figure
+  module:
+    - text
 id: paragraph.figure.default
 targetEntityType: paragraph
 bundle: figure
 mode: default
 content:
   field_caption:
+    type: basic_string
     label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 1
     region: content
   field_copy:
+    type: text_default
     label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 2
     region: content
   field_image:
+    type: entity_reference_label
     label: hidden
-    settings: {  }
+    settings:
+      link: true
     third_party_settings: {  }
     weight: 0
     region: content

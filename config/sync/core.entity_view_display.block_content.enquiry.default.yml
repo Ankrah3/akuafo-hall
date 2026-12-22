@@ -14,24 +14,31 @@ bundle: enquiry
 mode: default
 content:
   field_button:
+    type: string
     label: hidden
-    settings: {  }
+    settings:
+      link_to_entity: false
     third_party_settings: {  }
     weight: 2
     region: content
   field_contact:
+    type: entity_reference_label
     label: hidden
-    settings: {  }
+    settings:
+      link: true
     third_party_settings: {  }
     weight: 3
     region: content
   field_heading:
+    type: string
     label: hidden
-    settings: {  }
+    settings:
+      link_to_entity: false
     third_party_settings: {  }
     weight: 0
     region: content
   field_instructions:
+    type: basic_string
     label: hidden
     settings: {  }
     third_party_settings: {  }

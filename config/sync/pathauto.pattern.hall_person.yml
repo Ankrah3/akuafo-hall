@@ -1,0 +1,23 @@
+uuid: eb8506a6-007d-4c68-9874-e92530fe1812
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.person
+  module:
+    - node
+id: hall_person
+label: 'Hall person'
+type: 'canonical_entities:node'
+pattern: '/management/[node:title]'
+selection_criteria:
+  14a0f2e5-9ce1-4dd5-903a-f9753cc9bc9e:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      person: person
+selection_logic: and
+weight: 0
+relationships: {  }

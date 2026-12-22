@@ -1,0 +1,23 @@
+uuid: 17f2f18c-25cc-425c-9bf3-76d3a7533a9b
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.landing_page
+  module:
+    - node
+id: hall_landing_page
+label: 'Hall landing_page'
+type: 'canonical_entities:node'
+pattern: '/[node:title]'
+selection_criteria:
+  0262fba0-a7fe-47f1-bd31-1e391d1cf040:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      landing_page: landing_page
+selection_logic: and
+weight: 0
+relationships: {  }

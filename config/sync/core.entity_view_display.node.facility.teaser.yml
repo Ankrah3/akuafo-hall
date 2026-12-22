@@ -13,6 +13,7 @@ dependencies:
     - field.field.node.facility.field_weight
     - node.type.facility
   module:
+    - text
     - user
 id: node.facility.teaser
 targetEntityType: node
@@ -20,24 +21,30 @@ bundle: facility
 mode: teaser
 content:
   field_copy:
+    type: text_default
     label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 2
     region: content
   field_facility_type:
+    type: entity_reference_label
     label: hidden
-    settings: {  }
+    settings:
+      link: true
     third_party_settings: {  }
     weight: 3
     region: content
   field_photo:
+    type: entity_reference_label
     label: hidden
-    settings: {  }
+    settings:
+      link: true
     third_party_settings: {  }
     weight: 0
     region: content
   field_summary:
+    type: basic_string
     label: hidden
     settings: {  }
     third_party_settings: {  }

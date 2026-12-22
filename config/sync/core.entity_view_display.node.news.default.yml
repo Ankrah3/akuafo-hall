@@ -14,6 +14,8 @@ dependencies:
     - field.field.node.news.field_summary
     - node.type.news
   module:
+    - datetime
+    - text
     - user
 id: node.news.default
 targetEntityType: node
@@ -21,36 +23,47 @@ bundle: news
 mode: default
 content:
   field_category:
+    type: entity_reference_label
     label: hidden
-    settings: {  }
+    settings:
+      link: true
     third_party_settings: {  }
     weight: 5
     region: content
   field_copy:
+    type: text_default
     label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 2
     region: content
   field_gallery:
+    type: entity_reference_label
     label: hidden
-    settings: {  }
+    settings:
+      link: true
     third_party_settings: {  }
     weight: 4
     region: content
   field_photo:
+    type: entity_reference_label
     label: hidden
-    settings: {  }
+    settings:
+      link: true
     third_party_settings: {  }
     weight: 0
     region: content
   field_published:
+    type: datetime_default
     label: hidden
-    settings: {  }
+    settings:
+      timezone_override: ''
+      format_type: medium
     third_party_settings: {  }
     weight: 0
     region: content
   field_summary:
+    type: basic_string
     label: hidden
     settings: {  }
     third_party_settings: {  }

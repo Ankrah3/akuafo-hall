@@ -13,20 +13,25 @@ bundle: brand_tagline
 mode: default
 content:
   field_copyright:
+    type: string
     label: hidden
-    settings: {  }
+    settings:
+      link_to_entity: false
     third_party_settings: {  }
     weight: 2
     region: content
   field_description:
+    type: basic_string
     label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 0
     region: content
   field_motto:
+    type: string
     label: hidden
-    settings: {  }
+    settings:
+      link_to_entity: false
     third_party_settings: {  }
     weight: 1
     region: content

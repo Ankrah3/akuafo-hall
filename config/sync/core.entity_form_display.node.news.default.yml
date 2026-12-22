@@ -14,9 +14,11 @@ dependencies:
     - field.field.node.news.field_summary
     - node.type.news
   module:
+    - datetime
     - field_group
     - media_library
     - path
+    - text
 third_party_settings:
   field_group:
     group_listing:
@@ -52,33 +54,43 @@ content:
     settings: {  }
     third_party_settings: {  }
   field_copy:
+    type: text_textarea
     weight: 4
     region: content
-    settings: {  }
+    settings:
+      rows: 5
+      placeholder: ''
     third_party_settings: {  }
   field_featured:
+    type: boolean_checkbox
     weight: 8
     region: content
-    settings: {  }
+    settings:
+      display_label: true
     third_party_settings: {  }
   field_gallery:
     type: media_library_widget
     weight: 6
     region: content
-    settings: {  }
+    settings:
+      media_types: {  }
     third_party_settings: {  }
   field_needs_review:
+    type: boolean_checkbox
     weight: 10
     region: content
-    settings: {  }
+    settings:
+      display_label: true
     third_party_settings: {  }
   field_photo:
     type: media_library_widget
     weight: 2
     region: content
-    settings: {  }
+    settings:
+      media_types: {  }
     third_party_settings: {  }
   field_published:
+    type: datetime_default
     weight: 2
     region: content
     settings: {  }
@@ -87,7 +99,9 @@ content:
     type: string_textarea
     weight: 3
     region: content
-    settings: {  }
+    settings:
+      rows: 5
+      placeholder: ''
     third_party_settings: {  }
   path:
     type: path

@@ -11,6 +11,7 @@ dependencies:
     - field.field.node.faq.field_weight
     - node.type.faq
   module:
+    - text
     - user
 id: node.faq.teaser
 targetEntityType: node
@@ -18,14 +19,17 @@ bundle: faq
 mode: teaser
 content:
   field_answer:
+    type: text_default
     label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 0
     region: content
   field_category:
+    type: entity_reference_label
     label: hidden
-    settings: {  }
+    settings:
+      link: true
     third_party_settings: {  }
     weight: 1
     region: content

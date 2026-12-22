@@ -15,6 +15,8 @@ dependencies:
     - field.field.node.announcement.field_weight
     - node.type.announcement
   module:
+    - datetime
+    - text
     - user
 id: node.announcement.default
 targetEntityType: node
@@ -22,36 +24,49 @@ bundle: announcement
 mode: default
 content:
   field_copy:
+    type: text_default
     label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 2
     region: content
   field_display_start:
+    type: datetime_default
     label: hidden
-    settings: {  }
+    settings:
+      timezone_override: ''
+      format_type: medium
     third_party_settings: {  }
     weight: 4
     region: content
   field_expiry:
+    type: datetime_default
     label: hidden
-    settings: {  }
+    settings:
+      timezone_override: ''
+      format_type: medium
     third_party_settings: {  }
     weight: 5
     region: content
   field_photo:
+    type: entity_reference_label
     label: hidden
-    settings: {  }
+    settings:
+      link: true
     third_party_settings: {  }
     weight: 0
     region: content
   field_published:
+    type: datetime_default
     label: hidden
-    settings: {  }
+    settings:
+      timezone_override: ''
+      format_type: medium
     third_party_settings: {  }
     weight: 0
     region: content
   field_summary:
+    type: basic_string
     label: hidden
     settings: {  }
     third_party_settings: {  }

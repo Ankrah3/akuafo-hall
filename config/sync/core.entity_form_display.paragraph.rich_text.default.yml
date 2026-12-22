@@ -7,25 +7,35 @@ dependencies:
     - field.field.paragraph.rich_text.field_heading
     - field.field.paragraph.rich_text.field_subheading
     - paragraphs.paragraphs_type.rich_text
+  module:
+    - text
 id: paragraph.rich_text.default
 targetEntityType: paragraph
 bundle: rich_text
 mode: default
 content:
   field_copy:
+    type: text_textarea
     weight: 4
     region: content
-    settings: {  }
+    settings:
+      rows: 5
+      placeholder: ''
     third_party_settings: {  }
   field_heading:
+    type: string_textfield
     weight: 2
     region: content
-    settings: {  }
+    settings:
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_subheading:
+    type: boolean_checkbox
     weight: 3
     region: content
-    settings: {  }
+    settings:
+      display_label: true
     third_party_settings: {  }
 hidden:
   created: true

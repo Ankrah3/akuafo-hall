@@ -12,6 +12,7 @@ dependencies:
     - field.field.node.person.field_summary
     - node.type.person
   module:
+    - entity_reference_revisions
     - text
     - user
 id: node.person.teaser
@@ -20,8 +21,11 @@ bundle: person
 mode: teaser
 content:
   field_appointments:
+    type: entity_reference_revisions_entity_view
     label: hidden
-    settings: {  }
+    settings:
+      view_mode: default
+      link: ''
     third_party_settings: {  }
     weight: 3
     region: content
@@ -33,8 +37,10 @@ content:
     weight: 2
     region: content
   field_photo:
+    type: entity_reference_label
     label: hidden
-    settings: {  }
+    settings:
+      link: true
     third_party_settings: {  }
     weight: 0
     region: content

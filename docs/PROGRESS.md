@@ -31,3 +31,7 @@ Created menus and reproducible menu links, sharing the social menu between heade
 ## Phase 2.7: build nine reusable Views
 
 Added block displays for landing pages, related items and rosters. The event cutoff is dynamic. Result counts will be checked after import. Next, URL patterns.
+
+## Phase 2.8: configure Pathauto and resolve field display defaults
+
+Created eight patterns. Explicit mirror aliases attach at node creation. Next, Phase 3 and step 2.9, import and repeatability checks.

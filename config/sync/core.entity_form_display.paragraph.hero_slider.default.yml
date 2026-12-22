@@ -6,23 +6,37 @@ dependencies:
     - field.field.paragraph.hero_slider.field_interval
     - field.field.paragraph.hero_slider.field_slides
     - paragraphs.paragraphs_type.hero_slider
+  module:
+    - paragraphs
 id: paragraph.hero_slider.default
 targetEntityType: paragraph
 bundle: hero_slider
 mode: default
 content:
   field_interval:
+    type: number
     weight: 3
     region: content
-    settings: {  }
+    settings:
+      placeholder: ''
     third_party_settings: {  }
   field_slides:
     type: paragraphs
     weight: 2
     region: content
     settings:
+      title: Paragraph
+      title_plural: Paragraphs
       edit_mode: closed
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
       add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
+      features:
+        collapse_edit_all: collapse_edit_all
+        duplicate: duplicate
     third_party_settings: {  }
 hidden:
   created: true

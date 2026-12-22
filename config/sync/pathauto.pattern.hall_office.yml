@@ -1,0 +1,23 @@
+uuid: b019f2af-4c1c-4d11-b91b-45652a4de6a2
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.office
+  module:
+    - node
+id: hall_office
+label: 'Hall office'
+type: 'canonical_entities:node'
+pattern: '/management/offices/[node:title]'
+selection_criteria:
+  6b848e3d-f176-4ca7-95e8-ea3f28a4700f:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      office: office
+selection_logic: and
+weight: 0
+relationships: {  }

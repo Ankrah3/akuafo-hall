@@ -13,6 +13,7 @@ dependencies:
     - field.field.node.download.field_weight
     - node.type.download
   module:
+    - datetime
     - user
 id: node.download.full
 targetEntityType: node
@@ -20,26 +21,34 @@ bundle: download
 mode: full
 content:
   field_category:
+    type: entity_reference_label
     label: hidden
-    settings: {  }
+    settings:
+      link: true
     third_party_settings: {  }
     weight: 2
     region: content
   field_document:
+    type: entity_reference_label
     label: hidden
-    settings: {  }
+    settings:
+      link: true
     third_party_settings: {  }
     weight: 0
     region: content
   field_summary:
+    type: basic_string
     label: hidden
     settings: {  }
     third_party_settings: {  }
     weight: 1
     region: content
   field_updated:
+    type: datetime_default
     label: hidden
-    settings: {  }
+    settings:
+      timezone_override: ''
+      format_type: medium
     third_party_settings: {  }
     weight: 3
     region: content

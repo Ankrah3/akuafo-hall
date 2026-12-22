@@ -1,0 +1,23 @@
+uuid: 13bc7cd8-9db7-48da-a21f-706e51c690a1
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.announcement
+  module:
+    - node
+id: hall_announcement
+label: 'Hall announcement'
+type: 'canonical_entities:node'
+pattern: '/announcements/[node:title]'
+selection_criteria:
+  4b0f76c3-88d0-4f6c-afa2-a4336de4115e:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      announcement: announcement
+selection_logic: and
+weight: 0
+relationships: {  }

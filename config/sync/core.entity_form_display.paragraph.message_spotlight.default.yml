@@ -8,6 +8,8 @@ dependencies:
     - field.field.paragraph.message_spotlight.field_link
     - field.field.paragraph.message_spotlight.field_person
     - paragraphs.paragraphs_type.message_spotlight
+  module:
+    - link
 id: paragraph.message_spotlight.default
 targetEntityType: paragraph
 bundle: message_spotlight
@@ -20,20 +22,30 @@ content:
     settings: {  }
     third_party_settings: {  }
   field_heading:
+    type: string_textfield
     weight: 2
     region: content
-    settings: {  }
+    settings:
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_link:
+    type: link_default
     weight: 5
     region: content
-    settings: {  }
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
     third_party_settings: {  }
   field_person:
     type: entity_reference_autocomplete
     weight: 3
     region: content
-    settings: {  }
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
 hidden:
   created: true
