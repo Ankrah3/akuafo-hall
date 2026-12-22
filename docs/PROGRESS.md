@@ -132,3 +132,7 @@ Compared leadership directories and chart. Next, archives.
 ## Review B14: migrate archives to reusable blocks
 
 Checked archive pages and combined feed. Next, utility pages.
+
+## Review B15: migrate utility pages to reusable blocks
+
+Compared router-only pages. Next, global social block and retirement of legacy sections.

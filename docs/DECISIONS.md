@@ -97,3 +97,7 @@ Use one Leadership banner across four pages. Use a figure and individually edita
 ### Review B14: migrate archives to reusable blocks
 
 Listing blocks choose the existing live Views displays including the empty downloads list.
+
+### Review B15: migrate utility pages to reusable blocks
+
+Contact references the existing address and enquiry blocks directly. Remove their redundant path placements.
