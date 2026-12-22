@@ -22,6 +22,16 @@ if mirror.exists():
         cover = issue['fields']['photo'].removeprefix('media:')
         assert re.search(r'<img[^>]*src="[^"]*' + re.escape(cover), page)
         source = re.sub(r'<span class="home-newsletter__placeholder">.*?</span>|<div class="newsletter-cover-placeholder">.*?</div>', '', source, count=1, flags=re.S)
+    if path in ('/home', '/facilities', '/about/facilities'):
+        # The approved descriptions supplement the mirror's empty facility cards.
+        descriptions = json.loads(Path('docs/import-data/facility-descriptions.json').read_text())
+        items = json.loads(Path('docs/import-data/content.json').read_text())['items']
+        for key, description in descriptions.items():
+            if path == '/home' and int(items[key]['fields']['weight']) > 4:
+                continue
+            title = items[key]['title']
+            assert title + ' ' + description in ' '.join(words(page)), (path, title)
+            page = page.replace(html.escape(description), '', 1)
     a, b = words(source), words(page)
     if path == '/home':
         assert page.count('data-slide>') == 6

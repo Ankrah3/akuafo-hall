@@ -213,3 +213,7 @@ Use the shared card image crop on the homepage so the photo fills the 16:9 frame
 ### Facilities homepage View
 
 Keep four facilities in weight order. Replace the staggered photos with equal cards using the View’s Photo, Title and optional Copy fields. Show four columns on wide screens, two on tablets and one on phones. Keep the title and More link in block_1 and disable the separate heading placement. Use page_1 for the All facilities destination.
+
+### Approved facility descriptions
+
+Store the approved Chapel, Reading Room and TV Room text in each existing Facility’s Copy field. Keep the additions in docs/import-data/facility-descriptions.json so extraction preserves them alongside the original mirror content. Retain the homepage limit and display order.

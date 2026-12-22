@@ -16,6 +16,7 @@ from hashlib import sha256
 out = Path("docs/import-data")
 data = {"media": {}, "items": {}}
 items = data["items"]
+facility_descriptions = json.loads((out / "facility-descriptions.json").read_text())
 review = []
 logo = "/images/akuafo-hall-logo.png"
 avatar = "/media/akuafo/profile-placeholders/avatar.png"
@@ -135,6 +136,8 @@ for n in nodes:
     pic = f["field_home_image"]
     add(key,kind,n["title"],url,issue,copy="".join(f["body"]),
         photo=media(pic[0]["url"],n["title"]) if pic else None,**extra)
+    if kind == "facility" and str(key) in facility_descriptions:
+        items[key]["fields"]["copy"] = "<p>" + html.escape(facility_descriptions[str(key)]) + "</p>"
     if url == "/newsletters/academic-and-student-life-bulletin":
         items[key]["fields"]["photo"] = media(
             "/academic-and-student-life-bulletin.jpg",

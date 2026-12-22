@@ -265,7 +265,7 @@
       "title": "Chapel",
       "path": "/facilities/chapel",
       "fields": {
-        "copy": "",
+        "copy": "<p>A peaceful space for worship, prayer and spiritual reflection, fostering faith, fellowship and unity among residents.</p>",
         "photo": "media:2f6dd2777b17ba6f18360cc1dc8b50c058c7a453d79ca408d054ef4d18a9bffe",
         "weight": "3",
         "needs_review": 0
@@ -278,7 +278,7 @@
       "title": "Reading Room",
       "path": "/facilities/reading-room",
       "fields": {
-        "copy": "",
+        "copy": "<p>A quiet and comfortable environment designed to support focused study, personal research and academic excellence.</p>",
         "photo": "media:0b973e5025f526bf40c87445a7ec418478a0a3bf485602891e78a3dbbf25bdbe",
         "weight": "4",
         "needs_review": 0
@@ -304,7 +304,7 @@
       "title": "TV Room",
       "path": "/facilities/tv-room",
       "fields": {
-        "copy": "",
+        "copy": "<p>A welcoming space where residents can relax, enjoy entertainment, watch sporting events and build lasting friendships.</p>",
         "photo": "media:b17e67ad0e55233488dedfe33b10df1973711111430da322bf6e46143273a85e",
         "weight": "5",
         "needs_review": 0
