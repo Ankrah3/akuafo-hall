@@ -1,0 +1,8 @@
+_core:
+  default_config_hash: nF1BaMhCsFMTZztx9ma6TCTkp9Pq9qz-wKgNUEIptN0
+school_address: 'P.O Box LG-26, Legon, Accra'
+school_email: info@example.com
+school_phone: '+233 24 000 0000'
+school_logo:
+  path: /themes/custom/hall/assets/img/UG-white-logo.png
+  alt: 'School Logo'

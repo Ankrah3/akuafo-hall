@@ -1,0 +1,8 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+ddev drush cex -y 2>&1 | tail -4
+printf '\n## %s\n\n%s\n' "$1" "$2" >> docs/PROGRESS.md
+git add -A
+git commit -qm "$1"
+git log -1 --oneline
