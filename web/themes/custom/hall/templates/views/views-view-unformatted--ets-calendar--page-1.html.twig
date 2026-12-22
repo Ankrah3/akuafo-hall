@@ -1,0 +1,6 @@
+{# The page is one continuous image listing; monthly block displays stay grouped. #}
+<div class="ets-calendar-month ets-calendar-dynamic">
+  {% for row in rows %}
+    <div{{ row.attributes.addClass('ets-calendar-feature-row') }}>{{ row.content }}</div>
+  {% endfor %}
+</div>

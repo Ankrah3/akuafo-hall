@@ -1,0 +1,10 @@
+<article{{ attributes.addClass('ets-section', 'ets-news-detail') }}>
+  <div class="ets-container ets-reading-width">
+    <a href="/news">{{ 'News'|t }}</a>
+    {{ title_prefix }}<h1{{ title_attributes }}>{{ label }}</h1>{{ title_suffix }}
+    <div class="ets-kicker">{{ content.field_ets_news_credit }}</div>
+    {% if not node.field_image.isEmpty %}<div class="ets-news-detail-image">{{ content.field_image }}</div>{% endif %}
+    <div{{ content_attributes }}>{{ content.body }}</div>
+    <a class="ets-read-more" href="/news">{{ 'Back to News'|t }}</a>
+  </div>
+</article>

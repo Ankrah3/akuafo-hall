@@ -1,0 +1,11 @@
+{% extends "page--ets-about.html.twig" %}
+{% block ets_main %}
+{{ attach_library('hall/ets-news') }}
+<div class="ets-design ets-news-page">
+  <main id="main-content" tabindex="-1">
+    {{ page.hero }}
+    {{ page.content|without('tabs') }}
+    {{ page.top_footer }}
+  </main>
+</div>
+{% endblock %}

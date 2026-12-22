@@ -1,0 +1,21 @@
+<section{{ attributes.addClass('ets-project').setAttribute('id', ets_anchor) }}>
+  {{ title_prefix }}{{ title_suffix }}
+  <div class="ets-container ets-project-grid">
+    <div class="ets-project-image">
+      {% if ets_image %}{{ ets_image }}{% else %}
+        <div class="ets-placeholder"><span>{{ ets_caption }}</span></div>
+      {% endif %}
+    </div>
+    <div class="ets-project-copy">
+      <p class="ets-kicker">{{ ets_label }}</p>
+      <h2>{{ ets_title }}</h2>
+      {% for text in ets_summary|split('\n\n') %}{% if text %}<p>{{ text|nl2br }}</p>{% endif %}{% endfor %}
+      <div class="ets-project-facts">
+        {% if ets_partners %}<div class="ets-project-fact"><strong>{{ 'Partners'|t }}:</strong> {{ ets_partners }}</div>{% endif %}
+        {% if ets_audience %}<div class="ets-project-fact"><strong>{{ 'For'|t }}:</strong> {{ ets_audience }}</div>{% endif %}
+        {{ content.field_ets_items }}
+      </div>
+    </div>
+  </div>
+  {{ ets_link_cache }}
+</section>

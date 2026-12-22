@@ -1,0 +1,6 @@
+{% if title %}<h3>{{ title }}</h3>{% endif %}
+<div class="ets-news-items">
+{% for row in rows %}
+  <div{{ row.attributes.addClass('ets-news-row') }}>{{ row.content }}</div>
+{% endfor %}
+</div>

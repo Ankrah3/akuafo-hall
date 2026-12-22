@@ -1,0 +1,29 @@
+<article{{ attributes.addClass('ets-section', 'ets-cream', 'ets-detail-page') }}>
+  {{ ets_profile_cache }}
+  <div class="ets-container{{ ets_staff_profile ? '' : ' ets-reading-width' }}">
+    <nav class="ets-breadcrumb" aria-label="Breadcrumb"><a href="{{ path('entity.node.canonical', {node: ets_about_parent}) }}">About the Studio</a><span aria-hidden="true"> / </span><span>{{ label }}</span></nav>
+    {% if ets_staff_profile %}
+    <div class="ets-profile-layout">
+      <div class="ets-profile-portrait">
+        {% if ets_profile_portrait %}
+          {{ ets_profile_portrait }}
+        {% else %}
+          <div class="ets-placeholder ets-headshot">
+            <svg viewBox="0 0 120 140" aria-hidden="true" focusable="false"><circle cx="60" cy="45" r="24" fill="currentColor"/><path d="M18 132v-12a42 42 0 0 1 84 0v12Z" fill="currentColor"/></svg>
+            <small>{{ 'Portrait to follow'|t }}</small>
+          </div>
+        {% endif %}
+      </div>
+      <div class="ets-profile-copy">
+    {% endif %}
+    {{ title_prefix }}
+    <h1{{ title_attributes }}>{{ label }}</h1>
+    {{ title_suffix }}
+    <div{{ content_attributes.addClass('ets-full-content') }}>{{ content }}</div>
+    <a class="ets-read-more" href="{{ path('entity.node.canonical', {node: ets_about_parent}) }}">&#8592; Back to About Us</a>
+    {% if ets_staff_profile %}
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</article>

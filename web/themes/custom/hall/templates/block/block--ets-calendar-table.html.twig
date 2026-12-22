@@ -1,0 +1,9 @@
+<section{{ attributes.addClass('ets-calendar-month', 'ets-calendar-simple-table').setAttribute('id', ets_table_anchor) }}>
+  {{ title_prefix }}{{ title_suffix }}
+  <div class="ets-container">
+    <h3>{{ content.field_title }}</h3>
+    <div class="ets-calendar-table-wrap" role="region" aria-label="{{ 'Events table'|t }}" tabindex="0">
+      {{ content.body }}
+    </div>
+  </div>
+</section>

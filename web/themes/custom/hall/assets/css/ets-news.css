@@ -1,0 +1,40 @@
+.ets-news-page .ets-news-hero { padding:90px 0 64px; }
+.ets-news-page .ets-news-hero .ets-container { max-width:900px; }
+.ets-news-page .ets-news-hero h1 { color:white; margin:0 0 18px; }
+.ets-news-page .ets-news-hero p { max-width:650px; }
+.ets-news-page .ets-news-hero .ets-kicker { color:#b99d64; }
+.ets-news-page .ets-news-items { display:grid; gap:70px; margin-top:40px; }
+.ets-news-page .ets-news-item { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:56px; align-items:center; }
+.ets-news-page .ets-news-row:nth-child(even) .ets-news-image { grid-column:2; grid-row:1; }
+.ets-news-page .ets-news-row:nth-child(even) .ets-news-copy { grid-column:1; grid-row:1; }
+.ets-news-page .ets-news-image .ets-placeholder { aspect-ratio:4/3; min-height:0; }
+.ets-news-page .ets-news-image img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; }
+.ets-news-page .ets-news-copy h3 { margin:0 0 20px; }
+.ets-news-page .ets-news-copy .ets-kicker { color:#756342; margin-bottom:10px; }
+.ets-news-page .ets-news-copy p { margin-bottom:16px; }
+.ets-news-page .ets-news-cta { padding:48px 0; }
+.ets-news-page .ets-news-cta-inner { display:flex; align-items:center; justify-content:space-between; gap:32px; }
+.ets-news-page .ets-news-cta h2 { color:white; margin:0 0 12px; }
+.ets-news-page .ets-news-cta p { margin:0; }
+.ets-news-page .ets-news-cta .ets-button { flex-shrink:0; }
+.ets-news-page .ets-news-detail h1 { margin:28px 0; }
+.ets-news-page .ets-news-detail-image img { max-width:100%; height:auto; margin:24px 0; }
+@media(max-width:767px) {
+  .ets-news-page .ets-news-hero { padding:56px 0; }
+  .ets-news-page .ets-news-item { grid-template-columns:1fr; gap:28px; }
+  .ets-news-page .ets-news-row:nth-child(even) .ets-news-image,
+  .ets-news-page .ets-news-row:nth-child(even) .ets-news-copy { grid-column:auto; grid-row:auto; }
+  .ets-news-page .ets-news-items { gap:48px; }
+  .ets-news-page .ets-news-cta-inner { flex-direction:column; align-items:flex-start; }
+}
+.ets-news-page .ets-news-copy h3 a,
+.ets-news-page .ets-news-copy h3 a:hover,
+.ets-news-page .ets-news-copy h3 a:focus {
+  text-decoration:none;
+}
+/* The News invitation uses the same light design as the Projects sponsor section. */
+.ets-news-page #block-ets-news-events .ets-news-cta { background:#f5f1e8; color:#153d6f; border-top:3px solid #b99d64; padding:56px 0; }
+.ets-news-page #block-ets-news-events .ets-news-cta h2 { color:#153d6f; }
+.ets-news-page #block-ets-news-events .ets-button { background:#153d6f; color:white; border-color:#153d6f; }
+.ets-news-page #block-ets-news-events .ets-button:hover,
+.ets-news-page #block-ets-news-events .ets-button:focus-visible { background:#244f82; color:white; border-color:#244f82; }

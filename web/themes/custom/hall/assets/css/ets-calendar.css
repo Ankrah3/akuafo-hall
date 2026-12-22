@@ -1,0 +1,98 @@
+.ets-calendar-page .ets-calendar-heading,
+.ets-calendar-page .ets-calendar-feature,
+.ets-calendar-page .ets-calendar-month { background:#e9eef5; }
+/* Keep the heading margin inside its coloured section. */
+.ets-calendar-page .ets-calendar-heading { display:flow-root; padding:72px 0 0; }
+.ets-calendar-page .ets-calendar-month-links { display:flex; gap:12px; flex-wrap:wrap; margin:24px 0 56px; }
+.ets-calendar-page .ets-calendar-month-links a { display:inline-block; border:1px solid #8da1bc; border-radius:24px; padding:7px 18px; font-weight:600; }
+.ets-calendar-page .ets-calendar-month-links a:hover { background:#fff; }
+.ets-calendar-page .ets-calendar-heading h3,
+.ets-calendar-page .ets-calendar-month h3,
+.ets-calendar-page .ets-calendar-contacts h3 { padding-bottom:16px; border-bottom:2px solid #b99d64; margin-bottom:28px; }
+.ets-calendar-page .ets-calendar-heading h3 { margin-bottom:0; }
+.ets-calendar-page .ets-calendar-feature { padding:32px 0; }
+.ets-calendar-page .ets-calendar-split { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:56px; align-items:center; }
+.ets-calendar-page .ets-calendar-image .ets-placeholder { aspect-ratio:1; min-height:0; }
+.ets-calendar-page .ets-calendar-image img { display:block; width:100%; height:auto; aspect-ratio:1; object-fit:cover; }
+.ets-calendar-page .ets-calendar-climate .ets-calendar-image { grid-column:2; grid-row:1; }
+.ets-calendar-page .ets-calendar-climate .ets-calendar-copy { grid-column:1; grid-row:1; }
+.ets-calendar-page .ets-calendar-copy .ets-kicker { color:#756342; }
+.ets-calendar-page .ets-calendar-tickets { font-weight:600; }
+.ets-calendar-page .ets-calendar-month { padding:40px 0 24px; }
+.ets-calendar-page #july-2024 { padding-bottom:72px; }
+.ets-calendar-page .ets-calendar-table-wrap { overflow-x:auto; }
+.ets-calendar-page table { border-collapse:collapse; width:100%; background:white; font-size:.875rem; line-height:1.6; min-width:650px; }
+.ets-calendar-page th, .ets-calendar-page td { padding:14px 18px; text-align:left; vertical-align:top; border-bottom:1px solid #e1e6ed; }
+.ets-calendar-page thead th { background:#153d6f; color:white; text-transform:uppercase; font-size:.75rem; letter-spacing:.06em; }
+.ets-calendar-page tbody th { width:18%; }
+.ets-calendar-page .ets-calendar-month td:nth-child(2) { width:12%; }
+.ets-calendar-page .ets-calendar-month td:last-child { width:22%; }
+.ets-calendar-page .ets-calendar-issued { margin-top:24px; font-size:.875rem; }
+.ets-calendar-page .ets-calendar-publicity { background:#fafafe; padding:88px 0 48px; }
+.ets-calendar-page .ets-calendar-publicity .ets-calendar-image .ets-placeholder,
+.ets-calendar-page .ets-calendar-publicity .ets-calendar-image img { aspect-ratio:4/3; }
+.ets-calendar-page .ets-calendar-contacts { padding:24px 0 88px; background:#fafafe; }
+.ets-calendar-page .ets-calendar-contacts tbody th { width:30%; }
+.ets-calendar-page .ets-calendar-contacts td:nth-child(2) { width:16%; }
+.ets-calendar-page .ets-calendar-contacts a { overflow-wrap:anywhere; }
+.ets-calendar-page .ets-subnav a[href="/events"] { text-decoration:underline; text-underline-offset:8px; }
+.ets-calendar-page [id] { scroll-margin-top:100px; }
+@media(max-width:767px) {
+ .ets-calendar-page .ets-calendar-split { grid-template-columns:1fr; gap:28px; }
+ .ets-calendar-page .ets-calendar-climate .ets-calendar-image,
+ .ets-calendar-page .ets-calendar-climate .ets-calendar-copy { grid-column:auto; grid-row:auto; }
+ .ets-calendar-page .ets-calendar-heading { padding-top:48px; }
+ .ets-calendar-page .ets-calendar-feature { padding:24px 0; }
+ .ets-calendar-page .ets-calendar-publicity { padding-top:56px; }
+}
+.ets-calendar-page .ets-calendar-publicity .ets-button { background:#b99d64; color:#153d6f; border-color:#b99d64; padding:12px 24px; }
+.ets-calendar-page .ets-calendar-publicity .ets-button:hover { background:#e9eef5; }
+.ets-calendar-page .ets-calendar-feature-row:nth-of-type(odd) .ets-calendar-image { grid-column:2; grid-row:1; }
+.ets-calendar-page .ets-calendar-feature-row:nth-of-type(odd) .ets-calendar-copy { grid-column:1; grid-row:1; }
+.ets-calendar-page .ets-calendar-dynamic .ets-calendar-copy h3 { border:0; padding:0; }
+.ets-calendar-page .ets-calendar-event-row td p { margin:0; }
+@media(max-width:767px) {
+ .ets-calendar-page .ets-calendar-feature-row:nth-of-type(odd) .ets-calendar-image,
+ .ets-calendar-page .ets-calendar-feature-row:nth-of-type(odd) .ets-calendar-copy { grid-column:auto; grid-row:auto; }
+}
+/* CKEditor may wrap editable tables in a figure after saving. */
+.ets-calendar-page .ets-calendar-simple-table figure.table { margin:0; width:100%; }
+.ets-calendar-page .ets-calendar-simple-table td p,
+.ets-calendar-page .ets-calendar-simple-table th p { margin:0; }
+
+.ets-calendar-page .ets-calendar-filter { background:#e9eef5; padding:24px 0 0; display:flow-root; }
+.ets-calendar-page .ets-calendar-filter form { display:flex; justify-content:flex-end; }
+.ets-calendar-page .ets-calendar-filter .form--inline { display:flex; justify-content:flex-end; align-items:flex-end; gap:16px; flex-wrap:wrap; max-width:100%; }
+.ets-calendar-page .ets-calendar-filter .form--inline::after { content:none; }
+.ets-calendar-page .ets-calendar-filter .form-item { float:none; }
+.ets-calendar-page .ets-calendar-filter .form-submit { margin:0; padding:8px 12px; }
+.ets-calendar-page .ets-calendar-filter .form-item,
+.ets-calendar-page .ets-calendar-filter .form-actions { margin:0; }
+.ets-calendar-page .ets-calendar-filter label { display:block; margin-bottom:6px; }
+.ets-calendar-page .ets-calendar-filter select { min-width:200px; max-width:100%; padding:8px 12px; }
+
+.ets-calendar-page .ets-event-month-label {
+  display:table;
+  margin:0 0 12px;
+  padding:4px 12px;
+  border:1px solid #8da1bc;
+  border-radius:18px;
+  background:#fff;
+  color:#153d6f;
+  font-size:.8125rem;
+  font-weight:600;
+  line-height:1.6;
+}
+
+/* Keep the native View heading and exposed filter on one shared content row. */
+.ets-calendar-page .ets-calendar-toolbar { background:#e9eef5; padding-top:72px; }
+.ets-calendar-page .ets-calendar-toolbar-inner { display:flex; align-items:flex-end; justify-content:space-between; gap:24px; }
+.ets-calendar-page .ets-calendar-toolbar .ets-calendar-heading { padding:0; min-width:0; }
+.ets-calendar-page .ets-calendar-toolbar .ets-calendar-heading .ets-container { width:auto; max-width:none; margin:0; padding:0; }
+.ets-calendar-page .ets-calendar-toolbar .ets-calendar-heading h2 { margin-bottom:0; }
+.ets-calendar-page .ets-calendar-toolbar .ets-calendar-filter { padding:0; flex-shrink:0; }
+@media(max-width:767px) {
+ .ets-calendar-page .ets-calendar-toolbar { padding-top:48px; }
+ .ets-calendar-page .ets-calendar-toolbar-inner { flex-wrap:wrap; }
+ .ets-calendar-page .ets-calendar-toolbar .ets-calendar-filter { width:100%; }
+}

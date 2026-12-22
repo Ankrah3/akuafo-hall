@@ -1,0 +1,21 @@
+.background-video{
+    display: block;
+    height: calc(180px + 30vw);
+    width: 100%
+    
+}
+
+.background-video video{
+    object-fit: cover;
+    object-position: center;
+    height: 100%;
+    width: 100%;
+}
+
+.background-video iframe{
+     width: 100%;
+     height: 100%;
+     object-fit: cover;
+    object-position: center;
+
+}

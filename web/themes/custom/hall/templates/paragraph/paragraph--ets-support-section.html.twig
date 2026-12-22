@@ -1,0 +1,23 @@
+<section{{ attributes.addClass('ets-section', 'ets-support-section', 'ets-support-' ~ ets_support_kind).setAttribute('id', ets_anchor) }}>
+  {{ title_prefix }}{{ title_suffix }}
+  <div class="ets-container">
+    {% if ets_support_kind == 'tiers' %}
+      <p class="ets-kicker">{{ ets_label }}</p>
+      <h2>{{ ets_title }}</h2>
+      <div class="ets-support-tiers-grid">{{ content.field_ets_items }}</div>
+    {% else %}
+      <div class="ets-support-split">
+        <div class="ets-support-copy">
+          <p class="ets-kicker">{{ ets_label }}</p>
+          <h2>{{ ets_title }}</h2>
+          <p>{{ ets_summary }}</p>
+          {% if ets_link %}<a class="{{ ets_support_kind == 'intro' ? 'ets-button' : 'ets-read-more' }}" href="{{ ets_link.url }}">{{ ets_link.title }}</a>{% endif %}
+        </div>
+        <div class="ets-support-image">
+          {% if ets_image %}{{ ets_image }}{% else %}<div class="ets-placeholder"><span>{{ ets_caption }}</span></div>{% endif %}
+        </div>
+      </div>
+    {% endif %}
+  </div>
+  {{ ets_link_cache }}
+</section>

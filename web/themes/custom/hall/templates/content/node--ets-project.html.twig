@@ -1,0 +1,25 @@
+{{ attach_library('hall/ets-projects') }}
+<div class="ets-design ets-projects-page">
+  <article{{ attributes.addClass('ets-project').setAttribute('id', ets_project_anchor) }}>
+    {{ title_prefix }}{{ title_suffix }}
+    <div class="ets-container ets-project-grid">
+      <div class="ets-project-image">
+        {% if node.field_image.isEmpty() %}
+          <div class="ets-placeholder"><span>{{ node.field_ets_caption.value ?: 'Project image'|t }}</span></div>
+        {% else %}{{ content.field_image }}{% endif %}
+      </div>
+      <div class="ets-project-copy">
+        <p class="ets-kicker">{{ node.field_ets_label.value ?: 'Project'|t }}</p>
+        <h2{{ title_attributes }}>{{ label }}</h2>
+        {{ content.body }}
+        {% if ets_project_facts %}
+          <div class="ets-project-facts">
+            {% for fact in ets_project_facts %}
+              <div class="ets-project-fact"><strong>{{ fact.label }}:</strong> {{ fact.value }}</div>
+            {% endfor %}
+          </div>
+        {% endif %}
+      </div>
+    </div>
+  </article>
+</div>

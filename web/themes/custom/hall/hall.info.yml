@@ -1,0 +1,49 @@
+name: Hall
+type: theme
+description: 'Akuafo Hall theme'
+base theme: classy
+# core: 8.x
+core_version_requirement: '>=9.5'
+screenshot: screenshot-schools.png
+
+dependencies:
+  - classy:classy
+
+libraries:
+  - hall/global-css
+  - hall/google-fonts
+
+regions:
+  top_header_nav: 'Top header Navigation'
+  nav_branding: Nav branding
+  header: Header
+  search_section: Search Section
+  hero: Hero
+
+  news_region: 'News Region'
+  news_header: 'News Header'
+  spotlight_region: 'Spotlight Region'
+  publications_header: 'Publications Header'
+  publications_region: 'Publications Region'
+  events_region: 'Events Region'
+
+  
+  special_information: 'Special Information'
+  information_region: 'Information Region'
+  sidebar_first: 'Sidebar first'
+  sidebar_second: 'Sidebar second'
+  content: Content
+  second_content: Second Content
+  top_footer: 'Page bottom'
+  footer: Footer
+  footer_region_one: 'Footer Region 1'
+  footer_region_two:  'Footer Region 2'
+  footer_region_three: 'Footer Region 3'
+  footer_region_four: 'Footer Region 4'
+  footer_region_five: 'Footer Region 5'
+  footer_give: 'Give Region'
+  footer_social: Social Media Region
+
+
+
+

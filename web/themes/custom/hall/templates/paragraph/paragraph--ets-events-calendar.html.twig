@@ -1,0 +1,15 @@
+<div{{ attributes.addClass('ets-events-calendar') }}>
+  {{ title_prefix }}{{ title_suffix }}
+  {% if not paragraph.field_title.isEmpty() %}
+    <section class="ets-calendar-heading">
+      <div class="ets-container">
+        {% if not paragraph.field_ets_label.isEmpty() %}<p class="ets-kicker">{{ content.field_ets_label }}</p>{% endif %}
+        <h2>{{ content.field_title }}</h2>
+      </div>
+    </section>
+  {% endif %}
+  {{ ets_calendar_view }}
+  {% if not paragraph.field_summary.isEmpty() %}
+    <div class="ets-calendar-month"><div class="ets-container"><p class="ets-calendar-issued">{{ paragraph.field_summary.value }}</p></div></div>
+  {% endif %}
+</div>

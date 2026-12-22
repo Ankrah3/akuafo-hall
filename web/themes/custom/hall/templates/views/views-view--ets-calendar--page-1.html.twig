@@ -1,0 +1,12 @@
+<div{{ attributes.addClass('ets-events-view') }}>
+  {{ title_prefix }}{{ title_suffix }}
+  <div class="ets-calendar-toolbar"><div class="ets-container ets-calendar-toolbar-inner">{{ header }}
+  {% if exposed %}<div class="ets-calendar-filter">{{ exposed }}</div>{% endif %}</div></div>
+  {{ attachment_before }}
+  {% if rows %}{{ rows }}{% else %}{{ empty }}{% endif %}
+  {{ pager }}
+  {{ attachment_after }}
+  {{ more }}
+  {{ footer }}
+  {{ feed_icons }}
+</div>

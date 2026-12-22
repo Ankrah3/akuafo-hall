@@ -1,0 +1,16 @@
+<section{{ attributes.addClass('ets-calendar-feature', 'ets-calendar-' ~ ets_calendar_kind).setAttribute('id', ets_anchor) }}>
+  {{ title_prefix }}{{ title_suffix }}
+  <div class="ets-container ets-calendar-split">
+    <div class="ets-calendar-image">
+      {% if ets_image %}{{ ets_image }}{% else %}<div class="ets-placeholder"><span>{{ ets_calendar_kind == 'publicity' ? ets_caption : 'Event poster'|t }}</span></div>{% endif %}
+    </div>
+    <div class="ets-calendar-copy">
+      <p class="ets-kicker">{{ ets_label }}</p>
+      {% if ets_calendar_kind == 'publicity' %}<h2>{{ ets_title }}</h2>{% else %}<h3>{{ ets_title }}</h3>{% endif %}
+      {% for text in ets_summary|split('\n\n') %}<p>{{ text }}</p>{% endfor %}
+      {% if ets_calendar_kind != 'publicity' %}<p class="ets-calendar-tickets">{{ ets_caption }}</p>{% endif %}
+      {% if ets_link %}<a class="ets-button" href="{{ ets_link.url }}">{{ ets_link.title }}</a>{% endif %}
+    </div>
+  </div>
+  {{ ets_link_cache }}
+</section>

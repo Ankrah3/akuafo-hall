@@ -1,0 +1,9 @@
+<section{{ attributes.addClass('ets-section', 'ets-rental-section', 'ets-rental-' ~ ets_rental_kind).setAttribute('id', ets_anchor) }}>
+  {{ title_prefix }}{{ title_suffix }}
+  <div class="ets-container">
+    {% if ets_label %}<p class="ets-kicker">{{ ets_label }}</p>{% endif %}
+    {% if ets_title %}<h2>{{ ets_title }}</h2>{% endif %}
+    {% if ets_summary %}<p class="ets-rental-intro">{{ ets_summary }}</p>{% endif %}
+    <div class="ets-rental-grid">{{ content.field_ets_items }}</div>
+  </div>
+</section>

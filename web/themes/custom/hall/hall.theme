@@ -1,0 +1,127 @@
+<?php
+
+use Drupal\file\Entity\File;
+
+/**
+ * Implements hook_theme_suggestions_HOOK_alter() for form templates.
+ * @param array $suggestions
+ * @param array $variables
+ */
+
+function hall_theme_suggestions_block_alter(array &$suggestions, array $variables) {
+  // Block suggestions for custom block bundles.
+  if (isset($variables['elements']['content']['#block_content'])) {
+    array_splice($suggestions, 1, 0, 'block__type__' . $variables['elements']['content']['#block_content']->bundle());
+    $block = $variables['elements']['content']['#block_content'];
+    if ($block->bundle() === 'ets_events_table' || isset(\Drupal::state()->get('ets.calendar.simple_tables', [])[$block->id()])) $suggestions[] = 'block__ets_calendar_table';
+    if (function_exists('ets_editor_is_calendar_block') && ets_editor_is_calendar_block($block)) $suggestions[] = 'block__ets_calendar';
+    if (($variables['elements']['content']['#view_mode'] ?? '') === 'ets_cta') $suggestions[] = 'block__ets_cta';
+    if (isset(\Drupal::state()->get('ets.block_components', [])[$block->id()])) $suggestions[] = 'block__ets_component';
+  }
+}
+
+function hall_preprocess_page(&$variables) {
+  $today = strtolower(date('Y'));
+  $variables['calendar_year'] = $today;
+  $route_node = \Drupal::routeMatch()->getParameter('node');
+  $variables['ets_is_detail'] = $route_node instanceof \Drupal\node\NodeInterface && in_array((int) $route_node->id(), \Drupal::state()->get('ets.about.detail_nodes', []), TRUE);
+
+  $variables['school_address'] = theme_get_setting('school_address');
+  $variables['school_email'] = theme_get_setting('school_email');
+  $variables['school_phone'] = theme_get_setting('school_phone');
+
+  $fid = theme_get_setting('school_logo');
+  if (!empty($fid[0])) {
+    $file = File::load($fid[0]);
+    if ($file) {
+      $variables['school_logo_url'] = \Drupal::service('file_url_generator')
+        ->generateString($file->getFileUri());
+    }
+  }
+}
+
+
+/**
+ * Attach ETS page styles only to the imported About Us node.
+ */
+function hall_theme_suggestions_node_alter(array &$suggestions, array $variables) {
+  if ((int)$variables['elements']['#node']->id() === (int)\Drupal::state()->get('ets.calendar.node', 0)) {
+    $suggestions[] = 'node__ets_about';
+    return;
+  }
+  if ((int)$variables['elements']['#node']->id() === (int)\Drupal::state()->get('ets.support.node', 0)) {
+    $suggestions[] = 'node__ets_about';
+    return;
+  }
+  if ((int)$variables['elements']['#node']->id() === (int)\Drupal::state()->get('ets.rentals.node', 0)) {
+    $suggestions[] = 'node__ets_about';
+    return;
+  }
+  if ((int)$variables['elements']['#node']->id() === (int)\Drupal::state()->get('ets.projects.node', 0)) {
+    $suggestions[] = 'node__ets_about';
+    return;
+  }
+  if (($variables['elements']['#node']->bundle() === 'ets_news' || in_array((int) $variables['elements']['#node']->id(), \Drupal::state()->get('ets.news.article_ids', []), TRUE)) && ($variables['elements']['#view_mode'] ?? '') === 'full') {
+    $suggestions[] = 'node__ets_news_detail';
+    return;
+  }
+  if (($variables['elements']['#view_mode'] ?? '') === 'ets_card') {
+    $suggestions[] = 'node__ets_event';
+    return;
+  }
+  if ((int) $variables['elements']['#node']->id() === (int) \Drupal::state()->get('ets.about.node', 0)) {
+    $suggestions[] = 'node__ets_about';
+  }
+  elseif (in_array((int) $variables['elements']['#node']->id(), \Drupal::state()->get('ets.about.detail_nodes', []), TRUE)) {
+    $suggestions[] = 'node__ets_detail';
+  }
+}
+
+require_once __DIR__ . '/includes/ets-about.inc';
+require_once __DIR__ . '/includes/ets-sections.inc';
+
+/** Select a full-width layout only for the ETS About Us page. */
+function hall_theme_suggestions_page_alter(array &$suggestions, array $variables) {
+  if (\Drupal::routeMatch()->getRouteName() === 'view.ets_calendar.page_1') {
+    $suggestions[] = 'page__ets_calendar';
+    return;
+  }
+  $calendar_node = \Drupal::routeMatch()->getParameter('node');
+  if ($calendar_node instanceof \Drupal\node\NodeInterface && (int)$calendar_node->id() === (int)\Drupal::state()->get('ets.calendar.node', 0)) {
+    $suggestions[] = 'page__ets_calendar';
+    return;
+  }
+  $support_node = \Drupal::routeMatch()->getParameter('node');
+  if ($support_node instanceof \Drupal\node\NodeInterface && (int)$support_node->id() === (int)\Drupal::state()->get('ets.support.node', 0)) {
+    $suggestions[] = 'page__ets_support';
+    return;
+  }
+  $rentals_node = \Drupal::routeMatch()->getParameter('node');
+  if ($rentals_node instanceof \Drupal\node\NodeInterface && (int)$rentals_node->id() === (int)\Drupal::state()->get('ets.rentals.node', 0)) {
+    $suggestions[] = 'page__ets_rentals';
+    return;
+  }
+  $projects_node = \Drupal::routeMatch()->getParameter('node');
+  if ($projects_node instanceof \Drupal\node\NodeInterface && (int)$projects_node->id() === (int)\Drupal::state()->get('ets.projects.node', 0)) {
+    $suggestions[] = 'page__ets_projects';
+    return;
+  }
+  $news_node = \Drupal::routeMatch()->getParameter('node');
+  if (\Drupal::routeMatch()->getRouteName() === 'view.news_1.page_1' || ($news_node instanceof \Drupal\node\NodeInterface && ($news_node->bundle() === 'ets_news' || in_array((int) $news_node->id(), \Drupal::state()->get('ets.news.article_ids', []), TRUE)))) {
+    $suggestions[] = 'page__ets_news';
+    return;
+  }
+  $node = \Drupal::routeMatch()->getParameter('node');
+  if ($node instanceof \Drupal\node\NodeInterface && ((int) $node->id() === (int) \Drupal::state()->get('ets.about.node', 0) || in_array((int) $node->id(), \Drupal::state()->get('ets.about.detail_nodes', []), TRUE))) {
+    $suggestions[] = 'page__ets_about';
+  }
+}
+require_once __DIR__ . '/includes/ets-projects.inc';
+
+require_once __DIR__ . '/includes/ets-rentals.inc';
+
+require_once __DIR__ . '/includes/ets-support.inc';
+
+require_once __DIR__ . '/includes/ets-calendar.inc';
+
+require_once __DIR__ . '/includes/ets-components.inc';

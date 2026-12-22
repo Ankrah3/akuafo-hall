@@ -1,0 +1,36 @@
+.ets-rentals-page .ets-rental-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:38px 30px; margin-top:32px; }
+.ets-rentals-page .ets-rental-stats { padding:42px 0; }
+.ets-rentals-page .ets-rental-stats .ets-rental-grid { grid-template-columns:1fr .75fr 1.1fr 1.4fr; margin-top:0; gap:24px; }
+.ets-rentals-page .ets-rental-stat { font-size:2rem; line-height:1.2; display:block; color:#153d6f; }
+.ets-rentals-page .ets-rental-stats p { margin:6px 0 0; font-size:.875rem; }
+.ets-rentals-page .ets-rental-spaces, .ets-rentals-page .ets-rental-rates { background:#fafafe; }
+.ets-rentals-page .ets-rental-booking, .ets-rentals-page .ets-rental-rules { background:#e9eef5; }
+.ets-rentals-page .ets-rental-intro { max-width:780px; }
+.ets-rentals-page .ets-rental-image { margin-bottom:18px; }
+.ets-rentals-page .ets-rental-image .ets-placeholder { aspect-ratio:4/3; min-height:0; padding:24px; }
+.ets-rentals-page .ets-rental-image img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; }
+.ets-rentals-page .ets-rental-item h3 { font-size:1.25rem; font-weight:700; margin:0 0 12px; }
+.ets-rentals-page .ets-rental-item p { margin:0; }
+.ets-rentals-page .ets-rental-booking .ets-rental-item, .ets-rentals-page .ets-rental-rules .ets-rental-item { border-top:2px solid #b99d64; padding-top:18px; }
+.ets-rentals-page .ets-rental-step-number { display:block; color:#b99d64; font-size:2rem; font-weight:700; line-height:1.2; margin-bottom:12px; }
+.ets-rentals-page .ets-rates-scroll { overflow-x:auto; margin-top:30px; }
+.ets-rentals-page .ets-rates-scroll table { width:100%; min-width:640px; border-collapse:collapse; background:white; }
+.ets-rentals-page .ets-rates-scroll th, .ets-rentals-page .ets-rates-scroll td { padding:16px 20px; border-bottom:1px solid #ddd; vertical-align:top; text-align:right; }
+.ets-rentals-page .ets-rates-scroll thead th { background:#153d6f; color:white; font-size:.875rem; text-transform:uppercase; }
+.ets-rentals-page .ets-rates-scroll th:first-child { text-align:left; width:40%; }
+.ets-rentals-page .ets-rates-scroll tbody th { color:#153d6f; }
+.ets-rentals-page .ets-news-cta p { max-width:720px; }
+.ets-rentals-page .ets-news-cta { background:#f5f1e8; color:#153d6f; border-top:3px solid #b99d64; padding:56px 0; }
+.ets-rentals-page .ets-news-cta h2 { color:#153d6f; }
+.ets-rentals-page .ets-news-cta .ets-button { background:#153d6f; color:white; border-color:#153d6f; }
+.ets-rentals-page .ets-news-cta .ets-button:hover, .ets-rentals-page .ets-news-cta .ets-button:focus-visible { background:#244f82; color:white; border-color:#244f82; }
+.ets-rentals-page .ets-subnav a[href="/rentals"] { text-decoration:underline; text-underline-offset:8px; }
+@media(max-width:991px) {
+ .ets-rentals-page .ets-rental-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .ets-rentals-page .ets-rental-stats .ets-rental-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:640px) {
+ .ets-rentals-page .ets-rental-grid { grid-template-columns:1fr; gap:32px; }
+ .ets-rentals-page .ets-rental-stat { font-size:1.5rem; }
+ .ets-rentals-page .ets-rates-scroll th, .ets-rentals-page .ets-rates-scroll td { padding:12px; }
+}

@@ -1,0 +1,8 @@
+<article{{ attributes.addClass('ets-support-tier').setAttribute('id', ets_anchor) }}>
+  {{ title_prefix }}{{ title_suffix }}
+  <h3 class="ets-kicker">{{ ets_title }}</h3>
+  <p class="ets-support-amount">{{ ets_label }}</p>
+  <ul class="ets-support-benefits">
+    {% for benefit in ets_summary|split('\n') %}{% if benefit|trim %}<li>{{ benefit }}</li>{% endif %}{% endfor %}
+  </ul>
+</article>
