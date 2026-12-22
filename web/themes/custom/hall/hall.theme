@@ -1,9 +1,6 @@
 <?php
 
-
-
 use Drupal\Core\Cache\CacheableMetadata;
-use Drupal\views\Views;
 
 function hall_preprocess_page(&$variables) {
   $variables['layout'] = hall_layout();
@@ -63,31 +60,6 @@ function hall_appointment($person, $group = NULL, $office = NULL) {
   return NULL;
 }
 
-function hall_list($display, $args = []) {
-  [$name, $mode] = explode('_', $display, 2);
-  if ($name === 'people') {
-    $groups = ['past' => 'Past Hall Masters', 'management' => 'Akuafo Hall Management', 'council' => 'Hall Council Members', 'jcr' => 'JCR Executives', 'staff' => 'Officers'];
-    $terms = Drupal::entityTypeManager()->getStorage('taxonomy_term')->loadByProperties(['vid' => 'person_group', 'name' => $groups[$mode]]);
-    if (!$terms) {
-      return [];
-    }
-    array_unshift($args, reset($terms)->id());
-  }
-  $view = Views::getView('hall_' . $name);
-  if (!$view || !$view->access($mode)) {
-    return [];
-  }
-  if ($mode === 'all' && $name === 'news' && ($category = Drupal::request()->query->getInt('category'))) {
-    $args = [$category];
-  }
-  $build = $view->buildRenderable($mode, $args);
-  $build['#view_id'] = $view->id();
-  $build['#view_display_show_admin_links'] = TRUE;
-  $build['#view_display_plugin_id'] = 'block';
-  views_add_contextual_links($build, 'block', $mode);
-  return $build;
-}
-
 function hall_card($node, $group = NULL, $office = NULL, $full = FALSE) {
   $type = $node->bundle();
   $card = ['node' => $node, 'type' => $type, 'title' => $node->label(), 'url' => $node->toUrl()];
@@ -136,16 +108,14 @@ function hall_preprocess_node(&$variables) {
   }
   $type = $n->bundle();
   $variables['c'] = hall_card($n, NULL, NULL, TRUE);
-  $variables['layout'] = hall_layout($n);
+
   if ($type === 'office') {
     $variables['banner'] = hall_media($n->field_banner->entity, 'hero');
 
   }
   $archives = ['news' => 'news', 'event' => 'events', 'newsletter' => 'newsletters', 'announcement' => 'announcements', 'facility' => 'facilities'];
   if (isset($archives[$type])) {
-    $name = $archives[$type];
-
-    $variables['archive'] = $name;
+    $variables['archive'] = $archives[$type];
 
     if ($n->hasField('field_gallery')) {
       foreach ($n->field_gallery->referencedEntities() as $image) {
@@ -157,8 +127,8 @@ function hall_preprocess_node(&$variables) {
   }
 }
 
-function hall_layout($node = NULL) {
-  $alias = $node ? Drupal::service('path_alias.manager')->getAliasByPath('/node/' . $node->id()) : Drupal::service('path.current')->getPath();
+function hall_layout() {
+  $alias = Drupal::service('path.current')->getPath();
   return match (TRUE) {
     $alias === '/home' => 'home',
     $alias === '/jcr' => 'jcr',
@@ -170,16 +140,11 @@ function hall_layout($node = NULL) {
   };
 }
 
-function hall_preprocess_paragraph(&$variables) {
-  $p = $variables['paragraph'];
-  hall_section_variables($variables, $p, $p->getParentEntity());
-}
-
 function hall_section_variables(&$variables, $p, $parent) {
   $type = $p->bundle();
-  $variables['layout'] = $parent && $parent->getEntityTypeId() === 'node' ? hall_layout($parent) : hall_layout();
+  $variables['layout'] = hall_layout();
   if ($p->hasField('field_image')) {
-    $style = in_array($type, ['hero_slide','page_hero']) ? 'hero' : 'gallery';
+    $style = $type === 'page_hero' ? 'hero' : 'gallery';
     $variables['image'] = hall_media($p->field_image->entity, $style);
   }
   if ($p->hasField('field_copy')) {
@@ -194,16 +159,15 @@ function hall_section_variables(&$variables, $p, $parent) {
   }
   if ($type === 'message_spotlight' && ($person = $p->field_person->entity) && $person->access('view')) {
     $variables['c'] = hall_card($person, $p->field_group->target_id);
-    $variables['#cache']['tags'] = $person->getCacheTags();
+
   }
-  if (in_array($type, ['view_embed', 'listing']) && ($display = $p->field_display->value)) {
-    $variables['display'] = $display;
-    $category = $p->field_category->target_id;
-    $variables['listing'] = hall_list($display, $category ? [$category] : []);
-    if ($display === 'news_all') {
-      $variables['categories'] = Drupal::entityTypeManager()->getStorage('taxonomy_term')->loadTree('news_category');
-      $variables['selected'] = Drupal::request()->query->getInt('category');
-    }
+}
+
+function hall_preprocess_views_view(&$variables) {
+  $view = $variables['view'];
+  if ($view->id() === 'hall_news' && $view->current_display === 'page_1') {
+    $variables['categories'] = Drupal::entityTypeManager()->getStorage('taxonomy_term')->loadTree('news_category');
+    $variables['selected'] = Drupal::request()->query->getInt('category');
   }
 }
 
@@ -221,6 +185,17 @@ function hall_preprocess_views_view_unformatted(&$variables) {
   $mode = hall_layout_mode($view, $view->current_display);
   $variables['display'] = substr($view->id(), 5) . '_' . $mode;
   $variables['mode'] = $mode;
+  if ($variables['display'] === 'news_latest') {
+    $headings = Drupal::entityTypeManager()->getStorage('block_content')->loadByProperties(['field_source_key' => '/home/news_latest/heading']);
+    if (($heading = reset($headings)) && $heading->access('view') && !$heading->field_link->isEmpty()) {
+      $item = $heading->field_link->first();
+      $variables['more_news'] = [
+        '#type' => 'link', '#title' => ucwords($item->title ?? ''), '#url' => $item->getUrl(),
+        '#attributes' => ['class' => ['button', 'button--outline']],
+      ];
+      CacheableMetadata::createFromObject($heading)->applyTo($variables['more_news']);
+    }
+  }
   foreach ($view->result as $i => $row) {
     $card = hall_card($row->_entity, $view->args[0] ?? NULL, $view->args[1] ?? NULL);
     $variables['cards'][] = $card;
@@ -239,18 +214,6 @@ function hall_preprocess_views_view_unformatted(&$variables) {
  */
 function hall_block_content_view_alter(&$build, $entity, $display) {
   $build['#cache']['contexts'][] = 'route';
-  hall_paragraph_view_alter($build, $entity, $display);
-}
-
-function hall_paragraph_view_alter(&$build, $entity, $display) {
-  if (in_array($entity->bundle(), ['listing', 'view_embed'])) {
-    $build['#cache']['tags'][] = 'node_list';
-    $build['#cache']['tags'][] = 'taxonomy_term_list';
-    $build['#cache']['contexts'][] = 'url.query_args';
-    if (in_array($entity->field_display->value, ['events_upcoming','events_past','announcements_home'])) {
-      $build['#cache']['max-age'] = 300;
-    }
-  }
   if ($entity->bundle() === 'message_spotlight' && ($person = $entity->field_person->entity)) {
     CacheableMetadata::createFromRenderArray($build)->addCacheableDependency($person)->applyTo($build);
   }

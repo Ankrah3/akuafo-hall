@@ -11,36 +11,20 @@ dependencies:
     - field.field.node.landing_page.field_summary
     - node.type.landing_page
   module:
-    - entity_reference_revisions
-    - hall_layout
     - user
 id: node.landing_page.full
 targetEntityType: node
 bundle: landing_page
 mode: full
 content:
-  field_blocks:
-    type: hall_blocks
-    label: hidden
-    settings: {  }
-    third_party_settings: {  }
-    weight: 1
-    region: content
-  field_sections:
-    type: entity_reference_revisions_entity_view
-    label: hidden
-    settings:
-      view_mode: default
-      link: ''
-    third_party_settings: {  }
-    weight: 1
-    region: content
   links:
     settings: {  }
     third_party_settings: {  }
     weight: 100
     region: content
 hidden:
+  field_blocks: true
   field_needs_review: true
+  field_sections: true
   field_source_key: true
   field_summary: true

@@ -3,6 +3,6 @@ langcode: en
 status: true
 dependencies: {  }
 id: hero_slider
-label: 'Hero slider'
+label: 'Legacy hero slider'
 revision: true
 description: null

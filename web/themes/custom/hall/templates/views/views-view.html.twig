@@ -50,6 +50,8 @@
       {{ header }}
     </div>
   {% endif %}
+  {% if categories %}<form method="get"><label>{{ 'Category'|t }} <select name="category"><option value="0">{{ 'All'|t }}</option>
+        {% for term in categories %}<option value="{{ term.tid }}" {{ selected == term.tid ? 'selected' }}>{{ term.name }}</option>{% endfor %}</select></label><button>{{ 'Apply'|t }}</button></form>{% endif %}
   {% if exposed %}
     <div class="view-filters">
       {{ exposed }}

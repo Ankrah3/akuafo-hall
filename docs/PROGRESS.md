@@ -156,3 +156,7 @@ All 140 requests passed after correcting automatic archive redirects. Compared a
 ## Regions 5: place office staff and related Views with editable return links
 
 Staff cards matched each office. Enabled the Views hide-empty option after detecting headings on single-item archives. Next, retire legacy widgets and test clean installation.
+
+## Regions 6: retire section widgets and remove paragraph and listing render shortcuts
+
+Removed active landing editing and paragraph section rendering. Replaced the duplicate News CTA with the heading block link. Next, final import and browser verification.

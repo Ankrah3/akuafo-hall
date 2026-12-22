@@ -11,7 +11,6 @@ dependencies:
     - node.type.landing_page
   module:
     - field_group
-    - paragraphs
     - path
 third_party_settings:
   field_group:
@@ -39,40 +38,12 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_blocks:
-    type: entity_reference_autocomplete
-    weight: 3
-    region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
-    third_party_settings: {  }
   field_needs_review:
     type: boolean_checkbox
     weight: 4
     region: content
     settings:
       display_label: true
-    third_party_settings: {  }
-  field_sections:
-    type: paragraphs
-    weight: 3
-    region: content
-    settings:
-      title: Paragraph
-      title_plural: Paragraphs
-      edit_mode: closed
-      closed_mode: summary
-      autocollapse: none
-      closed_mode_threshold: 0
-      add_mode: dropdown
-      form_display_mode: default
-      default_paragraph_type: ''
-      features:
-        collapse_edit_all: collapse_edit_all
-        duplicate: duplicate
     third_party_settings: {  }
   field_summary:
     type: string_textarea
@@ -133,4 +104,6 @@ content:
     settings: {  }
     third_party_settings: {  }
 hidden:
+  field_blocks: true
+  field_sections: true
   field_source_key: true

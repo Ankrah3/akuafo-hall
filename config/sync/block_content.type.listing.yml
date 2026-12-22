@@ -3,6 +3,6 @@ langcode: en
 status: true
 dependencies: {  }
 id: listing
-label: Listing
+label: 'Legacy listing'
 revision: true
 description: null

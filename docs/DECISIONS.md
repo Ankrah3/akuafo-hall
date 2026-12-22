@@ -121,3 +121,7 @@ Archive superseded nodes as unpublished revisions to avoid losing editorial hist
 ### Regions 5: place office staff and related Views with editable return links
 
 Use path-scoped related region placements with current-node filters. Block titles use Views labels. Archive return links use reusable link fields so they remain visible when no related records exist.
+
+### Regions 6: retire section widgets and remove paragraph and listing render shortcuts
+
+Keep pre-migration nodes and blocks unpublished, with former fields hidden to preserve revision data. Public pages render only through theme regions and main content. Only appointment paragraphs participate in current content. Existing source field names remain stable.

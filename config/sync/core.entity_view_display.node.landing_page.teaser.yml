@@ -11,22 +11,12 @@ dependencies:
     - field.field.node.landing_page.field_summary
     - node.type.landing_page
   module:
-    - entity_reference_revisions
     - user
 id: node.landing_page.teaser
 targetEntityType: node
 bundle: landing_page
 mode: teaser
 content:
-  field_sections:
-    type: entity_reference_revisions_entity_view
-    label: hidden
-    settings:
-      view_mode: default
-      link: ''
-    third_party_settings: {  }
-    weight: 1
-    region: content
   field_summary:
     type: basic_string
     label: hidden
@@ -42,4 +32,5 @@ content:
 hidden:
   field_blocks: true
   field_needs_review: true
+  field_sections: true
   field_source_key: true

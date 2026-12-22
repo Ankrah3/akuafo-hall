@@ -1,6 +1,0 @@
-<article{{ attributes.addClass(layout ~ '-page') }}>
-  {{ title_prefix }}{{ title_suffix }}
-  {% if layout == 'archive' %}<section class="container listing-section news-archive-section">{% endif %}
-  {{ content|without('links') }}
-  {% if layout == 'archive' %}</section>{% endif %}
-</article>

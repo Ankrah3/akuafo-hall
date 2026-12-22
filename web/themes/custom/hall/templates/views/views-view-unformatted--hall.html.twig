@@ -22,7 +22,7 @@
     {% if (c.type == 'download' or (c.type == 'faq' and not loop.first)) and c.node.field_category.target_id != last_category %}<h2>{{ c.node.field_category.entity.label }}</h2>{% endif %}
     {% set last_category = c.node.field_category.target_id %}
     {{ row.content }}
-    {% if display == 'news_latest' and loop.last and not loop.first %}<a class="button button--outline" href="/news">{{ 'View All News'|t }}</a></div>{% endif %}
+    {% if display == 'news_latest' and loop.last and not loop.first %}{{ more_news }}</div>{% endif %}
   {% endfor %}
 </div>
 {% if display == 'announcements_home' %}<div class="announcement-carousel__dots">{% include '@hall/components/controls.html.twig' with {total:rows|length} %}</div>{% endif %}
