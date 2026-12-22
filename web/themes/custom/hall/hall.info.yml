@@ -12,7 +12,19 @@ regions:
   action: Newsletter
   highlighted: Messages
   section_nav: Section navigation
+  hero: Homepage hero
+  welcome: Homepage welcome
+  news: Homepage news
+  master: Hall Master welcome
+  announcements: Homepage announcements
+  events: Homepage events
+  newsletters: Homepage newsletters
+  facilities: Homepage facilities
+  story: Homepage story
+  banner: Inner page banner
   content: Content
+  sidebar: Sidebar
+  related: Related items
   footer: Footer identity
   explore: Explore
   resources: Student resources

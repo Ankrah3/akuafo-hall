@@ -15,7 +15,10 @@ function hall_preprocess_block(&$variables) {
   $variables['record'] = $variables['elements']['content']['#block_content'] ?? NULL;
   if ($record = $variables['record']) {
     $parent = Drupal::routeMatch()->getParameter('node');
-    if ($record->hasField('field_source_key')) {
+    if ($record->bundle() === 'social_links') {
+      $variables['social_menu'] = Drupal\hall_layout\ReferencedBlockBuilder::buildPlugin('system_menu_block:social');
+    }
+    elseif ($record->hasField('field_source_key')) {
       $variables['component'] = str_replace('_', '-', $record->bundle());
       hall_section_variables($variables, $record, $parent instanceof Drupal\node\NodeInterface ? $parent : NULL);
     }

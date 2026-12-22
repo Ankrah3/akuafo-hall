@@ -2,10 +2,10 @@ uuid: 9f37ca1e-a7fc-4987-9dc0-5a2bff5506ab
 langcode: en
 status: true
 dependencies:
-  config:
-    - system.menu.social
+  content:
+    - 'block_content:social_links:ab372d61-dcae-44cc-bf00-8f935a70c103'
   module:
-    - system
+    - block_content
   theme:
     - hall
 id: hall_connect
@@ -13,13 +13,13 @@ theme: hall
 region: connect
 weight: 11
 provider: null
-plugin: 'system_menu_block:social'
+plugin: 'block_content:ab372d61-dcae-44cc-bf00-8f935a70c103'
 settings:
-  id: 'system_menu_block:social'
-  label: Connect
-  label_display: visible
-  provider: system
-  level: 1
-  depth: 0
-  expand_all_items: false
+  id: 'block_content:ab372d61-dcae-44cc-bf00-8f935a70c103'
+  label: connect
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
 visibility: {  }

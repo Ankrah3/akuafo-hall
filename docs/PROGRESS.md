@@ -136,3 +136,7 @@ Checked archive pages and combined feed. Next, utility pages.
 ## Review B15: migrate utility pages to reusable blocks
 
 Compared router-only pages. Next, global social block and retirement of legacy sections.
+
+## Regions 1: add Hall section regions and shared social block
+
+Verified 79 placements on the 25 source landing pages before replacement. Added homepage regions, banner, sidebar and related. Next, create slide nodes and native Views pages.

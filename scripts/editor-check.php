@@ -1,5 +1,6 @@
 <?php
 
+use Drupal\block_content\Entity\BlockContent;
 use Drupal\node\Entity\Node;
 use Drupal\paragraphs\Entity\Paragraph;
 use Drupal\user\Entity\User;
@@ -14,6 +15,16 @@ try {
   if ($account->hasPermission('administer nodes') || $account->hasPermission('administer site configuration')) {
     throw new RuntimeException('Over-privileged editor');
   }
+  foreach (['page_hero', 'listing', 'hero_slider','feature_split','message_spotlight','rich_text'] as $type) {
+    if (!Drupal::entityTypeManager()->getAccessControlHandler('block_content')->createAccess($type, $account)) {
+      throw new RuntimeException("Cannot create $type block");
+    }
+  }
+  $new = BlockContent::create(['type' => 'listing', 'info' => 'Editor test', 'field_display' => 'news_latest', 'reusable' => TRUE]);
+  if (count($new->validate()) || !$new->get('field_display')->access('edit', $account)) {
+    throw new RuntimeException('Cannot configure listing');
+  }
+  $new->save();
   foreach (['news','event','newsletter','faq','person','landing_page'] as $bundle) {
     if (!Drupal::entityTypeManager()->getAccessControlHandler('node')->createAccess($bundle, $account)) {
       throw new RuntimeException("Cannot create $bundle");
@@ -27,13 +38,18 @@ try {
           throw new RuntimeException("Cannot edit $bundle.$key");
         }
         if ($field->getFieldDefinition()->getType() === 'entity_reference_revisions') {
-          $node->set($key, $bundle === 'landing_page' ? [
-            Paragraph::create(['type' => 'page_hero','field_heading' => $node->label()]),
-            Paragraph::create(['type' => 'view_embed','field_display' => 'news_latest']),
-          ] : [Paragraph::create(['type' => 'appointment','field_role' => $field->entity->field_role->value,'field_group' => $field->entity->field_group->target_id])]);
+          $node->set($key, [Paragraph::create(['type' => 'appointment','field_role' => $field->entity->field_role->value,'field_group' => $field->entity->field_group->target_id])]);
         }
         else {
           $node->set($key, $field->getValue());
+        }
+      }
+    }
+    if ($bundle === 'landing_page') {
+      $node->field_blocks->appendItem($new);
+      foreach ($node->field_blocks->referencedEntities() as $block) {
+        if (!$block->access('update', $account)) {
+          throw new RuntimeException("Cannot edit " . $block->label());
         }
       }
     }

@@ -11,7 +11,19 @@
 {{ page.highlighted }}
 <main id="main-content">
   {% if page.section_nav.hall_about %}{{ page.section_nav }}{% endif %}
+  {{ page.hero }}
+  {{ page.welcome }}
+  {{ page.news }}
+  {{ page.master }}
+  {{ page.announcements }}
+  {{ page.events }}
+  {{ page.newsletters }}
+  {{ page.facilities }}
+  {{ page.story }}
+  {{ page.banner }}
   {{ page.content }}
+  {% if page.sidebar %}<aside>{{ page.sidebar }}</aside>{% endif %}
+  {{ page.related }}
 </main>
 <footer class="site-footer">
   <div class="container footer-grid">

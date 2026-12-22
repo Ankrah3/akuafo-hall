@@ -101,3 +101,7 @@ Listing blocks choose the existing live Views displays including the empty downl
 ### Review B15: migrate utility pages to reusable blocks
 
 Contact references the existing address and enquiry blocks directly. Remove their redundant path placements.
+
+### Regions 1: add Hall section regions and shared social block
+
+No docs/reference-grasag export was present. Public GRASAG markup shows hero, content, footer, nav-main, top-bar, block_1 and page_1. Preserve existing Hall header and footer identifiers. Use hero, welcome, news, master, announcements, events, newsletters, facilities and story in mirror order. The latest brief supersedes ordered references.

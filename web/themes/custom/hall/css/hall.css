@@ -93,3 +93,11 @@ html { scroll-padding-top: var(--drupal-displace-offset-top, 0px); }
 .primary-navigation .contextual ul.contextual-links { display: none; }
 .primary-navigation .contextual.open ul.contextual-links { display: block; }
 .primary-navigation .contextual li { display: block; }
+.university-socials .hall-block--block-content {
+  display: flex;
+  align-items: center;
+  gap: inherit;
+}
+.story-page .hall-block:has(.story-hero) + .hall-block .story-chapter {
+  margin-top: clamp(40px,8vw,110px);
+}

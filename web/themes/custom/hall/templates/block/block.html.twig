@@ -29,7 +29,12 @@
       <button class="button" type="submit">{{ record.field_button.value }}</button>
     </form>
   </section>
-{% elseif block_id == 'hall_connect' %}
-  <div class="social-links footer-socials">{{ content }}</div>
+{% elseif social_menu %}
+  {% if block_id == 'hall_connect' %}
+    <h2>{{ record.field_heading.value }}</h2>
+    <div class="social-links footer-socials">{{ social_menu }}</div>
+  {% else %}
+    {{ social_menu }}
+  {% endif %}
 {% else %}{{ content }}{% endif %}
 </div>

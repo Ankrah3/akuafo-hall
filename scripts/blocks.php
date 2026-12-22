@@ -9,6 +9,7 @@ $specs = [
   'contact_info' => 'address:string_long email:email phone map:link needs_review:boolean',
   'brand_tagline' => 'description:string_long motto copyright',
   'enquiry' => 'heading instructions:string_long button contact:block_content/contact_info',
+  'social_links' => 'heading',
 ];
 foreach ($specs as $name => $spec) {
   if (!BlockContentType::load($name)) {
@@ -26,6 +27,9 @@ foreach ($specs as $name => $spec) {
   }
   if ($name === 'contact_info') {
     $block->set('field_needs_review', 1);
+  }
+  if ($name === 'social_links') {
+    $block->set('field_heading', $footer['connect_heading']);
   }
   $block->save();
   if ($name === 'contact_info') {
