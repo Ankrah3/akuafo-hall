@@ -44,14 +44,30 @@
 
 /* Keep a lone upcoming event compact on wide screens. */
 @media (min-width: 760px) {
-  .hall-feed-card:only-child:has(.hall-feed-card__photo) {
+  .events-section .hall-feed-card:only-child:has(.hall-feed-card__photo) {
     display: grid;
     grid-template-columns: 40% 1fr;
     align-items: center;
   }
-  .hall-feed-card:only-child .hall-feed-card__photo { height: 100%; }
-  .hall-feed-card:only-child .hall-feed-card__photo img {
+  .events-section .hall-feed-card:only-child .hall-feed-card__photo { height: 100%; }
+  .events-section .hall-feed-card:only-child .hall-feed-card__photo img {
     height: 100%;
     border-radius: 7px 0 0 7px;
   }
+}
+
+/* Keep the same card width when a third story joins the row. */
+@media (min-width: 1024px) {
+  .news-section .hall-feed {
+    --news-gap: clamp(20px, 2.4vw, 32px);
+    display: flex;
+    justify-content: center;
+    gap: var(--news-gap);
+  }
+  .news-section .hall-feed-card {
+    flex: 0 0 calc((100% - 2 * var(--news-gap)) / 3);
+    min-width: 0;
+  }
+  .news-section .hall-feed-card__body { padding: 22px; }
+  .news-section .hall-feed-card h3 { font-size: 1.35rem; }
 }

@@ -188,3 +188,7 @@ Changed the CTA banner label to Text and verified it through the homepage pencil
 ## Homepage news and event cards
 
 Switched both placed block_1 displays to Views fields with a three-item cap. Verified two published News cards and zero eligible Events. A temporary in-memory cutoff rendered the archived event with its venue, without altering content or the live date filter. The news grid passed at 360, 768 and 1280 pixels. Both roles opened Edit on both cards. Homepage comparison, config export and config status passed. No sample content was added. Publishing an eligible Event fills the list automatically.
+
+## Smaller homepage news cards
+
+Verified the two live stories and a browser-only preview of a third. Cards measured 312px at 1024px and 380px at 1280px with both counts. Checked the stacked phone and two-column tablet layouts. No content changed. Configuration export and status passed.
