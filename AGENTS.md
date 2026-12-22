@@ -214,3 +214,7 @@ The theme is a clone of an older UG "school" theme.
 - All configuration is exported in `config/sync` and the site can be rebuilt from `composer install`, `drush site:install --existing-config`, and the import command.
 - The site visually and structurally matches the reference site on desktop and mobile.
 - Placeholders are flagged, nothing is invented, and docs are written.
+
+## Reference site (local copy)
+
+The reference site is mirrored locally in `docs/reference-site/`. **Use this folder as the source of truth for Phase 0 and for content import.** Do not rely on internet access. Images, CSS and fonts are in the same folder. Copy the assets you need from there into Drupal.

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://akuafo-hall.vercel.app/sitemap.xml
