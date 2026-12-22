@@ -6,6 +6,7 @@ dependencies:
     - block_content.type.brand_tagline
     - block_content.type.contact_info
     - block_content.type.enquiry
+    - core.entity_view_display.node.landing_page.full
     - filter.format.basic_html
     - media.type.document
     - media.type.image
@@ -28,6 +29,7 @@ dependencies:
     - contextual
     - file
     - filter
+    - layout_builder
     - media
     - node
     - path
@@ -48,6 +50,7 @@ permissions:
   - 'access files overview'
   - 'access media overview'
   - 'access toolbar'
+  - 'configure editable landing_page node layout overrides'
   - 'create announcement content'
   - 'create article content'
   - 'create document media'

@@ -72,3 +72,7 @@ Rendered original Views rows and Drupal title attachments. Next, verify the edit
 ## Review A4: verify authenticated toolbar and contextual actions
 
 Chromium loaded / and /news as both Administrator and Content editor. Both displayed the toolbar above the header and pencils on custom blocks, Views and nodes. QA sessions closed and accounts blocked. A pre-migration backup passed gzip validation. Next, enable Layout Builder.
+
+## Review B1: enable core Layout Builder on eight full displays
+
+Enabled overrides on landing pages and limited editor layout permission to pages they can edit. Next, replace automatically generated detail displays.

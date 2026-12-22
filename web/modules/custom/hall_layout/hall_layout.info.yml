@@ -3,6 +3,7 @@ type: module
 description: Editing links and contextual lists for Akuafo Hall.
 core_version_requirement: ^10.6
 dependencies:
+  - drupal:layout_builder
   - drupal:contextual
   - drupal:views_ui
   - drupal:block_content

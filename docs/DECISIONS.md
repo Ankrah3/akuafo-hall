@@ -37,3 +37,7 @@ Each card uses its node render array with per-display context. The editor View a
 ### Review A4: verify authenticated toolbar and contextual actions
 
 Test Drupal Edit mode and count rendered trigger buttons by contextual group, including combined block and block_content groups. Keep single-use logins out of files.
+
+### Review B1: enable core Layout Builder on eight full displays
+
+Core one-column sections cover the mirror. Editors can override landing pages only. Offices also get a default because every unit uses the same banner, remit and roster.

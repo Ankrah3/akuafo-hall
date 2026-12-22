@@ -16,8 +16,125 @@ dependencies:
     - node.type.news
   module:
     - datetime
+    - layout_builder
     - text
     - user
+third_party_settings:
+  layout_builder:
+    enabled: true
+    allow_custom: false
+    sections:
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: ''
+        components:
+          875152d9-f764-4fec-9c0b-2541eeea7e27:
+            uuid: 875152d9-f764-4fec-9c0b-2541eeea7e27
+            region: content
+            configuration:
+              id: 'field_block:node:news:field_photo'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_label
+                label: hidden
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+          06b6daef-99a3-471f-a905-cc63df8a73d0:
+            uuid: 06b6daef-99a3-471f-a905-cc63df8a73d0
+            region: content
+            configuration:
+              id: 'field_block:node:news:field_published'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: datetime_default
+                label: hidden
+                settings:
+                  timezone_override: ''
+                  format_type: medium
+                third_party_settings: {  }
+            weight: 1
+            additional: {  }
+          83cbb04c-c5ce-417e-b4b1-14497bd10c97:
+            uuid: 83cbb04c-c5ce-417e-b4b1-14497bd10c97
+            region: content
+            configuration:
+              id: 'field_block:node:news:field_summary'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: basic_string
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 2
+            additional: {  }
+          f1ad182a-7708-4fa5-bb56-e496f5f5a4be:
+            uuid: f1ad182a-7708-4fa5-bb56-e496f5f5a4be
+            region: content
+            configuration:
+              id: 'field_block:node:news:field_copy'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: text_default
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 3
+            additional: {  }
+          c44b76e9-a7b2-4084-b976-95d1656871ff:
+            uuid: c44b76e9-a7b2-4084-b976-95d1656871ff
+            region: content
+            configuration:
+              id: 'field_block:node:news:field_gallery'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_label
+                label: hidden
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 4
+            additional: {  }
+          86723d73-1fb1-42be-8b3e-46861cc0cecd:
+            uuid: 86723d73-1fb1-42be-8b3e-46861cc0cecd
+            region: content
+            configuration:
+              id: 'field_block:node:news:field_category'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_label
+                label: hidden
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 5
+            additional: {  }
+          92824c62-4647-4ec3-aae9-bef85e319db5:
+            uuid: 92824c62-4647-4ec3-aae9-bef85e319db5
+            region: content
+            configuration:
+              id: 'extra_field_block:node:news:links'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+            weight: 6
+            additional: {  }
+        third_party_settings: {  }
 id: node.news.full
 targetEntityType: node
 bundle: news

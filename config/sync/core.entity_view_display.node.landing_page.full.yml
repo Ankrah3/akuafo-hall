@@ -11,7 +11,61 @@ dependencies:
     - node.type.landing_page
   module:
     - entity_reference_revisions
+    - layout_builder
     - user
+third_party_settings:
+  layout_builder:
+    enabled: true
+    allow_custom: true
+    sections:
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: ''
+        components:
+          16ec6a4f-55b0-4158-bc87-d426e3fef6b7:
+            uuid: 16ec6a4f-55b0-4158-bc87-d426e3fef6b7
+            region: content
+            configuration:
+              id: 'field_block:node:landing_page:field_summary'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: basic_string
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+          5119c803-51bb-4268-93bf-ecd50b85b53d:
+            uuid: 5119c803-51bb-4268-93bf-ecd50b85b53d
+            region: content
+            configuration:
+              id: 'field_block:node:landing_page:field_sections'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_revisions_entity_view
+                label: hidden
+                settings:
+                  view_mode: default
+                  link: ''
+                third_party_settings: {  }
+            weight: 1
+            additional: {  }
+          303a7194-540a-4920-8e07-7823a55cb02b:
+            uuid: 303a7194-540a-4920-8e07-7823a55cb02b
+            region: content
+            configuration:
+              id: 'extra_field_block:node:landing_page:links'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+            weight: 2
+            additional: {  }
+        third_party_settings: {  }
 id: node.landing_page.full
 targetEntityType: node
 bundle: landing_page

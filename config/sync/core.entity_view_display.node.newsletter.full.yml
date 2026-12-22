@@ -15,8 +15,125 @@ dependencies:
     - node.type.newsletter
   module:
     - datetime
+    - layout_builder
     - text
     - user
+third_party_settings:
+  layout_builder:
+    enabled: true
+    allow_custom: false
+    sections:
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: ''
+        components:
+          189c7705-98c6-4a22-8319-5062a9d4274b:
+            uuid: 189c7705-98c6-4a22-8319-5062a9d4274b
+            region: content
+            configuration:
+              id: 'field_block:node:newsletter:field_issue'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: datetime_default
+                label: hidden
+                settings:
+                  timezone_override: ''
+                  format_type: medium
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+          0237887f-01f5-4eaf-8d82-55417bc5378c:
+            uuid: 0237887f-01f5-4eaf-8d82-55417bc5378c
+            region: content
+            configuration:
+              id: 'field_block:node:newsletter:field_photo'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_label
+                label: hidden
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 1
+            additional: {  }
+          c090df80-4f6c-47a0-8401-ac00f05c4958:
+            uuid: c090df80-4f6c-47a0-8401-ac00f05c4958
+            region: content
+            configuration:
+              id: 'field_block:node:newsletter:field_series'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: string
+                label: hidden
+                settings:
+                  link_to_entity: false
+                third_party_settings: {  }
+            weight: 2
+            additional: {  }
+          08bacfcc-cff9-4beb-b823-7a2e07a34afb:
+            uuid: 08bacfcc-cff9-4beb-b823-7a2e07a34afb
+            region: content
+            configuration:
+              id: 'field_block:node:newsletter:field_summary'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: basic_string
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 3
+            additional: {  }
+          c59e9566-b6ad-426c-83bc-fed8d15ce5b8:
+            uuid: c59e9566-b6ad-426c-83bc-fed8d15ce5b8
+            region: content
+            configuration:
+              id: 'field_block:node:newsletter:field_copy'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: text_default
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 4
+            additional: {  }
+          4acf569d-3bcb-4478-8d00-f293c332ee92:
+            uuid: 4acf569d-3bcb-4478-8d00-f293c332ee92
+            region: content
+            configuration:
+              id: 'field_block:node:newsletter:field_pdf'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_label
+                label: hidden
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 5
+            additional: {  }
+          96983fce-7b50-4ba1-adc3-48d84a45c6f9:
+            uuid: 96983fce-7b50-4ba1-adc3-48d84a45c6f9
+            region: content
+            configuration:
+              id: 'extra_field_block:node:newsletter:links'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+            weight: 6
+            additional: {  }
+        third_party_settings: {  }
 id: node.newsletter.full
 targetEntityType: node
 bundle: newsletter
