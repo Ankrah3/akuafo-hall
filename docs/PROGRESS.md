@@ -7,3 +7,7 @@ Read the approved inventory and model. Drupal 10.6.24 is installed with Hall and
 ## Phase 2.1: enable modules and configure responsive media
 
 Installed dependencies and verified image and document types. Composer reported six advisories to inspect during QA. Next, vocabularies and terms.
+
+## Phase 2.2: create vocabularies and seed roster groups
+
+Created six vocabularies. Only roster groups and Common questions had source terms. Next, content types and displays.

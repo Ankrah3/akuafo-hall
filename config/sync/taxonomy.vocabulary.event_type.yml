@@ -1,0 +1,9 @@
+uuid: 85bb3223-7170-4059-b2c6-4512f3fea9cf
+langcode: en
+status: true
+dependencies: {  }
+name: 'Event type'
+vid: event_type
+description: null
+weight: 0
+new_revision: false

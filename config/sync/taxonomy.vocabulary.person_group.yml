@@ -1,0 +1,9 @@
+uuid: 36bd7a1b-7b37-441f-ad74-796778e819a1
+langcode: en
+status: true
+dependencies: {  }
+name: 'Person group'
+vid: person_group
+description: null
+weight: 0
+new_revision: false

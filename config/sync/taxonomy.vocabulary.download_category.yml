@@ -1,0 +1,9 @@
+uuid: 3040e3d2-e96c-4cdd-bf4c-0c39c7be0063
+langcode: en
+status: true
+dependencies: {  }
+name: 'Download category'
+vid: download_category
+description: null
+weight: 0
+new_revision: false

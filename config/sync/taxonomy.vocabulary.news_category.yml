@@ -1,0 +1,9 @@
+uuid: 44be7708-68cc-4392-8410-886e8cc99237
+langcode: en
+status: true
+dependencies: {  }
+name: 'News category'
+vid: news_category
+description: null
+weight: 0
+new_revision: false
