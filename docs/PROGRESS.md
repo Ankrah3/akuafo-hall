@@ -244,3 +244,7 @@ Added the supplied JPEG to the workspace and linked Media 37 to the Academic and
 ## Newsletter heading inside the View
 
 Moved the heading and archive link to the homepage newsletter View. Confirmed a single heading and link inside the View at 360, 768 and 1280 px. Clicking the link opens the archive with its PDF download. The homepage comparison, 25 route checks, cache rebuild, configuration export and status passed. Ready for review.
+
+## Newsletter photo fit
+
+Verified the homepage image fills the entire card width at 360 and 1280 px. Archive photo, issue page, PDF, configuration export and status checks passed. Next, update the homepage Facilities View.

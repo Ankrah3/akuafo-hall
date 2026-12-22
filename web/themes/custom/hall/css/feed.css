@@ -50,10 +50,6 @@
   .hall-feed-card h3 { font-size: 1.35rem; }
 }
 
-.home-newsletters .hall-feed-card__photo img {
-  object-fit: contain;
-  background: var(--surface);
-}
 .hall-feed-card__series {
   display: grid;
   place-items: center;

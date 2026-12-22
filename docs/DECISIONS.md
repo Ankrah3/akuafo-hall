@@ -205,3 +205,7 @@ Store the supplied courtyard photograph in docs/assets-raw and reference it thro
 ### Newsletter heading and archive link
 
 Use the native Title and More link settings of hall_newsletters block_1. Target the page_1 display and keep the link visible even with fewer than three issues. Disable hall_home_09 and preserve its library record and the other placement IDs. The archive retains its independent title.
+
+### Full-width newsletter photo
+
+Use the shared card image crop on the homepage so the photo fills the 16:9 frame. The original square Media file and the archive and issue page displays remain unchanged.
