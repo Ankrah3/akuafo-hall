@@ -256,3 +256,7 @@ Verified four homepage cards, one heading and a right-aligned 16–18 px All fac
 ## Facility descriptions
 
 Saved new revisions for Chapel, Reading Room and TV Room. Verified the three detail pages, all five descriptions on the Facilities listing and the first four facilities on the homepage. Extraction, cache rebuild, configuration export and status checks passed. Ready for review.
+
+## Story edit form
+
+Renamed Copy to Text on Feature split blocks. Verified the homepage story form shows Text with the existing value, the public homepage comparison passes and Drupal configuration is clean. Ready for review.

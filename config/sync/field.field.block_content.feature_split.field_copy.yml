@@ -11,7 +11,7 @@ id: block_content.feature_split.field_copy
 field_name: field_copy
 entity_type: block_content
 bundle: feature_split
-label: Copy
+label: Text
 description: ''
 required: false
 translatable: true

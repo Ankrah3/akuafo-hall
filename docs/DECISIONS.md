@@ -217,3 +217,7 @@ Keep four facilities in weight order. Replace the staggered photos with equal ca
 ### Approved facility descriptions
 
 Store the approved Chapel, Reading Room and TV Room text in each existing Facility’s Copy field. Keep the additions in docs/import-data/facility-descriptions.json so extraction preserves them alongside the original mirror content. Retain the homepage limit and display order.
+
+### Story text label
+
+Use Text for the formatted field on the Feature split block type shared by the homepage story, About and Our Story. Keep field_copy as the machine name so existing values and import mappings remain intact.
