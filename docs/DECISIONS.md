@@ -185,3 +185,7 @@ Use one reusable Homepage announcements block in hall_home_06. The block referen
 ### Homepage announcement background
 
 Use the theme’s existing hall green (#075b3a) behind the announcements to match the homepage buttons. Keep the white text and carousel controls.
+
+### Navigation and newsletter heading
+
+Use hall green for the main menu underline on hover and for the active page. Remove the decorative rule beside Latest Newsletters and use the same responsive link size and alignment as News and Events.

@@ -224,3 +224,7 @@ Replaced the homepage View placement with one reusable block referencing all thr
 ## Homepage announcement background
 
 Applied hall green and verified white text, button and carousel controls at 360, 768 and 1280 px. Drupal cache rebuild, config export and status passed. Ready for review.
+
+## Menu underline and newsletter heading
+
+Verified green hover lines on all five main menu links, the removed heading rule and matching 16–18 px View all links at 360, 768 and 1280 px. Drupal export and status passed. Next, switch the homepage newsletter cards to Views fields.
