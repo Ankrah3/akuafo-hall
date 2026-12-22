@@ -212,3 +212,7 @@ Verified the green role on the homepage and Management page and the green View f
 ## Homepage News and Events links and event visibility
 
 Verified the right edges and larger link text at 360, 768 and 1280 px. Both Views rendered the expected cards, two news articles and Christmas Around the Fountain. The event link matches /events. Homepage comparison, cache rebuild, configuration export and status passed. Ready for review.
+
+## News and Event detail pages
+
+Disabled the four More and View all placements and updated the placement script and review checklist. Clicked both news titles and the event title in Chromium and confirmed the detail pages omit those blocks. Homepage links and archive entries remain available. Cache rebuild, export and configuration status passed. Ready for review.

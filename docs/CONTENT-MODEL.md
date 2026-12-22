@@ -24,7 +24,7 @@ Fields are logical names. `?` means optional, `[]` means multiple in editorial o
 | `person` | Title = display name or supplied role placeholder, portrait?, short bio?, bio? (formatted), appointments[] | Full linked profile, static card, linked card and welcome. Bio can be empty. |
 | `office` | Title = office name, card image?, banner?, summary, responsibilities (formatted), weight (integer) | Directory card and detail with Officers View. |
 | `facility` | Title, image, summary?, body? (formatted), facility type? (term), weight | Grid and detail. Use a short body as the summary fallback. Only Library and IT Lab have copy. |
-| `news` | Publication date, summary?, body (formatted), lead image?, gallery[]?, news category? (term), featured (boolean) | Homepage cards, archive, related items and full article. Derive excerpts when absent. |
+| `news` | Publication date, summary?, body (formatted), lead image?, gallery[]?, news category? (term), featured (boolean) | Homepage cards, archive and full article. Derive excerpts when absent. |
 | `event` | Start, end? (date/time), venue?, summary?, body (formatted), image?, gallery[]?, event type? (term), registration link? | Event card and detail. Keep publication and occurrence dates independent. |
 | `announcement` | Publication date, summary?, body (formatted), image?, display start?, expiry?, pin to home (boolean), weight? | Rotating notice, archive and detail. Use Hall crest fallback for empty card images. |
 | `newsletter` | Issue date, series label, summary?, body (formatted), cover?, PDF (document) | Home teaser, branded library card and issue detail use one document. |
@@ -114,7 +114,7 @@ The Main content block renders each Views page or detail node. The other pages u
 
 | View | Displays, fields and selection |
 |---|---|
-| `news` | `latest` up to three, featured first then newest, equal cards using Views fields on block_1. `all` at /news newest first with pager and category filter when populated. `related` on stories and `combined` on /news-events. Image, title, date, excerpt and link by mode. |
+| `news` | `latest` up to three, featured first then newest, equal cards using Views fields on block_1. `all` at /news newest first with pager and category filter when populated. `combined` on /news-events. Image, title, date, excerpt and link by mode. |
 | `events` | `block_1` shows the first three published events by descending start date using Views fields, `all` at /events includes past events, `past` newest past first, `combined` on /news-events. Title, image, date, venue, excerpt and link. Preserve the captured event in the archive after it passes. |
 | `announcements` | `home` pinned within optional start and expiry bounds, weight then newest. Mark the three displayed notices for home. `all` at /announcements, `related` and `combined` at /news-events use publication order. Title, date, excerpt, optional image and link. |
 | `newsletters` | `latest` one on home, `all` at /newsletters by descending issue date. Series, title, cover or branding, date, summary, detail and PDF links by mode. |
@@ -124,7 +124,7 @@ The Main content block renders each Views page or detail node. The other pages u
 | `faqs` | `all` at /faqs grouped by category and ordered by weight, optional category argument for reuse. Question and answer. |
 | `downloads` | `all` at /forms-downloads grouped by category then weight. Title, description, updated date and document link. Empty in mirror. |
 
-Related displays exclude the current entity and return up to three same-type cards. The generic router also supports More Events and More Newsletters when a second item exists. Use equivalent related displays then. Combined displays show linked cards with up to 160 characters of summary. Related excerpts use up to 120 characters.
+Related displays exclude the current entity and return up to three same-type cards. News and Event detail pages have their related lists and archive links disabled. Combined displays show linked cards with up to 160 characters of summary. Related excerpts use up to 120 characters.
 
 ## URL and import decisions
 

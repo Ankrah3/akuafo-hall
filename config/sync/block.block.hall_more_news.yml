@@ -1,6 +1,6 @@
 uuid: 553e7706-d455-42f0-a835-0fe7835830a5
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - views.view.hall_news

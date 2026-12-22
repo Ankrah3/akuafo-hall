@@ -33,13 +33,14 @@ for key, node in (data["items"] | data["pages"]).items():
         compare = ["banner, remit and officer links", *staff]
         views.append("hall_people-staff")
         placements.append("related → hall_officers")
+    elif kind in ("news", "event"):
+        compare = ["lead photo and story paragraphs" if kind == "news" else "10 December 2026, Quadrangle, lead image and copy"]
+        compare.append("no More or View all blocks")
     elif not sections:
-        views.append("hall_"+dict(news="news", facility="facilities", newsletter="newsletters", event="events", announcement="announcements")[kind]+"-related")
+        views.append("hall_"+dict(facility="facilities", newsletter="newsletters", announcement="announcements")[kind]+"-related")
         group = views[-1][5:-8]
         placements.append(f"related → hall_more_{group}, hall_return_{group}")
-        compare = [dict(news="lead photo, story paragraphs and other article",
-                        facility="photo, available description and three related cards",
-                        event="10 December 2026, Quadrangle, lead image and copy",
+        compare = [dict(facility="photo, available description and three related cards",
                         newsletter="issue introduction and sample PDF",
                         announcement="starter copy, two other notices and archive link")[kind]]
     notes = {
@@ -62,7 +63,8 @@ for key, node in (data["items"] | data["pages"]).items():
         "/news-events":"2 articles, 1 event and 3 notices",
         "/forms-downloads":"retain starter copy and no invented files",
     }
-    compare.append(notes.get(path,"check body, spacing and return links"))
+    if kind not in ("news", "event"):
+        compare.append(notes.get(path,"check body, spacing and return links"))
     if path == "/management/offices/68":
         compare.append("retain conflicting bursary description")
     row = (kind, "<br>".join(placements) or "content → hall_main", ", ".join(dict.fromkeys(paragraphs)) or "—", ", ".join(views) or "—", node["title"]+" · "+" · ".join(dict.fromkeys(compare)))

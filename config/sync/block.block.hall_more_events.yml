@@ -1,6 +1,6 @@
 uuid: 93ab8ab4-81d3-4ea8-95bc-71400c1801d5
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - views.view.hall_events

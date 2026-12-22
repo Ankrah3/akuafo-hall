@@ -173,3 +173,7 @@ Use the theme’s green for the Hall Master role on both welcome placements. Sco
 ### Homepage Events listing
 
 Show the first three published events in the same descending start-date order as /events, including past dates. Use “Events” for the editable homepage heading so a past event is accurately described. Keep the original import key and UUID to update the existing block in place. Both homepage listing links share right alignment and responsive 16–18 px text.
+
+### News and Event detail pages
+
+Disable the two related lists and two archive link placements in Block layout. Keep the reusable Views and block content available. Homepage links, archives and related blocks for other types stay in place.

@@ -6,7 +6,7 @@ Sign in as a Content editor and open **Content → Add content**. Use the releva
 
 | Choose | Fill in | Where it appears |
 |---|---|---|
-| News | Publication date, copy, photo and optional summary, category and gallery. Mark Featured for priority. | Latest News, /news and related articles |
+| News | Publication date, copy, photo and optional summary, category and gallery. Mark Featured for priority. | Latest News and /news |
 | Event | Start in Accra time, optional end, venue, copy, photo and registration link | /events and the homepage Events section for the three latest start dates |
 | Newsletter | Issue date, series, summary, copy, optional cover and a PDF from Document Media | /newsletters and the newest issue on home |
 | Announcement | Publication date, copy and optional image. Pin to home and set optional start and expiry. | /announcements, related notices and the home carousel within the display window |
@@ -36,7 +36,7 @@ Search Content for the name before creating a Person. Enter the portrait and bio
 ## Edit a page in place
 
 1. Open a public page while signed in. Hover over the section or turn on **Edit** in the toolbar. Use the pencil on a block for text and links, or the pencil on a card to edit the underlying record.
-2. For a heading or **View all** link, edit the **Section heading** block. Change the heading, link text and destination. For a detail-page return link, edit the block below the related list.
+2. For a heading or **View all** link, edit the **Section heading** block. Change the heading, link text and destination. News and Event detail pages omit the related list and return link. On other detail pages, edit the return link below the related list.
 3. Use **Manage listed content** on a View to find records. Administrators also have **Edit view** for filters, ordering and limits.
 4. Use the homepage banner pencil and choose **Edit**. The **Banner slides** table shows each picture. Choose **Edit** beside a slide, change its photo using Media Library and update the row. Repeat for other pictures, drag rows to reorder them and **Save** the banner. You can create a slide here or select an existing one. Removing a row keeps the slide and its Media for reuse. The **Interval** is in milliseconds (7000 is seven seconds).
 5. Use **Content → Blocks** to find a library block by description. The Hall Master spotlight, Leadership banner, address and social links appear in several places. Check the [placement checklist](REVIEW-CHECKLIST.md) before changing shared material.
