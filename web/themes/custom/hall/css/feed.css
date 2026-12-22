@@ -66,3 +66,20 @@
   display: inline-block;
   margin-top: 16px;
 }
+
+.facilities .hall-feed {
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(16px, 1.75vw, 24px);
+}
+.facilities .hall-feed-card__photo img { aspect-ratio: 4 / 3; }
+.facilities .hall-feed-card h3 {
+  margin: 0;
+  color: var(--hall-green);
+}
+.facilities .hall-feed-card p { margin-top: 12px; }
+@media (min-width: 640px) {
+  .facilities .hall-feed { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1100px) {
+  .facilities .hall-feed { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}

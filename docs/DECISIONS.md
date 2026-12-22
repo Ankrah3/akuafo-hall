@@ -209,3 +209,7 @@ Use the native Title and More link settings of hall_newsletters block_1. Target 
 ### Full-width newsletter photo
 
 Use the shared card image crop on the homepage so the photo fills the 16:9 frame. The original square Media file and the archive and issue page displays remain unchanged.
+
+### Facilities homepage View
+
+Keep four facilities in weight order. Replace the staggered photos with equal cards using the View’s Photo, Title and optional Copy fields. Show four columns on wide screens, two on tablets and one on phones. Keep the title and More link in block_1 and disable the separate heading placement. Use page_1 for the All facilities destination.

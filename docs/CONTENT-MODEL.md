@@ -101,7 +101,7 @@ Use responsive hero sizes, card, thumbnail, portrait and gallery derivatives. Ke
 | `university`, `networks`, `header`, `action` | University menu, shared Social links, main navigation and newsletter CTA |
 | `highlighted`, `section_nav` | Messages and tabs, About or Leadership menu |
 | `hero`, `welcome`, `news`, `master` | Homepage banner block, introduction CTA, News heading and View, shared Hall Master spotlight |
-| `announcements`, `events`, `newsletters`, `facilities`, `story` | Selected notices, events, newsletters, facilities and illustrated story. The newsletter View owns its heading and archive link. Events and Facilities use heading blocks. |
+| `announcements`, `events`, `newsletters`, `facilities`, `story` | Selected notices, events, newsletters, facilities and illustrated story. The Newsletter and Facilities Views own their headings and archive links. Events uses a separate heading block. |
 | `banner`, `content`, `sidebar`, `related` | Inner banner, page blocks and system main content, optional sidebar, staff or related View and return link |
 | `footer`, `explore`, `resources`, `connect`, `closing`, `copyright` | Identity and address, menu columns, social menu, motto and copyright |
 
@@ -119,7 +119,7 @@ The Main content block renders each Views page or detail node. The other pages u
 | `events` | `block_1` shows the first three published events by descending start date using Views fields, `all` at /events includes past events, `past` newest past first, `combined` on /news-events. Title, image, date, venue, excerpt and link. Preserve the captured event in the archive after it passes. |
 | `announcements` | `home` pinned within optional start and expiry bounds, weight then newest. This display is unplaced. The homepage uses a custom block. `all` at /announcements, `related` and `combined` at /news-events use publication order. Title, date, excerpt, optional image and link. |
 | `newsletters` | `block_1` up to three published issues using Views fields in the shared News and Events card grid. The View title and always-visible More link to page_1 render above the cards, `all` at /newsletters by descending issue date. Series, title, cover or branding, date, summary, detail and PDF links by mode. |
-| `facilities` | `home` first four by weight, `all` five at /about/facilities, `related` on details. Image, title and optional description. Keep grid cards unlinked. |
+| `facilities` | `block_1` first four by weight with the View title, More link to page_1 and equal cards using Views fields, `all` five at /about/facilities, `related` on details. Image, title and optional description. Keep grid cards unlinked. |
 | `people` | Join published people to current appointment revisions. `management`, `council`, `jcr`, `past` filter by group. `staff` requires current office ID and Officers group. Sort each by appointment weight, past by start year then weight. Show contextual name, photo, role or tenure and allowed profile link. Exclude the spotlight president from the JCR grid. |
 | `offices` | `all` at /management/offices by weight. Card image, name, summary, detail link. |
 | `faqs` | `all` at /faqs grouped by category and ordered by weight, optional category argument for reuse. Question and answer. |

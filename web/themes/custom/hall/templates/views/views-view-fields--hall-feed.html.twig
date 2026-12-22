@@ -5,7 +5,8 @@
   <div class="hall-feed-card__series">{{ fields.field_series.content }}</div>
 {% endif %}
 <div class="hall-feed-card__body">
-  <div class="hall-feed-card__date">{{ fields.field_published.content ?? fields.field_start.content ?? fields.field_issue.content }}</div>
+  {% set date = fields.field_published.content ?? fields.field_start.content ?? fields.field_issue.content ?? null %}
+  {% if date %}<div class="hall-feed-card__date">{{ date }}</div>{% endif %}
   {% if fields.field_venue %}<div class="hall-feed-card__venue">{{ fields.field_venue.content }}</div>{% endif %}
   <h3>{{ fields.title.content }}</h3>
   {% if fields.field_summary or fields.field_copy %}

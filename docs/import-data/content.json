@@ -1826,7 +1826,8 @@
           "key": "/home/facilities_home/heading",
           "uuid": "65af002c-c9c5-5c2d-ac22-8d544d24eda4",
           "region": "facilities",
-          "placement": "hall_home_11"
+          "placement": "hall_home_11",
+          "disabled": true
         },
         {
           "type": "view",

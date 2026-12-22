@@ -15,9 +15,10 @@ for key, node in (data["items"] | data["pages"]).items():
         continue
     kind, values = node["type"], node["fields"]
     sections = [x for x in node.get("blocks", []) if not x.get("disabled")]
-    placements = [x["region"]+" → "+x["placement"]+" ("+x["type"]+")" for x in sections]
-    if path == '/home':
-        placements = [entry.replace('hall_home_10 (view)', 'hall_home_10 (view with title and More link)') for entry in placements]
+    placements = []
+    for section in sections:
+        label = "view with title and More link" if section["key"] in ("hall_newsletters-block_1", "hall_facilities-block_1") else section["type"]
+        placements.append(f"{section['region']} → {section['placement']} ({label})")
     paragraphs = []
     views = [x['key'] for x in sections if x['type']=='view']
     if 'view' in node:

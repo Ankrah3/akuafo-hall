@@ -248,3 +248,7 @@ Moved the heading and archive link to the homepage newsletter View. Confirmed a 
 ## Newsletter photo fit
 
 Verified the homepage image fills the entire card width at 360 and 1280 px. Archive photo, issue page, PDF, configuration export and status checks passed. Next, update the homepage Facilities View.
+
+## Facilities homepage cards
+
+Verified four homepage cards, one heading and a right-aligned 16–18 px All facilities link at 360, 768 and 1280 px. The link opened all five facilities. Verified four homepage Views, 25 routes, the homepage text comparison, checklist generation and clean Drupal config. Ready for review.
