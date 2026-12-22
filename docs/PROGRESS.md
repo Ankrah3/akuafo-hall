@@ -76,3 +76,7 @@ Chromium loaded / and /news as both Administrator and Content editor. Both displ
 ## Review B1: enable core Layout Builder on eight full displays
 
 Enabled overrides on landing pages and limited editor layout permission to pages they can edit. Next, replace automatically generated detail displays.
+
+## Review B1 revision: remove Layout Builder and restore type displays
+
+Verified zero overrides before disabling both layout modules. Next, reusable blocks and ordered references on landing pages.

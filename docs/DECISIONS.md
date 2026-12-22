@@ -41,3 +41,7 @@ Test Drupal Edit mode and count rendered trigger buttons by contextual group, in
 ### Review B1: enable core Layout Builder on eight full displays
 
 Core one-column sections cover the mirror. Editors can override landing pages only. Offices also get a default because every unit uses the same banner, remit and roster.
+
+### Review B1 revision: remove Layout Builder and restore type displays
+
+The latest instruction supersedes B1. Use core entity displays for detail types and an ordered list of reusable content blocks on each landing node. This keeps page ordering in the editor form without site configuration privileges. Theme regions retain global block placements.
