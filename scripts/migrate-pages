@@ -1,0 +1,9 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+for page in "$@"; do
+  ddev exec env HALL_PAGE="$page" /var/www/html/vendor/bin/drush php:script ../scripts/import.php
+  url=$page
+  if [[ "$page" = /home ]]; then url=/; fi
+  curl -kfsSL "https://akuafo-hall.ddev.site:8443$url" | python3 scripts/check-page.py "$page"
+done

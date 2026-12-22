@@ -13,6 +13,13 @@ function hall_preprocess_page(&$variables) {
 function hall_preprocess_block(&$variables) {
   $variables['block_id'] = $variables['elements']['#id'] ?? '';
   $variables['record'] = $variables['elements']['content']['#block_content'] ?? NULL;
+  if ($record = $variables['record']) {
+    $parent = Drupal::routeMatch()->getParameter('node');
+    if ($record->hasField('field_source_key')) {
+      $variables['component'] = str_replace('_', '-', $record->bundle());
+      hall_section_variables($variables, $record, $parent instanceof Drupal\node\NodeInterface ? $parent : NULL);
+    }
+  }
 }
 
 function hall_media($media, $style = 'card', $alt = NULL) {
@@ -161,8 +168,11 @@ function hall_layout($node) {
 
 function hall_preprocess_paragraph(&$variables) {
   $p = $variables['paragraph'];
+  hall_section_variables($variables, $p, $p->getParentEntity());
+}
+
+function hall_section_variables(&$variables, $p, $parent) {
   $type = $p->bundle();
-  $parent = $p->getParentEntity();
   $variables['layout'] = $parent && $parent->getEntityTypeId() === 'node' ? hall_layout($parent) : 'generic';
   if ($p->hasField('field_image')) {
     $style = in_array($type, ['hero_slide','page_hero']) ? 'hero' : 'gallery';
@@ -185,7 +195,7 @@ function hall_preprocess_paragraph(&$variables) {
     $variables['c'] = hall_card($person, $p->field_group->target_id);
     $variables['#cache']['tags'] = $person->getCacheTags();
   }
-  if ($type === 'view_embed' && ($display = $p->field_display->value)) {
+  if (in_array($type, ['view_embed', 'listing']) && ($display = $p->field_display->value)) {
     $variables['display'] = $display;
     $category = $p->field_category->target_id;
     $variables['listing'] = hall_list($display, $category ? [$category] : []);
@@ -225,8 +235,13 @@ function hall_preprocess_views_view_unformatted(&$variables) {
 /**
  * Keep listings fresh when referenced nodes change or a display window ends.
  */
+function hall_block_content_view_alter(&$build, $entity, $display) {
+  $build['#cache']['contexts'][] = 'route';
+  hall_paragraph_view_alter($build, $entity, $display);
+}
+
 function hall_paragraph_view_alter(&$build, $entity, $display) {
-  if ($entity->bundle() === 'view_embed') {
+  if (in_array($entity->bundle(), ['listing', 'view_embed'])) {
     $build['#cache']['tags'][] = 'node_list';
     $build['#cache']['tags'][] = 'taxonomy_term_list';
     $build['#cache']['contexts'][] = 'url.query_args';

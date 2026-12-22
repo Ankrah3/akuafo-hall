@@ -8,7 +8,7 @@ use Drupal\paragraphs\Entity\Paragraph;
 use Drupal\path_alias\Entity\PathAlias;
 use Drupal\pathauto\PathautoState;
 
-require __DIR__ . '/terms.php';
+
 $data = json_decode(file_get_contents(__DIR__ . '/../docs/import-data/content.json'), TRUE, flags: JSON_THROW_ON_ERROR);
 $refs = [];
 
@@ -55,6 +55,12 @@ function applyHallFields($entity, array $fields, array $refs) {
   }
 }
 
+require __DIR__ . '/import-blocks.php';
+if (getenv('HALL_PAGE')) {
+  return;
+}
+require __DIR__ . '/terms.php';
+require __DIR__ . '/blocks.php';
 foreach ($data['items'] as $key => $record) {
   if (isset($record['nid']) && ($existing = Node::load($record['nid'])) && $existing->field_source_key->value !== "hall:$key") {
     throw new RuntimeException("Occupied legacy node ID $key");
@@ -97,6 +103,9 @@ foreach ($data['items'] as $key => $record) {
     $node->setCreatedTime($record['created']);
   }
   applyHallFields($node, $record['fields'], $refs);
+  if (isset($record['blocks'])) {
+    hallPageBlocks($node, $record, $refs);
+  }
   $node->path->pathauto = PathautoState::SKIP;
   $node->save();
   $refs["node:$key"] = $node->id();
@@ -118,7 +127,7 @@ foreach (array_reverse($paths, TRUE) as $alias => $path) {
 }
 Drupal::service('path_alias.manager')->cacheClear();
 Drupal::configFactory()->getEditable('system.site')->set('page.front','/home')->set('page.404','/page-not-found')->save();
-require __DIR__ . '/blocks.php';
+
 require __DIR__ . '/menus.php';
 foreach (['node','media','file','paragraph','taxonomy_term','block_content','menu_link_content','path_alias'] as $type) {
   print "$type " . Drupal::entityQuery($type)->accessCheck(FALSE)->count()->execute() . PHP_EOL;

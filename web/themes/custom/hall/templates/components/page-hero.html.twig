@@ -1,0 +1,8 @@
+{% if layout in ['archive','jcr'] %}
+  <div class="{{ layout == 'archive' ? 'newsletter-library-intro' : 'container section-heading jcr-title' }}"><h1>{{ heading }}</h1>{% if record.field_intro.value %}<p>{{ record.field_intro.value }}</p>{% endif %}</div>
+{% else %}
+  <header class="section-hero {{ layout }}-hero {{ not image ? 'section-hero--compact' }}">
+    {{ image }}<div class="container"><h1>{{ heading }}</h1>{% if record.field_intro.value %}<p>{{ record.field_intro.value }}</p>{% endif %}
+    {% if href %}<a class="button" href="{{ href }}">{{ link_text }}</a>{% endif %}</div>
+  </header>{{ navigation }}
+{% endif %}

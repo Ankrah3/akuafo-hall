@@ -28,8 +28,6 @@ $placements = [
   'contact' => ['footer',$custom . '0'],
   'motto' => ['closing',$custom . '1'],
   'copyright' => ['copyright',$custom . '1'],
-  'address' => ['content',$custom . '0','','/contact'],
-  'enquiry' => ['content',$custom . '2','','/contact'],
 ];
 foreach ($placements as $name => $def) {
   [$region, $plugin] = $def;

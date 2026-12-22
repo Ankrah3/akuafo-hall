@@ -58,7 +58,7 @@ def link(url,title):
     return dict(uri="internal:"+url,title=title)
 
 def embed(display,heading="",url="",label="",**kwargs):
-    return part("view_embed",display=display,heading=heading,
+    return part("listing",display=display,heading=heading,
         link=link(url,label) if url else None,**kwargs)
 
 def hero(heading, obj=None, intro=""):
@@ -68,7 +68,27 @@ def prose(title,copy,subheading=False):
     return part("rich_text",heading=title,copy=copy,subheading=int(subheading))
 
 def page(path,title,*sections,issue=""):
-    add(path,"landing_page",title,path,issue,sections=sections)
+    add(path,"landing_page",title,path,issue)
+    blocks = items[path]["blocks"] = []
+    counts = collections.Counter()
+    for block in sections:
+        kind, fields = block["type"], block["fields"]
+        counts[kind] += 1
+        key = f"{path}/{kind}/{counts[kind]}"
+        if kind == "listing":
+            key = f"{path}/{fields['display']}"
+        if kind == "page_hero" and fields["heading"] == "Leadership":
+            key = "shared/leadership"
+        if kind == "message_spotlight" and fields["person"] == "node:63":
+            key = "shared/hall-master"
+            if path == "/management":
+                block["reuse"] = True
+                block["fields"] = spotlight(cta=True)["fields"]
+        blocks.append(dict(block, key=key))
+    if path == "/contact":
+        for i, kind in [(0, "contact_info"), (2, "enquiry")]:
+            blocks.append(dict(type=kind, fields={}, key="shared/"+kind,
+                               uuid="ab372d61-dcae-44cc-bf00-8f935a70c10"+str(i)))
 
 def spotlight(jcr=False,cta=False):
     return part("message_spotlight",heading="Welcome from the "+("JCR President" if jcr else "Hall Master"),

@@ -84,3 +84,7 @@ Verified zero overrides before disabling both layout modules. Next, reusable blo
 ## Review B2: create reusable block types and ordered page references
 
 Added eleven block types, editor permissions and an ordered Blocks field. Next, migrate the homepage and verify rendering.
+
+## Review B3: migrate home to reusable blocks
+
+Migrated nine homepage sections. Matched 353 words after excluding the elapsed event and additional pause control. Next, About.

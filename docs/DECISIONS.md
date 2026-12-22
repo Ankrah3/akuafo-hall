@@ -49,3 +49,7 @@ The latest instruction supersedes B1. Use core entity displays for detail types 
 ### Review B2: create reusable block types and ordered page references
 
 Use a field formatter backed by Drupal’s BlockViewBuilder to preserve plugin access checks, cache metadata, contextual actions and theme hooks. The listing block selects an existing Views block display. Site-wide blocks remain under Block layout.
+
+### Review B3: migrate home to reusable blocks
+
+Preserve the source order and time filter. Keep the second news item compact and use a shared Hall Master block with a home-only link.

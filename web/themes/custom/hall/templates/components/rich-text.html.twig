@@ -1,0 +1,6 @@
+<section class="container about-prose {{ layout == 'leadership' ? 'leadership-content' : 'generic-content' }}">
+  {% if record.field_heading.value %}
+    {% if record.field_subheading.value %}<h3>{{ record.field_heading.value }}</h3>{% else %}<h2>{{ record.field_heading.value }}</h2>{% endif %}
+  {% endif %}
+  {{ copy }}
+</section>

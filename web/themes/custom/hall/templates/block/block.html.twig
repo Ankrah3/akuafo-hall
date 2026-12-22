@@ -2,20 +2,22 @@
 {{ title_prefix }}
 {% if label %}<h2>{{ label }}</h2>{% endif %}
 {{ title_suffix }}
-{% if block_id == 'hall_identity' %}
+{% if component %}
+  {% include '@hall/components/' ~ component ~ '.html.twig' %}
+{% elseif block_id == 'hall_identity' %}
   <p>{{ record.field_description.value }}</p>
 {% elseif block_id == 'hall_motto' %}
   <p class="footer-motto">{{ record.field_motto.value }}</p>
 {% elseif block_id == 'hall_copyright' %}
   <span>© {{ 'now'|date('Y') }} {{ record.field_copyright.value }}</span>
-{% elseif block_id in ['hall_address','hall_contact'] %}
-  <address class="{{ block_id == 'hall_address' ? 'container contact-info' }}">
+{% elseif record.bundle == 'contact_info' %}
+  <address class="{{ block_id != 'hall_contact' ? 'container contact-info' }}">
     {{ record.field_address.value|nl2br }}<br>
     <a href="mailto:{{ record.field_email.value }}">{{ record.field_email.value }}</a><br>
     <a href="tel:{{ record.field_phone.value|replace({' ':''}) }}">{{ record.field_phone.value }}</a>
     {% if record.field_map.uri %}{{ content.field_map }}{% endif %}
   </address>
-{% elseif block_id == 'hall_enquiry' %}
+{% elseif record.bundle == 'enquiry' %}
   {{ attach_library('hall/enquiry') }}
   <section class="container react-contact">
     <form data-recipient="{{ record.field_contact.entity.field_email.value }}" method="post">
