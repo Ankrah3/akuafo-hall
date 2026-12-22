@@ -1,0 +1,25 @@
+uuid: 2463d68a-b158-4c53-b42a-75ebf9c8bfe5
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.social
+  module:
+    - system
+  theme:
+    - hall
+id: hall_networks
+theme: hall
+region: networks
+weight: 4
+provider: null
+plugin: 'system_menu_block:social'
+settings:
+  id: 'system_menu_block:social'
+  label: networks
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

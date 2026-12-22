@@ -1,0 +1,18 @@
+{% set grids = {
+  news_latest:'news-layout', newsletters_latest:'home-newsletters__grid', newsletters_all:'newsletter-library-list',
+  events_upcoming:'events-layout', announcements_home:'announcement-carousel__slides',
+  facilities_all:'about-facility-grid', facilities_home:'facilities-grid', offices_all:'office-feature-list',
+  people_past:'masters-grid', people_management:'people-grid', people_council:'people-grid',
+  people_staff:'people-grid', people_jcr:'people-grid jcr-executives', faqs_all:'faq-items', downloads_all:'download-items'
+} %}
+<div class="{{ grids[display]|default(mode == 'related' ? 'related-news__grid' : (mode == 'combined' ? 'content-card-grid' : 'news-archive-grid')) }}">
+  {% for c in cards %}
+    {% if display == 'news_latest' and loop.index == 2 %}<div class="news-list">{% endif %}
+    {% if display == 'offices_all' and loop.index is even %}{% set reverse = true %}{% else %}{% set reverse = false %}{% endif %}
+    {% if c.type == 'download' and c.node.field_category.target_id != last_category %}<h2>{{ c.node.field_category.entity.label }}</h2>{% endif %}
+    {% set last_category = c.node.field_category.target_id %}
+    {% include '@hall/components/card.html.twig' with {index:loop.index} %}
+    {% if display == 'news_latest' and loop.last and not loop.first %}<a class="button button--outline" href="/news">{{ 'View All News'|t }}</a></div>{% endif %}
+  {% endfor %}
+</div>
+{% if display == 'announcements_home' %}<div class="announcement-carousel__dots">{% include '@hall/components/controls.html.twig' with {total:cards|length} %}</div>{% endif %}

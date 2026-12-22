@@ -1,8 +1,0 @@
-<section{{ attributes.addClass('ets-news-list', 'ets-section', dom_id ? 'js-view-dom-id-' ~ dom_id) }}>
-  <div class="ets-container">
-    {{ title_prefix }}{{ title }}{{ title_suffix }}
-    {{ header }}{{ exposed }}{{ attachment_before }}
-    {% if rows %}{{ rows }}{% else %}{{ empty }}{% endif %}
-    {{ pager }}{{ attachment_after }}{{ more }}{{ footer }}{{ feed_icons }}
-  </div>
-</section>

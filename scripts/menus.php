@@ -17,3 +17,4 @@ foreach ($menus as $name => $items) {
   }
 }
 Drupal::service('plugin.manager.menu.link')->rebuild();
+Drupal::service('plugin.manager.menu.link')->updateDefinition('standard.front_page', ['enabled' => FALSE]);

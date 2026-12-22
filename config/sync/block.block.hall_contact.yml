@@ -1,0 +1,25 @@
+uuid: 622fc763-21b6-4c59-a919-b1568761e1d4
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:contact_info:ab372d61-dcae-44cc-bf00-8f935a70c100'
+  module:
+    - block_content
+  theme:
+    - hall
+id: hall_contact
+theme: hall
+region: footer
+weight: 13
+provider: null
+plugin: 'block_content:ab372d61-dcae-44cc-bf00-8f935a70c100'
+settings:
+  id: 'block_content:ab372d61-dcae-44cc-bf00-8f935a70c100'
+  label: contact
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

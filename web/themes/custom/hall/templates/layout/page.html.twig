@@ -1,171 +1,26 @@
-<section class="firstnav-area">
-    <nav class="navbar navbar-light navbar-expand-md">
-        <div class="container-fluid" >
-            <div style="display: flex; align-items: center; gap: 1rem;">
-                <button data-toggle="collapse" class="navbar-toggler collapsed" data-target="#navcol-1" aria-expanded="false">
-                    <span class="sr-only">Toggle navigation</span><span class="navbar-toggler-icon"></span>
-                </button>
-                <p class="ug-link"><a href="https://www.ug.edu.gh" target="_blank">  University of Ghana </a></p>
-
-                
-            </div>
-
-            <div class="navbar-collapse d-lg-flex justify-content-md-end collapse" id="navcol-1" style="">   
-                {{ page.top_header_nav }}
-            </div>
-           
-        </div>
-    </nav>
-</section>
-
-<section class="secondnav-area">
-    <nav class="navbar navbar-light navbar-expand-md" id="secondnav">
-        <div class="container-fluid">
-            <ul class="navbar-nav">
-                <li class="nav-item" style="margin-left: 0;">{{ page.nav_branding }}</li>
-            </ul>
-            <button data-toggle="collapse" data-target=".search-bar" class="search-bar-toggler"><span class="search-bar-toggler-icon"></span></button>
-            <button data-toggle="collapse" class="navbar-toggler" data-target="#navcol-2"><span class="sr-only">Toggle navigation</span><span class="navbar-toggler-icon"></span></button>
-            
-            <div class="collapse navbar-collapse" id="navcol-2"> 
-                {{ page.header}}  
-            </div>
-
-            
-        </div>
-    </nav>
-</section>
-
-<div class="search-bar collapse">
-    {{ page.search_section }}
-</div>
-
-<section data-aos="fade-up" data-aos-duration="600" data-aos-delay="400" data-aos-once="true" >
-{{ page.hero }}
-</section>
-
-<section style="margin-top:5rem;">
-    <div class="container-content">
-        {% set sidebar_first_classes = (page.sidebar_first and page.sidebar_second) ? 'col-12 col-sm-6 col-lg-3' : 'col-12 col-lg-3' %}
-
-        {% set sidebar_second_classes = (page.sidebar_first and page.sidebar_second) ? 'col-12 col-sm-6 col-lg-3' : 'col-12 col-lg-3' %}
-
-        {% set content_classes = (page.sidebar_first and page.sidebar_second) ? 'col-12 col-lg-6' : ((page.sidebar_first or page.sidebar_second) ? 'col-12 col-lg-9' : 'col-12' )%}
-
-
-        <div class="row g-0">
-            {% if page.sidebar_first %}
-                <div class="order-1 order-lg-1 {{ sidebar_first_classes }}">
-                    <div class="sticky-menu">
-                     {{ page.sidebar_first }}
-                    </div>   
-                </div>
-            {% endif %}
-            {% if page.content %}
-                <div class="order-2 order-lg-2 {{ content_classes }}">
-                    <a id="main-content" tabindex="-1"></a>
-                    {{ page.content }}
-                </div>
-            {% endif %}
-
-            {% if page.sidebar_second %}
-                <div class="order-3 order-lg-3 {{ sidebar_second_classes }}">
-                    <div class="sticky-menu">
-                        {{ page.sidebar_second }}
-                    </div>   
-                </div>
-            {% endif %}
-        
-        </div>
-
+<header class="site-header">
+  <div class="university-bar"><div class="container university-bar__inner">
+    {{ page.university }}<nav class="university-socials" aria-label="{{ 'Social media'|t }}">{{ page.networks }}</nav>
+  </div></div>
+  <div class="navigation-bar"><div class="container navigation-bar__inner">
+    <a class="brand" href="{{ path('<front>') }}"><img class="brand__logo" src="{{ crest }}" alt=""><span class="brand__text"><strong>{{ hall_name|upper }}</strong></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span></span><span class="visually-hidden">{{ 'Toggle navigation'|t }}</span></button>
+    <nav id="primary-navigation" class="primary-navigation" aria-label="{{ 'Primary navigation'|t }}">{{ page.header }}{{ page.action }}</nav>
+  </div></div>
+</header>
+{{ page.highlighted }}
+<main id="main-content">
+  {% if page.section_nav.hall_about %}{{ page.section_nav }}{% endif %}
+  {{ page.content }}
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand--footer" href="{{ path('<front>') }}"><img class="brand__logo brand__logo--footer" src="{{ crest }}" alt=""><span>{{ hall_name|upper }}</span></a>
+      {{ page.footer }}
     </div>
-</section>
-
-<section data-aos="fade-up" data-aos-duration="600" data-aos-delay="400" data-aos-once="true" style="margin-top:5rem;">
-    {% if page.special_information %}
-        {{ page.special_information }}
-    {% endif %}
-</section>
-
-{% if page.information_region %}
-<section data-aos="fade-up" data-aos-duration="600" data-aos-delay="400" data-aos-once="true" style="margin-top:5rem; padding-top: 2rem; padding-bottom: 2rem; background: rgba(185, 157, 100, 0.1);">
-    <div class="container-content">
-    {{ page.information_region }}
-    </div>
-</section>
-{% endif %}
-
-{% if page.second_content %}
-<section data-aos="fade-up" data-aos-duration="600" data-aos-delay="400" data-aos-once="true" style="margin-top:5rem;">
-    <div class="container-content">
-        {{ page.second_content }}
-    </div>  
-</section>
-
-{% endif %}
-
-<section data-aos="fade-up" data-aos-duration="600" data-aos-delay="400" data-aos-once="true" style="background: #FAFAFE;">
-        {{ page.top_footer }}    
-</section>
-
-
-<footer class="footer-clean" style="background: rgb(21,61,108);">
-    <div class="container-content">
-        <div class="row">
-            <div class="col-sm-12 col-md-4 col-lg-3 text-left item" style="color: rgb(255,255,255);">
-
-                {# <img class="whiteLogo" src="sites/coe.ug.edu.gh/files/ug-transparent.png"> #}
-                {% if school_logo_url %}
-                    <img class="whiteLogo mb-3" src="{{ school_logo_url }}" alt="{{ 'School logo'|t }}">
-                {% endif %}
-
-                <ul>
-                    <li class="mb-2">  {{ school_address }} </li>
-                    <li><a href="tel:{{ school_phone }}">{{ school_phone }}</a></li>
-                    <li><a href="mailto:{{ school_email }}">{{ school_email }}</a></li>
-                </ul> 
-
-            </div>
-            <div class="col-sm-12 col-md-8 col-lg-6 text-left item" style="color: rgb(255,255,255);">
-                <div class="row">
-                    <div class="col-sm-6 col-md-6 col-lg-6 text-left item" style="color: rgb(255,255,255);">
-                        
-                        {{ page.footer_region_two }}
-                    </div> 
-
-                    <div class="col-sm-6 col-md-6 col-lg-6 text-left item" style="color: rgb(255,255,255);">
-                        {{ page.footer_region_three }}
-                    </div> 
-
-                    <div class="col-sm-6 col-md-6 col-lg-6 text-left item" style="color: rgb(255,255,255);">
-                        {{ page.footer_region_four}}
-                    </div> 
-
-                    <div class="col-sm-6 col-md-6 col-lg-6 text-left item" style="color: rgb(255,255,255);">
-                        {{ page.footer_region_five }}
-                    </div> 
-                </div>    
-            </div>
-            
-            <div class="col-sm-6 col-md-4 col-lg-3 item social" style="color: rgb(255,255,255);">
-                <div class="footer-give-social">
-                    {{ page.footer_give }} 
-                    <div class="socialIcons">
-                        {{ page.footer_social }}
-                    </div>
-                </div>   
-            </div>
-        </div>
-    </div>
-    
-    <div class="container-content">
-        <div class="row" id="copyright">
-            <div class="col-sm-6 col-md-6">
-                <p id="developer-signature"><br><strong>copyright © {{ calendar_year }}, University of Ghana</strong><br><br><br></p>
-            </div>
-            <div class="col-sm-6 col-md-6">
-                <p id="developer-signature" style="float: right;"><br><strong>Developed by University of Ghana Computing Systems</strong><br><br></p>
-            </div>
-        </div>
-    </div>
+    <div>{{ page.explore }}</div><div>{{ page.resources }}</div>
+    <div>{{ page.connect }}{{ page.closing }}</div>
+  </div>
+  <div class="footer-bottom"><div class="container">{{ page.copyright }}</div></div>
 </footer>

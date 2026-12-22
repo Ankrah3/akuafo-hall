@@ -1,0 +1,20 @@
+uuid: 1c890b80-a7f3-4a19-8d5b-1c0bfdc78459
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - hall
+id: hall_messages
+theme: hall
+region: highlighted
+weight: 1
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: messages
+  label_display: '0'
+  provider: system
+visibility: {  }

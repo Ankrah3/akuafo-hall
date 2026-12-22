@@ -1,0 +1,20 @@
+uuid: b29e1d09-656a-4172-a5ff-b7b83713185b
+langcode: en
+status: true
+dependencies:
+  theme:
+    - hall
+id: hall_tabs
+theme: hall
+region: highlighted
+weight: 2
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }

@@ -1,49 +1,21 @@
 name: Hall
 type: theme
-description: 'Akuafo Hall theme'
+description: Akuafo Hall, University of Ghana
 base theme: classy
-# core: 8.x
-core_version_requirement: '>=9.5'
-screenshot: screenshot-schools.png
-
-dependencies:
-  - classy:classy
-
+core_version_requirement: ^10.6
 libraries:
-  - hall/global-css
-  - hall/google-fonts
-
+  - hall/site
 regions:
-  top_header_nav: 'Top header Navigation'
-  nav_branding: Nav branding
-  header: Header
-  search_section: Search Section
-  hero: Hero
-
-  news_region: 'News Region'
-  news_header: 'News Header'
-  spotlight_region: 'Spotlight Region'
-  publications_header: 'Publications Header'
-  publications_region: 'Publications Region'
-  events_region: 'Events Region'
-
-  
-  special_information: 'Special Information'
-  information_region: 'Information Region'
-  sidebar_first: 'Sidebar first'
-  sidebar_second: 'Sidebar second'
+  university: University
+  networks: Header social links
+  header: Main navigation
+  action: Newsletter
+  highlighted: Messages
+  section_nav: Section navigation
   content: Content
-  second_content: Second Content
-  top_footer: 'Page bottom'
-  footer: Footer
-  footer_region_one: 'Footer Region 1'
-  footer_region_two:  'Footer Region 2'
-  footer_region_three: 'Footer Region 3'
-  footer_region_four: 'Footer Region 4'
-  footer_region_five: 'Footer Region 5'
-  footer_give: 'Give Region'
-  footer_social: Social Media Region
-
-
-
-
+  footer: Footer identity
+  explore: Explore
+  resources: Student resources
+  connect: Connect
+  closing: Footer motto
+  copyright: Copyright

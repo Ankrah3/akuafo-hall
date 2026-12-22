@@ -1,0 +1,11 @@
+{% if menu_name == 'main' %}<ul class="menu">{% endif %}
+{% if menu_name in ['about','leadership'] %}<nav class="{{ menu_name }}-tabs" aria-label="{{ 'Section navigation'|t }}"><div class="container">{% endif %}
+{% for item in items %}
+  {% if menu_name == 'main' %}<li class="menu-item">{% endif %}
+  <a href="{{ item.url }}" class="{{ menu_name == 'header-cta' ? 'nav-cta' }} {{ item.in_active_trail ? 'is-active' }}">
+    {% if menu_name == 'social' %}<span class="visually-hidden">{{ item.title }}</span>{% include '@hall/components/social-' ~ loop.index0 ~ '.svg' ignore missing %}{% else %}{{ item.title }}{% endif %}
+  </a>
+  {% if menu_name == 'main' %}</li>{% endif %}
+{% endfor %}
+{% if menu_name in ['about','leadership'] %}</div></nav>{% endif %}
+{% if menu_name == 'main' %}</ul>{% endif %}

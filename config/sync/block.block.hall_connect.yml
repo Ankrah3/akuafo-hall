@@ -1,0 +1,25 @@
+uuid: 9f37ca1e-a7fc-4987-9dc0-5a2bff5506ab
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.social
+  module:
+    - system
+  theme:
+    - hall
+id: hall_connect
+theme: hall
+region: connect
+weight: 11
+provider: null
+plugin: 'system_menu_block:social'
+settings:
+  id: 'system_menu_block:social'
+  label: Connect
+  label_display: visible
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

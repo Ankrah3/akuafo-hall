@@ -1,0 +1,25 @@
+uuid: 7fc3f0e4-0898-4dc6-b91f-9d08a01f16c4
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:brand_tagline:ab372d61-dcae-44cc-bf00-8f935a70c101'
+  module:
+    - block_content
+  theme:
+    - hall
+id: hall_motto
+theme: hall
+region: closing
+weight: 14
+provider: null
+plugin: 'block_content:ab372d61-dcae-44cc-bf00-8f935a70c101'
+settings:
+  id: 'block_content:ab372d61-dcae-44cc-bf00-8f935a70c101'
+  label: motto
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

@@ -1,0 +1,3 @@
+<section class="welcome section container"><h1>{{ paragraph.field_heading.value }}</h1>{% if "<p" in paragraph.field_copy.value %}{{ copy }}{% else %}<p>{{ copy }}</p>{% endif %}
+  {% if href %}<a class="text-link" href="{{ href }}">{{ link_text }}</a>{% endif %}
+</section>

@@ -1,0 +1,14 @@
+{% if archive %}
+<article class="container content-detail news-detail">
+  <header class="news-detail__header"><h1>{{ c.title }}</h1>
+    {% if c.type == 'event' %}<p class="content-detail__meta">{{ c.date }} · {{ node.field_venue.value }}</p>{% endif %}
+  </header>
+  {% if c.image %}<div class="news-detail__lead-image">{{ c.image }}</div>{% endif %}
+  <div class="news-detail__story">{{ c.body }}{{ content.field_registration }}</div>
+  {% if c.file %}<p class="newsletter-download"><a class="button" href="{{ c.file }}" download>{{ 'Download newsletter'|t }}</a></p>{% endif %}
+  {% if gallery %}<div class="news-detail__gallery">{{ gallery }}</div>{% endif %}
+  {% set more = related|render %}
+  {% if more|striptags|trim %}<section class="related-news"><div class="section-heading"><div><h2>{{ 'More @type'|t({'@type':archive|capitalize}) }}</h2></div></div>{{ more }}</section>{% endif %}
+  <div class="news-detail__all"><a href="{{ archive_url }}">{{ 'View all @type'|t({'@type':archive}) }}</a></div>
+</article>
+{% else %}<article class="container"><h1>{{ label }}</h1>{{ content }}</article>{% endif %}

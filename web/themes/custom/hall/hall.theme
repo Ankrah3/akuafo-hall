@@ -1,127 +1,223 @@
 <?php
 
-use Drupal\file\Entity\File;
 
-/**
- * Implements hook_theme_suggestions_HOOK_alter() for form templates.
- * @param array $suggestions
- * @param array $variables
- */
-
-function hall_theme_suggestions_block_alter(array &$suggestions, array $variables) {
-  // Block suggestions for custom block bundles.
-  if (isset($variables['elements']['content']['#block_content'])) {
-    array_splice($suggestions, 1, 0, 'block__type__' . $variables['elements']['content']['#block_content']->bundle());
-    $block = $variables['elements']['content']['#block_content'];
-    if ($block->bundle() === 'ets_events_table' || isset(\Drupal::state()->get('ets.calendar.simple_tables', [])[$block->id()])) $suggestions[] = 'block__ets_calendar_table';
-    if (function_exists('ets_editor_is_calendar_block') && ets_editor_is_calendar_block($block)) $suggestions[] = 'block__ets_calendar';
-    if (($variables['elements']['content']['#view_mode'] ?? '') === 'ets_cta') $suggestions[] = 'block__ets_cta';
-    if (isset(\Drupal::state()->get('ets.block_components', [])[$block->id()])) $suggestions[] = 'block__ets_component';
-  }
-}
+use Drupal\block\Entity\Block;
+use Drupal\Core\Cache\CacheableMetadata;
+use Drupal\views\Views;
 
 function hall_preprocess_page(&$variables) {
-  $today = strtolower(date('Y'));
-  $variables['calendar_year'] = $today;
-  $route_node = \Drupal::routeMatch()->getParameter('node');
-  $variables['ets_is_detail'] = $route_node instanceof \Drupal\node\NodeInterface && in_array((int) $route_node->id(), \Drupal::state()->get('ets.about.detail_nodes', []), TRUE);
+  $variables['hall_name'] = Drupal::config('system.site')->get('name');
+  $variables['crest'] = theme_get_setting('logo.url');
+}
 
-  $variables['school_address'] = theme_get_setting('school_address');
-  $variables['school_email'] = theme_get_setting('school_email');
-  $variables['school_phone'] = theme_get_setting('school_phone');
+function hall_preprocess_block(&$variables) {
+  $variables['block_id'] = $variables['elements']['#id'] ?? '';
+  $variables['record'] = $variables['elements']['content']['#block_content'] ?? NULL;
+}
 
-  $fid = theme_get_setting('school_logo');
-  if (!empty($fid[0])) {
-    $file = File::load($fid[0]);
-    if ($file) {
-      $variables['school_logo_url'] = \Drupal::service('file_url_generator')
-        ->generateString($file->getFileUri());
+function hall_media($media, $style = 'card', $alt = NULL) {
+  if (!$media || !$media->access('view') || !($file = $media->field_media_image->entity)) {
+    return [];
+  }
+  $item = $media->field_media_image;
+  $build = [
+    '#uri' => $file->getFileUri(),
+    '#alt' => $alt ?: $item->alt,
+    '#width' => $item->width,
+    '#height' => $item->height,
+    '#attributes' => ['loading' => $style === 'hero' ? 'eager' : 'lazy'],
+  ];
+  if ($style === 'hero') {
+    $build['#attributes']['alt'] = $build['#alt'];
+    $build += ['#theme' => 'responsive_image', '#responsive_image_style_id' => 'hall_hero'];
+  }
+  else {
+    $build += ['#theme' => 'image_style', '#style_name' => 'hall_' . $style];
+  }
+  CacheableMetadata::createFromObject($media)->addCacheableDependency($file)->applyTo($build);
+  return $build;
+}
+
+function hall_text($field) {
+  return $field->isEmpty() ? [] : ['#type' => 'processed_text', '#text' => $field->value, '#format' => $field->format];
+}
+
+function hall_appointment($person, $group = NULL, $office = NULL) {
+  foreach ($person->field_appointments->referencedEntities() as $appointment) {
+    if ((!$group || $group == $appointment->field_group->target_id)
+      && (!$office || $office == $appointment->field_office->target_id)) {
+      return $appointment;
+    }
+  }
+  return NULL;
+}
+
+function hall_list($display, $args = []) {
+  [$name, $mode] = explode('_', $display, 2);
+  if ($name === 'people') {
+    $groups = ['past' => 'Past Hall Masters', 'management' => 'Akuafo Hall Management', 'council' => 'Hall Council Members', 'jcr' => 'JCR Executives', 'staff' => 'Officers'];
+    $terms = Drupal::entityTypeManager()->getStorage('taxonomy_term')->loadByProperties(['vid' => 'person_group', 'name' => $groups[$mode]]);
+    if (!$terms) {
+      return [];
+    }
+    array_unshift($args, reset($terms)->id());
+  }
+  $view = Views::getView('hall_' . $name);
+  if (!$view || !$view->access($mode)) {
+    return [];
+  }
+  if ($mode === 'all' && $name === 'news' && ($category = Drupal::request()->query->getInt('category'))) {
+    $args = [$category];
+  }
+  return $view->buildRenderable($mode, $args);
+}
+
+function hall_card($node, $group = NULL, $office = NULL, $full = FALSE) {
+  $type = $node->bundle();
+  $card = ['node' => $node, 'type' => $type, 'title' => $node->label(), 'url' => $node->toUrl()];
+  $photo = $node->hasField('field_photo') ? $node->field_photo->entity : NULL;
+  if ($type === 'person') {
+    $a = hall_appointment($node, $group, $office);
+    if ($a) {
+      $card['appointment'] = $a;
+      $card['title'] = $a->field_display_name->value ?: $node->label();
+      $card['role'] = $a->field_role->value;
+      $card['years'] = $a->field_tenure->value;
+      $card['linked'] = $a->field_profile_link->value;
+      $card['welcome'] = hall_text($a->field_welcome);
+      $photo = $a->field_image->entity ?: $photo;
+    }
+  }
+  $card['image'] = hall_media($photo, $type === 'person' ? 'portrait' : ($full ? 'gallery' : 'card'), $type === 'person' ? $card['title'] : NULL);
+  $date = ['event' => 'start', 'newsletter' => 'issue', 'announcement' => 'published', 'news' => 'published'][$type] ?? NULL;
+  if ($date && ($value = $node->get('field_' . $date)->value)) {
+    $card['date'] = Drupal::service('date.formatter')->format(strtotime($value . ' UTC'), 'custom', 'j F Y', 'Africa/Accra');
+  }
+  if ($node->hasField('field_summary')) {
+    $card['summary'] = $node->field_summary->value;
+  }
+  if ($node->hasField('field_copy')) {
+    $card['body'] = hall_text($node->field_copy);
+    $card['summary'] = ($card['summary'] ?? NULL) ?: html_entity_decode(strip_tags($node->field_copy->value ?? ''));
+  }
+  if (in_array($type, ['newsletter','download'])) {
+    $media = $node->get($type === 'newsletter' ? 'field_pdf' : 'field_document')->entity;
+    if ($media && $media->access('view') && ($file = $media->field_media_document->entity)) {
+      $card['file'] = $file->createFileUrl();
+    }
+  }
+  return $card;
+}
+
+function hall_preprocess_node(&$variables) {
+  $n = $variables['node'];
+  if (!$n->hasField('field_source_key')) {
+    return;
+  }
+  $type = $n->bundle();
+  $variables['c'] = hall_card($n, NULL, NULL, TRUE);
+  $variables['layout'] = hall_layout($n);
+  if ($type === 'office') {
+    $variables['banner'] = hall_media($n->field_banner->entity, 'hero');
+    $variables['staff'] = hall_list('people_staff', [$n->id()]);
+  }
+  $archives = ['news' => 'news', 'event' => 'events', 'newsletter' => 'newsletters', 'announcement' => 'announcements', 'facility' => 'facilities'];
+  if (isset($archives[$type])) {
+    $name = $archives[$type];
+    $variables['related'] = hall_list($name . '_related', [$n->id()]);
+    $variables['archive'] = $name;
+    $variables['archive_url'] = $type === 'facility' ? '/about/facilities' : '/' . $name;
+    if ($n->hasField('field_gallery')) {
+      foreach ($n->field_gallery->referencedEntities() as $image) {
+        if ($image->label() !== 'Akuafo Hall logo') {
+          $variables['gallery'][] = hall_media($image, 'gallery');
+        }
+      }
     }
   }
 }
 
+function hall_layout($node) {
+  $alias = Drupal::service('path_alias.manager')->getAliasByPath('/node/' . $node->id());
+  return match (TRUE) {
+    $alias === '/home' => 'home',
+    $alias === '/jcr' => 'jcr',
+    $alias === '/about/our-story' => 'story',
+    str_starts_with($alias, '/about') => 'about',
+    str_starts_with($alias, '/management') => 'leadership',
+    in_array($alias, ['/news','/events','/announcements','/newsletters']) => 'archive',
+    default => 'generic',
+  };
+}
+
+function hall_preprocess_paragraph(&$variables) {
+  $p = $variables['paragraph'];
+  $type = $p->bundle();
+  $parent = $p->getParentEntity();
+  $variables['layout'] = $parent && $parent->getEntityTypeId() === 'node' ? hall_layout($parent) : 'generic';
+  if ($p->hasField('field_image')) {
+    $style = in_array($type, ['hero_slide','page_hero']) ? 'hero' : 'gallery';
+    $variables['image'] = hall_media($p->field_image->entity, $style);
+  }
+  if ($p->hasField('field_copy')) {
+    $variables['copy'] = hall_text($p->field_copy);
+  }
+  if ($p->hasField('field_link') && !$p->field_link->isEmpty()) {
+    $variables['href'] = $p->field_link->first()->getUrl();
+    $variables['link_text'] = $p->field_link->title;
+  }
+  if ($type === 'page_hero') {
+    $variables['heading'] = $p->field_heading->value ?: $parent?->label();
+    if ($variables['layout'] === 'leadership' && ($nav = Block::load('hall_leadership'))) {
+      $variables['navigation'] = Drupal::entityTypeManager()->getViewBuilder('block')->view($nav);
+    }
+  }
+  if ($type === 'message_spotlight' && ($person = $p->field_person->entity) && $person->access('view')) {
+    $variables['c'] = hall_card($person, $p->field_group->target_id);
+    $variables['#cache']['tags'] = $person->getCacheTags();
+  }
+  if ($type === 'view_embed' && ($display = $p->field_display->value)) {
+    $variables['display'] = $display;
+    $category = $p->field_category->target_id;
+    $variables['listing'] = hall_list($display, $category ? [$category] : []);
+    if ($display === 'news_all') {
+      $variables['categories'] = Drupal::entityTypeManager()->getStorage('taxonomy_term')->loadTree('news_category');
+      $variables['selected'] = Drupal::request()->query->getInt('category');
+    }
+  }
+}
+
+function hall_theme_suggestions_views_view_unformatted_alter(&$suggestions, $variables) {
+  if (str_starts_with($variables['view']->id(), 'hall_')) {
+    $suggestions[] = 'views_view_unformatted__hall';
+  }
+}
+
+function hall_preprocess_views_view_unformatted(&$variables) {
+  $view = $variables['view'];
+  if (!str_starts_with($view->id(), 'hall_')) {
+    return;
+  }
+  $variables['display'] = substr($view->id(), 5) . '_' . $view->current_display;
+  $variables['mode'] = $view->current_display;
+  foreach ($view->result as $row) {
+    $variables['cards'][] = hall_card($row->_entity, $view->args[0] ?? NULL, $view->args[1] ?? NULL);
+  }
+}
 
 /**
- * Attach ETS page styles only to the imported About Us node.
+ * Keep listings fresh when referenced nodes change or a display window ends.
  */
-function hall_theme_suggestions_node_alter(array &$suggestions, array $variables) {
-  if ((int)$variables['elements']['#node']->id() === (int)\Drupal::state()->get('ets.calendar.node', 0)) {
-    $suggestions[] = 'node__ets_about';
-    return;
+function hall_paragraph_view_alter(&$build, $entity, $display) {
+  if ($entity->bundle() === 'view_embed') {
+    $build['#cache']['tags'][] = 'node_list';
+    $build['#cache']['tags'][] = 'taxonomy_term_list';
+    $build['#cache']['contexts'][] = 'url.query_args';
+    if (in_array($entity->field_display->value, ['events_upcoming','events_past','announcements_home'])) {
+      $build['#cache']['max-age'] = 300;
+    }
   }
-  if ((int)$variables['elements']['#node']->id() === (int)\Drupal::state()->get('ets.support.node', 0)) {
-    $suggestions[] = 'node__ets_about';
-    return;
-  }
-  if ((int)$variables['elements']['#node']->id() === (int)\Drupal::state()->get('ets.rentals.node', 0)) {
-    $suggestions[] = 'node__ets_about';
-    return;
-  }
-  if ((int)$variables['elements']['#node']->id() === (int)\Drupal::state()->get('ets.projects.node', 0)) {
-    $suggestions[] = 'node__ets_about';
-    return;
-  }
-  if (($variables['elements']['#node']->bundle() === 'ets_news' || in_array((int) $variables['elements']['#node']->id(), \Drupal::state()->get('ets.news.article_ids', []), TRUE)) && ($variables['elements']['#view_mode'] ?? '') === 'full') {
-    $suggestions[] = 'node__ets_news_detail';
-    return;
-  }
-  if (($variables['elements']['#view_mode'] ?? '') === 'ets_card') {
-    $suggestions[] = 'node__ets_event';
-    return;
-  }
-  if ((int) $variables['elements']['#node']->id() === (int) \Drupal::state()->get('ets.about.node', 0)) {
-    $suggestions[] = 'node__ets_about';
-  }
-  elseif (in_array((int) $variables['elements']['#node']->id(), \Drupal::state()->get('ets.about.detail_nodes', []), TRUE)) {
-    $suggestions[] = 'node__ets_detail';
+  if ($entity->bundle() === 'message_spotlight' && ($person = $entity->field_person->entity)) {
+    CacheableMetadata::createFromRenderArray($build)->addCacheableDependency($person)->applyTo($build);
   }
 }
-
-require_once __DIR__ . '/includes/ets-about.inc';
-require_once __DIR__ . '/includes/ets-sections.inc';
-
-/** Select a full-width layout only for the ETS About Us page. */
-function hall_theme_suggestions_page_alter(array &$suggestions, array $variables) {
-  if (\Drupal::routeMatch()->getRouteName() === 'view.ets_calendar.page_1') {
-    $suggestions[] = 'page__ets_calendar';
-    return;
-  }
-  $calendar_node = \Drupal::routeMatch()->getParameter('node');
-  if ($calendar_node instanceof \Drupal\node\NodeInterface && (int)$calendar_node->id() === (int)\Drupal::state()->get('ets.calendar.node', 0)) {
-    $suggestions[] = 'page__ets_calendar';
-    return;
-  }
-  $support_node = \Drupal::routeMatch()->getParameter('node');
-  if ($support_node instanceof \Drupal\node\NodeInterface && (int)$support_node->id() === (int)\Drupal::state()->get('ets.support.node', 0)) {
-    $suggestions[] = 'page__ets_support';
-    return;
-  }
-  $rentals_node = \Drupal::routeMatch()->getParameter('node');
-  if ($rentals_node instanceof \Drupal\node\NodeInterface && (int)$rentals_node->id() === (int)\Drupal::state()->get('ets.rentals.node', 0)) {
-    $suggestions[] = 'page__ets_rentals';
-    return;
-  }
-  $projects_node = \Drupal::routeMatch()->getParameter('node');
-  if ($projects_node instanceof \Drupal\node\NodeInterface && (int)$projects_node->id() === (int)\Drupal::state()->get('ets.projects.node', 0)) {
-    $suggestions[] = 'page__ets_projects';
-    return;
-  }
-  $news_node = \Drupal::routeMatch()->getParameter('node');
-  if (\Drupal::routeMatch()->getRouteName() === 'view.news_1.page_1' || ($news_node instanceof \Drupal\node\NodeInterface && ($news_node->bundle() === 'ets_news' || in_array((int) $news_node->id(), \Drupal::state()->get('ets.news.article_ids', []), TRUE)))) {
-    $suggestions[] = 'page__ets_news';
-    return;
-  }
-  $node = \Drupal::routeMatch()->getParameter('node');
-  if ($node instanceof \Drupal\node\NodeInterface && ((int) $node->id() === (int) \Drupal::state()->get('ets.about.node', 0) || in_array((int) $node->id(), \Drupal::state()->get('ets.about.detail_nodes', []), TRUE))) {
-    $suggestions[] = 'page__ets_about';
-  }
-}
-require_once __DIR__ . '/includes/ets-projects.inc';
-
-require_once __DIR__ . '/includes/ets-rentals.inc';
-
-require_once __DIR__ . '/includes/ets-support.inc';
-
-require_once __DIR__ . '/includes/ets-calendar.inc';
-
-require_once __DIR__ . '/includes/ets-components.inc';

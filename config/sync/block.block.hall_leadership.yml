@@ -1,0 +1,34 @@
+uuid: ad591607-6d0b-4a5d-99a4-d1bd28de179b
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.leadership
+  module:
+    - system
+  theme:
+    - hall
+id: hall_leadership
+theme: hall
+region: section_nav
+weight: 8
+provider: null
+plugin: 'system_menu_block:leadership'
+settings:
+  id: 'system_menu_block:leadership'
+  label: ''
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: |-
+      /management
+      /management/organogram
+      /management/management
+      /management/hall-council
+      /management/offices

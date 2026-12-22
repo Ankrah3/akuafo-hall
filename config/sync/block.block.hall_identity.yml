@@ -1,0 +1,25 @@
+uuid: 17eba199-132b-4986-8e6e-5ea7ec68ae6f
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:brand_tagline:ab372d61-dcae-44cc-bf00-8f935a70c101'
+  module:
+    - block_content
+  theme:
+    - hall
+id: hall_identity
+theme: hall
+region: footer
+weight: 12
+provider: null
+plugin: 'block_content:ab372d61-dcae-44cc-bf00-8f935a70c101'
+settings:
+  id: 'block_content:ab372d61-dcae-44cc-bf00-8f935a70c101'
+  label: identity
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

@@ -1,0 +1,5 @@
+{{ attach_library('hall/carousel') }}
+<section class="hero" data-slider="{{ paragraph.field_interval.value|default(7000) }}" aria-label="{{ 'Featured images'|t }}">
+  <div class="hero__slides">{{ content.field_slides }}</div>
+  <div class="hero__dots">{% include '@hall/components/controls.html.twig' with {total:paragraph.field_slides|length} %}</div>
+</section>

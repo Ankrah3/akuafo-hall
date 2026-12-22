@@ -1,0 +1,25 @@
+uuid: d7b3f05c-787a-4739-b189-29a0516939a0
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.footer-student-resources
+  module:
+    - system
+  theme:
+    - hall
+id: hall_resources
+theme: hall
+region: resources
+weight: 10
+provider: null
+plugin: 'system_menu_block:footer-student-resources'
+settings:
+  id: 'system_menu_block:footer-student-resources'
+  label: 'Student Resources'
+  label_display: visible
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

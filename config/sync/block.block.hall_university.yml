@@ -1,0 +1,25 @@
+uuid: 81692bce-c104-43b5-9149-8b5a5f6d8b10
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.university
+  module:
+    - system
+  theme:
+    - hall
+id: hall_university
+theme: hall
+region: university
+weight: 3
+provider: null
+plugin: 'system_menu_block:university'
+settings:
+  id: 'system_menu_block:university'
+  label: university
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

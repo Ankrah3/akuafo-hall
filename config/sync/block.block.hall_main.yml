@@ -1,0 +1,20 @@
+uuid: fe887038-580c-43d8-8e26-5b293c4f6972
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - hall
+id: hall_main
+theme: hall
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: main
+  label_display: '0'
+  provider: system
+visibility: {  }

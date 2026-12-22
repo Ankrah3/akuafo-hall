@@ -1,0 +1,5 @@
+<article{{ attributes.addClass(layout ~ '-page') }}>
+  {% if layout == 'archive' %}<section class="container listing-section news-archive-section">{% endif %}
+  {{ content.field_sections }}
+  {% if layout == 'archive' %}</section>{% endif %}
+</article>

@@ -1,0 +1,52 @@
+{% set n = c.node %}
+{% if c.type == 'person' %}
+  {% set past = display == 'people_past' %}
+  {% if c.linked and mode != 'staff' %}<a class="{{ past ? 'master-card' : 'person-card' }}" href="{{ c.url }}">{% else %}<article class="person-card person-card--static">{% endif %}
+    {{ c.image }}<div><p>{{ c.years ?: c.role }}</p>
+      {% if past %}<h2>{{ c.title }}</h2>{% else %}<h3>{{ c.title }}</h3>{% endif %}
+      {% if c.linked %}{% if mode == 'staff' %}<a href="{{ c.url }}">{{ 'View profile'|t }}</a>{% else %}<span>{{ 'View profile'|t }}</span>{% endif %}{% endif %}
+    </div>
+  {% if c.linked and mode != 'staff' %}</a>{% else %}</article>{% endif %}
+{% elseif c.type == 'office' %}
+  <article class="office-feature {{ reverse ? 'office-feature--reverse' }}">
+    <div class="office-feature__media">{{ c.image }}</div><div class="office-feature__copy"><h2>{{ c.title }}</h2><p>{{ c.summary }}</p><a href="{{ c.url }}">{{ 'View full details'|t }}</a></div>
+  </article>
+{% elseif c.type == 'faq' %}
+  <h3>{{ c.title }}</h3>{{ n.field_answer.processed }}
+{% elseif c.type == 'download' %}
+  <article><a href="{{ c.file }}" download>{{ c.title }}</a><p>{{ c.summary }}</p>{{ n.field_updated.value }}</article>
+{% elseif display == 'facilities_home' %}
+  <article class="facility-card facility-card--{{ index }}">{{ c.image }}<span class="facility-card__content"><strong>{{ c.title }}</strong>{% if c.summary %}<small>{{ c.summary }}</small>{% endif %}</span></article>
+{% elseif display == 'facilities_all' %}
+  <article>{{ c.image }}<div><h2>{{ c.title }}</h2><div class="about-prose">{{ c.body ?: c.summary }}</div></div></article>
+{% elseif display == 'announcements_home' %}
+  <article class="announcement-slide" data-slide><div class="container announcement-slide__content"><h2>{{ c.title }}</h2><p>{{ c.summary|slice(0,180) }}</p><a class="announcement-slide__link" href="{{ c.url }}">{{ 'Read more'|t }}</a></div></article>
+{% elseif mode in ['related','combined'] %}
+  <a class="{{ mode == 'related' ? 'related-news__card' : 'content-card' }}" href="{{ c.url }}">
+    {% if c.image %}{{ c.image }}{% else %}<img src="/{{ directory }}/images/akuafo-hall-logo.png" alt="">{% endif %}
+    <div><h3>{{ c.title }}</h3><p>{{ c.summary|slice(0,mode == 'related' ? 120 : 160) }}</p></div>
+  </a>
+{% elseif display == 'newsletters_latest' %}
+  <article class="home-newsletter">
+    <a class="home-newsletter__cover" href="{{ c.url }}">{% if c.image %}{{ c.image }}{% else %}<span class="home-newsletter__placeholder">{{ n.field_series.value }}</span>{% endif %}</a>
+    <div class="home-newsletter__details"><p class="meta">{{ c.date }}</p><h3><a href="{{ c.url }}">{{ c.title }}</a></h3><p>{{ c.summary }}</p><a class="text-link" href="{{ c.url }}">{{ 'Read newsletter'|t }}</a></div>
+  </article>
+{% elseif display == 'newsletters_all' %}
+  <article class="newsletter-document-card"><div class="newsletter-document-card__cover">
+    {% if c.image %}{{ c.image }}{% else %}<div class="newsletter-cover-placeholder"><span>{{ n.field_series.value }}</span></div>{% endif %}</div>
+    <div class="newsletter-document-card__details"><h2><a href="{{ c.url }}">{{ c.title }}</a></h2><a class="newsletter-document-card__download" href="{{ c.file }}" download>{{ 'Download Newsletter'|t }} ↓</a></div>
+  </article>
+{% elseif display in ['news_latest','events_upcoming'] %}
+  {% if index == 1 %}
+    <article class="featured-{{ c.type }}"><a class="media-frame media-frame--{{ c.type }}" href="{{ c.url }}">{{ c.image }}</a>
+      <p class="meta">{{ c.date }}{% if n.field_venue.value %} · {{ n.field_venue.value }}{% endif %}</p>
+      <h3><a href="{{ c.url }}">{{ c.title }}</a></h3><p>{{ c.summary|slice(0,220) }}</p>
+      <a class="text-link" href="{{ c.url }}">{{ c.type == 'news' ? 'Read story'|t : 'View event'|t }}</a>
+    </article>
+  {% else %}<article><p class="meta">{{ c.date }}</p><a href="{{ c.url }}">{{ c.title }}</a></article>{% endif %}
+{% else %}
+  <a class="news-archive-card" href="{{ c.url }}">
+    {% if c.image %}{{ c.image }}{% else %}<img src="/{{ directory }}/images/akuafo-hall-logo.png" alt="">{% endif %}
+    <div>{% if c.type == 'event' %}<time>{{ c.date }}</time>{% endif %}<h2>{{ c.title }}</h2></div>
+  </a>
+{% endif %}

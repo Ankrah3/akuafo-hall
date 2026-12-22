@@ -1,0 +1,25 @@
+uuid: 074ee6a3-544f-42e9-976b-76081ed83f12
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.footer-explore
+  module:
+    - system
+  theme:
+    - hall
+id: hall_explore
+theme: hall
+region: explore
+weight: 9
+provider: null
+plugin: 'system_menu_block:footer-explore'
+settings:
+  id: 'system_menu_block:footer-explore'
+  label: Explore
+  label_display: visible
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

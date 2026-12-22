@@ -39,3 +39,7 @@ Created eight patterns. Explicit mirror aliases attach at node creation. Next, P
 ## Phase 3 and 2.9: import pages and deduplicated local Media
 
 Imported twice with stable counts of 93 nodes, 136 paragraphs, 36 Media, six terms, three blocks, 30 links and 72 aliases. All Views executed. Administration returned three staff. Front page HTTP check passed after cache rebuild. The sole event has passed. Next, Phase 4 theme.
+
+## Phase 4 and 2.10: replace school theme with responsive Hall components
+
+Replaced legacy templates, assets, settings and regions. Placed blocks and disabled the extra Standard Home link. Chromium checked six pages at 360, 768 and 1280 px with no horizontal overflow or browser errors. Both carousels and mobile navigation worked. Next, Phase 5 crawl and editor checks.

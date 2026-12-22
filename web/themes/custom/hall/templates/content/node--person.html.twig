@@ -1,0 +1,6 @@
+<article class="profile-page"><div class="container master-profile__grid">
+  <div>{{ c.image }}</div><div class="management-portfolio-copy">
+    <a class="back-link" href="{{ c.years ? '/about/past-hall-masters' : '/management/management' }}">← {{ c.appointment.field_group.entity.label }}</a>
+    <h1>{{ c.title }}</h1><p class="management-portfolio-role">{{ c.years ?: c.role }}</p><div class="about-prose">{{ content.field_bio }}</div>
+  </div>
+</div></article>
