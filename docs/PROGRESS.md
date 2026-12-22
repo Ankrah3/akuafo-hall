@@ -180,3 +180,7 @@ Reproduced four contextual controls at the same vertical position. The homepage 
 ## Carousel controls
 
 Removed the separate pause symbol from the shared controls and updated the carousel script and browser checks. Next, the welcome block label, button and browser verification.
+
+## Welcome text and button
+
+Changed the CTA banner label to Text and verified it through the homepage pencil as both Content editor and Administrator. Discover Our Hall now uses the Hall green button and links to /about. Confirmed three dots on each carousel, slide selection, pause and resume, button color and destination, and no overflow at 360, 768 and 1280 pixels. The test selects an inactive dot after hovering to avoid racing the slideshow timer. The homepage text comparison passed and Drupal reported no config differences.

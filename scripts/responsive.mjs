@@ -16,6 +16,9 @@ for (const width of [360,768,1280]){
   console.log(width,path,'overflow',overflow,await page.locator('h1').allTextContents());
   if(path==='/'){
    console.log(await page.locator('.primary-navigation a').allTextContents());
+   const welcome=page.locator('.welcome__button');
+   if(await welcome.count()!==1 || await welcome.getAttribute('href')!=='/about'
+      || await welcome.evaluate(el=>getComputedStyle(el).backgroundColor)!=='rgb(7, 91, 58)')errors.push('Welcome button '+width);
    await page.screenshot({path:'home-'+width+'.png'});
    if(width<1000) {
     await page.click('.menu-toggle');
@@ -23,8 +26,12 @@ for (const width of [360,768,1280]){
     await page.keyboard.press('Escape');
    }
    for(const slider of ['.hero','.announcement-carousel']){
-    await page.locator(slider+' [data-dot]').nth(1).click();
-    await page.waitForSelector(slider+' [data-slide]:nth-child(2).is-active',{timeout:4000});
+    // The carousel may have advanced during page load. Hover to stop its timer.
+    await page.locator(slider).hover();
+    const dots=page.locator(slider+' [data-dot]');
+    const index=await dots.nth(1).getAttribute('aria-current')==='true' ? 2 : 1;
+    await dots.nth(index).click();
+    await page.waitForSelector(slider+' [data-slide]:nth-child('+(index+1)+').is-active',{timeout:4000});
     const active = page.locator(slider+' [data-dot].is-active');
     if(await page.locator(slider+' button').count()!==3)errors.push('Unexpected controls '+slider);
     await active.click();

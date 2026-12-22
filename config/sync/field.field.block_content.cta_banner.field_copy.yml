@@ -11,7 +11,7 @@ id: block_content.cta_banner.field_copy
 field_name: field_copy
 entity_type: block_content
 bundle: cta_banner
-label: Copy
+label: Text
 description: ''
 required: false
 translatable: true

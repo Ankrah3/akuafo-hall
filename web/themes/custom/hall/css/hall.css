@@ -97,3 +97,16 @@ html { scroll-padding-top: var(--drupal-displace-offset-top, 0px); }
 .hall-related { max-width: 1120px; }
 .hall-related > h2 { margin-bottom: 34px; }
 .office-staff .view-hall-people { width: 100%; }
+
+.welcome .welcome__button {
+  background: var(--hall-green);
+  color: var(--white);
+  min-height: 44px;
+  padding: 12px 24px;
+  font-size: 1rem;
+  text-decoration: none;
+}
+.welcome .welcome__button:is(:hover, :focus-visible) {
+  background: var(--hall-green-dark);
+  color: var(--white);
+}

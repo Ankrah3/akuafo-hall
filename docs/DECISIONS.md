@@ -141,3 +141,7 @@ Use Inline Entity Form for ordered slide references with Media thumbnails. Remov
 ### Carousel controls
 
 Both carousels now use the active navigation dot to pause or resume playback. Its accessible label and tooltip show the available action. Other dots jump to their slide. Keep the unmodified mirror as the comparison source.
+
+### Welcome block
+
+The CTA banner label is Text. Its machine name stays field_copy to preserve stored content and imports. The welcome link uses Hall green on the homepage. The shared 404 template keeps its existing link treatment.
