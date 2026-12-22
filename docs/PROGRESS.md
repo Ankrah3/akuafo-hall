@@ -64,3 +64,7 @@ Verified all three modules and both roles. Next, restore the document and toolba
 ## Review A2: preserve Drupal page attachments and toolbar spacing
 
 Added Hall HTML and restricted navigation markup to site menus. Next, contextual render regions.
+
+## Review A3: restore contextual regions for blocks, Views and node rows
+
+Rendered original Views rows and Drupal title attachments. Next, verify the editing controls in both roles.

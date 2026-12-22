@@ -1,1 +1,4 @@
+{% set contextual = title_suffix or title_prefix %}
+{% if contextual %}<div{{ attributes.addClass('hall-card-editor') }}>{{ title_prefix }}{{ title_suffix }}{% endif %}
 {% if c %}{% include '@hall/components/card.html.twig' with {index:1} %}{% else %}{{ content }}{% endif %}
+{% if contextual %}</div>{% endif %}

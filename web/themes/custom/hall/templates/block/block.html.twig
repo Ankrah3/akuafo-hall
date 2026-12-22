@@ -1,4 +1,7 @@
+<div{{ attributes.addClass('hall-block', 'hall-block--' ~ base_plugin_id|clean_class) }}>
+{{ title_prefix }}
 {% if label %}<h2>{{ label }}</h2>{% endif %}
+{{ title_suffix }}
 {% if block_id == 'hall_identity' %}
   <p>{{ record.field_description.value }}</p>
 {% elseif block_id == 'hall_motto' %}
@@ -27,3 +30,4 @@
 {% elseif block_id == 'hall_connect' %}
   <div class="social-links footer-socials">{{ content }}</div>
 {% else %}{{ content }}{% endif %}
+</div>

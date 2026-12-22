@@ -1,5 +1,5 @@
 {% if archive %}
-<article class="container content-detail news-detail">
+<article{{ attributes.addClass('container content-detail news-detail') }}>{{ title_prefix }}{{ title_suffix }}
   <header class="news-detail__header"><h1>{{ c.title }}</h1>
     {% if c.type == 'event' %}<p class="content-detail__meta">{{ c.date }} · {{ node.field_venue.value }}</p>{% endif %}
   </header>
@@ -11,4 +11,4 @@
   {% if more|striptags|trim %}<section class="related-news"><div class="section-heading"><div><h2>{{ 'More @type'|t({'@type':archive|capitalize}) }}</h2></div></div>{{ more }}</section>{% endif %}
   <div class="news-detail__all"><a href="{{ archive_url }}">{{ 'View all @type'|t({'@type':archive}) }}</a></div>
 </article>
-{% else %}<article class="container"><h1>{{ label }}</h1>{{ content }}</article>{% endif %}
+{% else %}<article{{ attributes.addClass('container') }}>{{ title_prefix }}{{ title_suffix }}<h1>{{ label }}</h1>{{ content }}</article>{% endif %}

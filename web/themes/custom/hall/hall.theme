@@ -69,7 +69,12 @@ function hall_list($display, $args = []) {
   if ($mode === 'all' && $name === 'news' && ($category = Drupal::request()->query->getInt('category'))) {
     $args = [$category];
   }
-  return $view->buildRenderable($mode, $args);
+  $build = $view->buildRenderable($mode, $args);
+  $build['#view_id'] = $view->id();
+  $build['#view_display_show_admin_links'] = TRUE;
+  $build['#view_display_plugin_id'] = 'block';
+  views_add_contextual_links($build, 'block', $mode);
+  return $build;
 }
 
 function hall_card($node, $group = NULL, $office = NULL, $full = FALSE) {
@@ -112,6 +117,10 @@ function hall_card($node, $group = NULL, $office = NULL, $full = FALSE) {
 function hall_preprocess_node(&$variables) {
   $n = $variables['node'];
   if (!$n->hasField('field_source_key')) {
+    return;
+  }
+  if (isset($variables['elements']['#hall_row'])) {
+    $variables += $variables['elements']['#hall_row'];
     return;
   }
   $type = $n->bundle();
@@ -200,8 +209,16 @@ function hall_preprocess_views_view_unformatted(&$variables) {
   }
   $variables['display'] = substr($view->id(), 5) . '_' . $view->current_display;
   $variables['mode'] = $view->current_display;
-  foreach ($view->result as $row) {
-    $variables['cards'][] = hall_card($row->_entity, $view->args[0] ?? NULL, $view->args[1] ?? NULL);
+  foreach ($view->result as $i => $row) {
+    $card = hall_card($row->_entity, $view->args[0] ?? NULL, $view->args[1] ?? NULL);
+    $variables['cards'][] = $card;
+    $build = &$variables['rows'][$i]['content'];
+    $build['#hall_row'] = [
+      'c' => $card, 'index' => $i + 1, 'reverse' => $i % 2,
+      'mode' => $view->current_display, 'display' => $variables['display'],
+    ];
+    // The same record has different markup by display, position and roster.
+    unset($build['#cache']['keys']);
   }
 }
 
@@ -226,5 +243,12 @@ function hall_paragraph_view_alter(&$build, $entity, $display) {
 function hall_theme_suggestions_menu_alter(&$suggestions, $variables) {
   if (in_array($variables['menu_name'], ['main', 'university', 'social', 'header-cta', 'about', 'leadership', 'footer-explore', 'footer-student-resources'], TRUE)) {
     $suggestions[] = 'menu__hall';
+  }
+}
+
+function hall_theme_suggestions_node_alter(&$suggestions, $variables) {
+  $mode = $variables['elements']['#view_mode'];
+  if (in_array($mode, ['card', 'teaser']) && $variables['elements']['#node']->hasField('field_source_key')) {
+    $suggestions[] = 'node__' . $mode;
   }
 }

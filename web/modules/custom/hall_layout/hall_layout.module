@@ -1,0 +1,24 @@
+<?php
+
+use Drupal\Core\Url;
+
+/** Provide the edit link even when the node is the current canonical route. */
+function hall_layout_node_view_alter(&$build, $node, $display) {
+  if ($node->hasField('field_source_key') && !$node->isNew() && empty($node->in_preview)) {
+    $build['#contextual_links']['node'] = ['route_parameters' => ['node' => $node->id()]];
+  }
+}
+
+/** Editors manage the records in a View without configuration access. */
+function hall_layout_contextual_links_view_alter(&$element, $items) {
+  $id = $element['#contextual_links']['entity.view.edit_form']['route_parameters']['view'] ?? '';
+  if (!str_starts_with($id, 'hall_')) {
+    return;
+  }
+  $view = Drupal\views\Entity\View::load($id);
+  $types = $view?->get('display')['default']['display_options']['filters']['type']['value'] ?? [];
+  $url = Url::fromRoute('view.content.page_1', [], ['query' => ['type' => reset($types)]]);
+  if ($types && $url->access()) {
+    $element['#links']['hall-items'] = ['title' => t('Manage listed content'), 'url' => $url];
+  }
+}

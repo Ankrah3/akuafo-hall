@@ -73,3 +73,23 @@ body.toolbar-fixed, body.toolbar-tray-open {
 .site-header { position: relative; }
 html { scroll-padding-top: var(--drupal-displace-offset-top, 0px); }
 .skip-link:focus { top: calc(var(--drupal-displace-offset-top, 0px) + 10px); }
+.site-header .hall-block--system-menu-block,
+.site-footer .hall-block--system-menu-block { display: contents; }
+.site-header .contextual-region { position: relative; }
+.site-footer .contextual a { color: var(--ink); }
+.hall-block > .contextual, .hall-card-editor > .contextual { z-index: 40; }
+.hall-card-editor > a, .hall-card-editor > article { height: 100%; }
+.announcement-carousel__slides .hall-card-editor { grid-area: 1 / 1; }
+.announcement-carousel__slides .hall-card-editor:has([inert]) { visibility: hidden; }
+/* Keep menu contextual buttons anchored to their own navigation region. */
+.site-header .hall-block--system-menu-block {
+  position: relative;
+  display: flex;
+  align-items: inherit;
+  gap: inherit;
+}
+.university-bar .hall-block--system-menu-block { align-items: center; }
+.primary-navigation .hall-block--system-menu-block { flex-direction: inherit; }
+.primary-navigation .contextual ul.contextual-links { display: none; }
+.primary-navigation .contextual.open ul.contextual-links { display: block; }
+.primary-navigation .contextual li { display: block; }

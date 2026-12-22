@@ -29,3 +29,7 @@ Administrator inherits all permissions. Editors can update the three existing Ha
 ### Review A2: preserve Drupal page attachments and toolbar spacing
 
 The inherited Classy template already included top and bottom attachments. Keep these explicit in Hall and let Drupal calculate toolbar displacement with the header in normal flow.
+
+### Review A3: restore contextual regions for blocks, Views and node rows
+
+Each card uses its node render array with per-display context. The editor View action opens the filtered content list while administrators retain Edit view. No Views administration grant was added.
