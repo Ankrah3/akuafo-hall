@@ -1,0 +1,23 @@
+uuid: 6f84f117-fa83-4a32-b78d-7a1e5652159e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_weight
+    - node.type.homepage_slide
+id: node.homepage_slide.field_weight
+field_name: field_weight
+entity_type: node
+bundle: homepage_slide
+label: Weight
+description: 'Lower numbers appear first.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

@@ -195,6 +195,10 @@ slide_descriptions = [
     "Guests at an indoor gathering with green and white balloons",
     "Group outside the Akuafo Hall Comfort Zone",
 ]
+for index, (slide, desc) in enumerate(zip(home["slides"], slide_descriptions, strict=True)):
+    add("slide-" + str(index+1), "homepage_slide", desc,
+        photo=media(slide["image_url"], desc), weight=index)
+
 page("/home","Akuafo Hall",
     part("hero_slider",interval=home["carousel_interval"],slides=[
         part("hero_slide",image=media(s["image_url"],desc)) for s,desc in zip(home["slides"],slide_descriptions,strict=True)]),

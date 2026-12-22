@@ -1,0 +1,19 @@
+uuid: 939d7f3c-7569-4c40-9fa9-2043e8759cea
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_heading
+    - node.type.homepage_slide
+id: node.homepage_slide.field_heading
+field_name: field_heading
+entity_type: node
+bundle: homepage_slide
+label: Heading
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,22 @@
+uuid: 823f0662-2e22-487f-8ef8-343c6c7c5337
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_copy
+    - node.type.homepage_slide
+  module:
+    - text
+id: node.homepage_slide.field_copy
+field_name: field_copy
+entity_type: node
+bundle: homepage_slide
+label: Copy
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

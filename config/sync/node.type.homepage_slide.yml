@@ -1,0 +1,11 @@
+uuid: 18e342ac-dcc0-4eb6-9e5d-255e36956a74
+langcode: en
+status: true
+dependencies: {  }
+name: 'Homepage slide'
+type: homepage_slide
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

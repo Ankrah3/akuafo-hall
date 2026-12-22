@@ -1,0 +1,19 @@
+uuid: 55548155-f555-4c9b-8bae-e9f80de0c763
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_key
+    - node.type.homepage_slide
+id: node.homepage_slide.field_source_key
+field_name: field_source_key
+entity_type: node
+bundle: homepage_slide
+label: 'Source key'
+description: 'Managed by the mirror importer.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

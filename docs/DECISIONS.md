@@ -105,3 +105,7 @@ Contact references the existing address and enquiry blocks directly. Remove thei
 ### Regions 1: add Hall section regions and shared social block
 
 No docs/reference-grasag export was present. Public GRASAG markup shows hero, content, footer, nav-main, top-bar, block_1 and page_1. Preserve existing Hall header and footer identifiers. Use hero, welcome, news, master, announcements, events, newsletters, facilities and story in mirror order. The latest brief supersedes ordered references.
+
+### Regions 2: create Homepage slide nodes and a hero View
+
+Use homepage_slide with photo, optional heading, copy, link and weight. Keep the mirrored image descriptions as administrative titles. Editors can publish or reorder slides individually.

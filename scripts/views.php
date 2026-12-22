@@ -10,6 +10,7 @@ function fieldHandler($key, $plugin, $options, $suffix = 'value', $person = FALS
     $options + ['relationship' => $person ? 'field_appointments' : 'none']);
 }
 $lists = [
+  'slides' => ['homepage_slide','weight','block_1'],
   'news' => ['news','published','latest all related combined'],
   'events' => ['event','start','upcoming past all related combined'],
   'announcements' => ['announcement','published','home all related combined'],
@@ -21,6 +22,9 @@ $lists = [
   'downloads' => ['download','weight','all'],
 ];
 foreach ($lists as $id => [$bundle, $order, $modes]) {
+  if (getenv('HALL_SLIDES_ONLY') && $id !== 'slides') {
+    continue;
+  }
   $people = $bundle === 'person';
   $base = [
     'access' => ['type' => 'perm', 'options' => ['perm' => 'access content']],

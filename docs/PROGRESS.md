@@ -140,3 +140,7 @@ Compared router-only pages. Next, global social block and retirement of legacy s
 ## Regions 1: add Hall section regions and shared social block
 
 Verified 79 placements on the 25 source landing pages before replacement. Added homepage regions, banner, sidebar and related. Next, create slide nodes and native Views pages.
+
+## Regions 2: create Homepage slide nodes and a hero View
+
+Created three weighted slide nodes referencing the original Media. Next, archive page displays and route ownership.

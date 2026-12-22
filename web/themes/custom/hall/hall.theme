@@ -103,7 +103,7 @@ function hall_card($node, $group = NULL, $office = NULL, $full = FALSE) {
       $photo = $a->field_image->entity ?: $photo;
     }
   }
-  $card['image'] = hall_media($photo, $type === 'person' ? 'portrait' : ($full ? 'gallery' : 'card'), $type === 'person' ? $card['title'] : NULL);
+  $card['image'] = hall_media($photo, $type === 'homepage_slide' ? 'hero' : ($type === 'person' ? 'portrait' : ($full ? 'gallery' : 'card')), $type === 'person' ? $card['title'] : NULL);
   $date = ['event' => 'start', 'newsletter' => 'issue', 'announcement' => 'published', 'news' => 'published'][$type] ?? NULL;
   if ($date && ($value = $node->get('field_' . $date)->value)) {
     $card['date'] = Drupal::service('date.formatter')->format(strtotime($value . ' UTC'), 'custom', 'j F Y', 'Africa/Accra');

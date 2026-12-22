@@ -3,7 +3,15 @@
   {% set words = n.field_series.value|split(' ') %}
   {% set series = words|slice(0,-1)|join(' ') %}
 {% endif %}
-{% if c.type == 'person' %}
+{% if c.type == 'homepage_slide' %}
+  <div class="hero__slide" data-slide>{{ c.image }}
+    {% if n.field_heading.value or n.field_link.uri %}
+      <div class="hero__advert"><div><h2>{{ n.field_heading.value }}</h2>{{ c.body }}
+        {% if n.field_link.uri %}<a href="{{ n.field_link.0.url }}">{{ n.field_link.title }}</a>{% endif %}
+      </div></div>
+    {% endif %}
+  </div>
+{% elseif c.type == 'person' %}
   {% set past = display == 'people_past' %}
   {% if c.linked and mode != 'staff' %}<a class="{{ past ? 'master-card' : 'person-card' }}" href="{{ c.url }}">{% else %}<article class="person-card person-card--static">{% endif %}
     {{ c.image }}<div><p>{{ c.years ?: c.role }}</p>

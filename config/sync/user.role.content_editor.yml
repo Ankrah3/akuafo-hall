@@ -26,6 +26,7 @@ dependencies:
     - node.type.event
     - node.type.facility
     - node.type.faq
+    - node.type.homepage_slide
     - node.type.landing_page
     - node.type.news
     - node.type.newsletter
@@ -71,6 +72,7 @@ permissions:
   - 'create feature_split block content'
   - 'create figure block content'
   - 'create hero_slider block content'
+  - 'create homepage_slide content'
   - 'create image media'
   - 'create landing_page content'
   - 'create listing block content'
@@ -105,6 +107,7 @@ permissions:
   - 'edit any feature_split block content'
   - 'edit any figure block content'
   - 'edit any hero_slider block content'
+  - 'edit any homepage_slide content'
   - 'edit any image media'
   - 'edit any landing_page content'
   - 'edit any listing block content'
@@ -124,6 +127,7 @@ permissions:
   - 'edit own event content'
   - 'edit own facility content'
   - 'edit own faq content'
+  - 'edit own homepage_slide content'
   - 'edit own landing_page content'
   - 'edit own news content'
   - 'edit own newsletter content'
