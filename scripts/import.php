@@ -72,7 +72,8 @@ foreach ($data['items'] as $key => $record) {
 $dir = 'public://hall';
 Drupal::service('file_system')->prepareDirectory($dir, FileSystemInterface::CREATE_DIRECTORY);
 foreach ($data['media'] as $hash => $asset) {
-  $source = __DIR__ . '/../docs/reference-site/akuafo-hall.vercel.app' . $asset['path'];
+  $folder = ($asset['source'] ?? '') === 'assets-raw' ? 'assets-raw' : 'reference-site/akuafo-hall.vercel.app';
+  $source = __DIR__ . '/../docs/' . $folder . $asset['path'];
   if (hash_file('sha256', $source) !== $hash) {
     throw new RuntimeException("Changed source $source");
   }

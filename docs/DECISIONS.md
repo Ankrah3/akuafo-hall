@@ -197,3 +197,7 @@ Keep the existing Hall newsletters View and homepage placement. Use Views fields
 ### Newsletter calls to action
 
 Keep View all newsletters on the homepage and disable the archive return block on individual issues. Keep the PDF download and related issues available. Use 18 px green text for Read newsletter and 20 px for the issue download at the default browser font size.
+
+### Academic and Student Life Bulletin cover
+
+Store the supplied courtyard photograph in docs/assets-raw and reference it through the newsletter Photo field. Use the same Media item on the homepage, archive and issue page. Preserve the full square image on the card. The extractor and importer include the supplied file without changing the reference mirror.

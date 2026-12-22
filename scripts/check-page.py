@@ -16,6 +16,12 @@ def words(markup):
 
 if mirror.exists():
     source = re.search(r'<main[^>]*>(.*?)</main>', mirror.read_text(), re.S)[1]
+    if path in ('/home', '/newsletters'):
+        # The supplied courtyard photograph replaces the mirror's series placeholder.
+        issue = json.loads(Path('docs/import-data/content.json').read_text())['items']['78']
+        cover = issue['fields']['photo'].removeprefix('media:')
+        assert re.search(r'<img[^>]*src="[^"]*' + re.escape(cover), page)
+        source = re.sub(r'<span class="home-newsletter__placeholder">.*?</span>|<div class="newsletter-cover-placeholder">.*?</div>', '', source, count=1, flags=re.S)
     a, b = words(source), words(page)
     if path == '/home':
         assert page.count('data-slide>') == 6

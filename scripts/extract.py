@@ -20,9 +20,9 @@ review = []
 logo = "/images/akuafo-hall-logo.png"
 avatar = "/media/akuafo/profile-placeholders/avatar.png"
 
-def media(url, alt):
+def media(url, alt, *, supplied=False):
     path = urllib.parse.unquote(url)
-    file = root / path.lstrip("/")
+    file = (Path("docs/assets-raw") if supplied else root) / path.lstrip("/")
     assert file.is_file(), path
     key = sha256(file.read_bytes()).hexdigest()
     if re.search("avatar|placeholder",path,re.I):
@@ -33,6 +33,8 @@ def media(url, alt):
         alt = "Akuafo Hall crest"
     data["media"].setdefault(key, dict(path=path, alt=alt.strip(),
         review=bool(re.search("avatar|placeholder|sample",path,re.I))))
+    if supplied:
+        data["media"][key]["source"] = "assets-raw"
     return "media:" + key
 
 def image(obj, prefix="", fallback="Akuafo Hall"):
@@ -133,6 +135,10 @@ for n in nodes:
     pic = f["field_home_image"]
     add(key,kind,n["title"],url,issue,copy="".join(f["body"]),
         photo=media(pic[0]["url"],n["title"]) if pic else None,**extra)
+    if url == "/newsletters/academic-and-student-life-bulletin":
+        items[key]["fields"]["photo"] = media(
+            "/academic-and-student-life-bulletin.jpg",
+            "Akuafo Hall courtyard with a paved walkway and a white and green residence building", supplied=True)
     if "issue_date" in items[key]["fields"]:
         items[key]["fields"]["issue"] = items[key]["fields"].pop("issue_date")
     items[key]["nid"] = int(key)

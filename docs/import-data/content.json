@@ -179,6 +179,12 @@
       "path": "/media/akuafo/leadership/content/Akuafo_Hall_Organogram_1200x800.png",
       "alt": "organogram",
       "review": false
+    },
+    "2b27f84cd4bc47ed85757fc0a822cb3ed92eee0f569eb29bc628c1384ee3f82f": {
+      "path": "/academic-and-student-life-bulletin.jpg",
+      "alt": "Akuafo Hall courtyard with a paved walkway and a white and green residence building",
+      "review": false,
+      "source": "assets-raw"
     }
   },
   "items": {
@@ -345,7 +351,7 @@
       "path": "/newsletters/academic-and-student-life-bulletin",
       "fields": {
         "copy": "<p>This bulletin brings together academic support information, student-life highlights and notices for residents.</p>",
-        "photo": null,
+        "photo": "media:2b27f84cd4bc47ed85757fc0a822cb3ed92eee0f569eb29bc628c1384ee3f82f",
         "series": "Akuafo Hall Newsletter",
         "pdf": "media:8dd56b1a876e5260a2ce0b5f7d0e6039525aa18fa3b34a18154625a9a425fd91",
         "needs_review": 1,

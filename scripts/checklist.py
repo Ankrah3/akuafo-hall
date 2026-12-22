@@ -45,7 +45,7 @@ for key, node in (data["items"] | data["pages"]).items():
                         announcement="starter copy, two other notices and archive link")[kind]]
     notes = {
         "/newsletters/academic-and-student-life-bulletin":"larger download button and no View all newsletters link",
-        "/home":"three slides, both rotation controls, 2 equal news cards, 3 notices editable from the block pencil, one event card and larger right-aligned News and Events links, 1 newsletter card with series fallback and a right-aligned archive link, 4 facilities and 1955 badge",
+        "/home":"three slides, both rotation controls, 2 equal news cards, 3 notices editable from the block pencil, one event card and larger right-aligned News and Events links, 1 newsletter card with courtyard photo and a right-aligned archive link, 4 facilities and 1955 badge",
         "/about":"profile, Latin motto and logo instruction",
         "/about/facilities":"5 images, first two descriptions and order",
         "/about/past-hall-masters":"20 portraits, exact tenure ranges and links",
