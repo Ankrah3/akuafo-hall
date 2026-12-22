@@ -120,3 +120,7 @@ Verified residence guidance. Next, Student Support.
 ## Review B11: migrate Student Support to reusable blocks
 
 Verified support copy. Next, FAQs.
+
+## Review B12: migrate FAQs to reusable blocks
+
+Verified both answers. Next, secondary leadership pages.
