@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies:
   content:
-    - 'block_content:cta_banner:559417df-482f-41aa-8969-56973857c067'
+    - 'block_content:rich_text:559417df-482f-41aa-8969-56973857c067'
   module:
     - block_content
     - system
@@ -22,7 +22,7 @@ settings:
   provider: block_content
   status: true
   info: ''
-  view_mode: full
+  view_mode: cta_banner
 visibility:
   request_path:
     id: request_path

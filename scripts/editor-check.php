@@ -15,12 +15,12 @@ try {
   if ($account->hasPermission('administer nodes') || $account->hasPermission('administer site configuration')) {
     throw new RuntimeException('Over-privileged editor');
   }
-  foreach (['page_hero', 'section_heading', 'cta_banner','feature_split','message_spotlight','rich_text'] as $type) {
+  foreach (['page_hero', 'feature_split','message_spotlight','rich_text'] as $type) {
     if (!Drupal::entityTypeManager()->getAccessControlHandler('block_content')->createAccess($type, $account)) {
       throw new RuntimeException("Cannot create $type block");
     }
   }
-  $new = BlockContent::create(['type' => 'section_heading', 'info' => 'Editor test', 'field_heading' => 'Latest News', 'reusable' => TRUE]);
+  $new = BlockContent::create(['type' => 'rich_text', 'info' => 'Editor test', 'field_heading' => 'Latest News', 'reusable' => TRUE]);
   if (count($new->validate()) || !$new->get('field_heading')->access('edit', $account)) {
     throw new RuntimeException('Cannot configure heading');
   }

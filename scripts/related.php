@@ -21,7 +21,7 @@ foreach ($links as $name => $link) {
     }
   }
   else {
-    placeHallRegion("hall_return_$name", 'related', 'block_content:' . $link['uuid'], 1, $paths);
+    placeHallRegion("hall_return_$name", 'related', 'block_content:' . $link['uuid'], 1, $paths, '', $link['view_mode']);
   }
 }
 placeHallRegion('hall_officers', 'related', 'views_block:hall_people-staff', 0, ['/management/offices/*'], 'Officers');

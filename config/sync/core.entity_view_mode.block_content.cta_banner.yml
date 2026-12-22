@@ -1,0 +1,11 @@
+uuid: 56e8578d-6972-48d0-a2d4-56e9dd96fc31
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+id: block_content.cta_banner
+label: 'Call to action'
+description: ''
+targetEntityType: block_content
+cache: true

@@ -1,8 +1,0 @@
-uuid: e125c153-0717-4b4e-b755-a8676b8635d2
-langcode: en
-status: true
-dependencies: {  }
-id: section_heading
-label: 'Section heading'
-revision: true
-description: null

@@ -17,7 +17,11 @@ for key, node in (data["items"] | data["pages"]).items():
     sections = [x for x in node.get("blocks", []) if not x.get("disabled")]
     placements = []
     for section in sections:
-        label = "view with title and More link" if section["key"] in ("hall_newsletters-block_1", "hall_facilities-block_1") else section["type"]
+        label = section["type"]
+        if label == "view":
+            label += " with title" if section["key"] == "hall_people-block_1" else " with title and More link"
+        elif "view_mode" in section:
+            label += " / " + section["view_mode"]
         placements.append(f"{section['region']} → {section['placement']} ({label})")
     paragraphs = []
     views = [x['key'] for x in sections if x['type']=='view']
@@ -49,7 +53,7 @@ for key, node in (data["items"] | data["pages"]).items():
                         announcement="starter copy, two other notices and archive link")[kind]]
     notes = {
         "/newsletters/academic-and-student-life-bulletin":"larger download button and no View all newsletters link",
-        "/home":"three slides, both rotation controls, 2 equal news cards, 3 notices editable from the block pencil, one event card and larger right-aligned News and Events links, 1 newsletter card with courtyard photo and a right-aligned archive link, 4 facilities and 1955 badge",
+        "/home":"three slides, active dot playback controls, 2 equal news cards, 3 notices editable from the block pencil, one event card and larger right-aligned News and Events links, 1 newsletter card with courtyard photo and a right-aligned archive link, 4 facilities and 1955 badge",
         "/about":"profile, Latin motto and logo instruction",
         "/about/facilities":"5 images, all five descriptions and order",
         "/about/past-hall-masters":"20 portraits, exact tenure ranges and links",
@@ -64,7 +68,7 @@ for key, node in (data["items"] | data["pages"]).items():
         "/news":"new residents then Farmers’ Market",
         "/events":"one archived Christmas event",
         "/newsletters":"cover, issue link and direct PDF",
-        "/announcements":"3 linked notices with crest fallback",
+        "/announcements":"3 linked notices with dates and summaries",
         "/news-events":"2 articles, 1 event and 3 notices",
         "/forms-downloads":"retain starter copy and no invented files",
     }
@@ -90,7 +94,7 @@ for title, paths in [("Saved pages",saved), ("Additional router paths and numeri
     for path in sorted(paths):
         target, row = rows[path]
         lines.append("| ☐ | ["+path+"](https://akuafo-hall.vercel.app"+path+") | ["+target+"]("+base+target+") | "+" | ".join(row)+" |")
-lines += ["", "Also open an unknown URL. Confirm HTTP 404, the shared header and footer and the working Return home link from the CTA in content → hall_page_not_found_01 on /page-not-found."]
+lines += ["", "Also open an unknown URL. Confirm HTTP 404, the shared header and footer and the working Return home link from the CTA in content → hall_page_not_found_01 (Text and links / Call to action) on /page-not-found."]
 Path("docs/REVIEW-CHECKLIST.md").write_text("\n".join(lines)+"\n")
 print(len(rows),"review rows")
 

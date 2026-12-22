@@ -3,18 +3,14 @@ langcode: en
 status: true
 dependencies:
   config:
-    - block_content.type.callout
     - block_content.type.contact_info
-    - block_content.type.cta_banner
     - block_content.type.enquiry
     - block_content.type.feature_split
-    - block_content.type.figure
     - block_content.type.hero_slider
     - block_content.type.listing
     - block_content.type.message_spotlight
     - block_content.type.page_hero
     - block_content.type.rich_text
-    - block_content.type.section_heading
     - block_content.type.social_links
     - field.storage.node.field_blocks
     - node.type.landing_page
@@ -34,12 +30,8 @@ settings:
     target_bundles:
       hero_slider: hero_slider
       page_hero: page_hero
-      cta_banner: cta_banner
       feature_split: feature_split
-      callout: callout
-      section_heading: section_heading
       rich_text: rich_text
-      figure: figure
       message_spotlight: message_spotlight
       listing: listing
       social_links: social_links

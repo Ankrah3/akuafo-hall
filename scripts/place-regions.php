@@ -24,7 +24,7 @@ foreach ($data['pages'] as $path => $page) {
     }
     $plugin = $spec['type'] === 'view' ? 'views_block:' . $spec['key'] : 'block_content:' . $spec['uuid'];
     $visibility[$spec['placement']] = array_merge($visibility[$spec['placement']] ?? [], $paths);
-    placeHallRegion($spec['placement'], $spec['region'], $plugin, $i - 30, $visibility[$spec['placement']], $spec['fields']['heading'] ?? '');
+    placeHallRegion($spec['placement'], $spec['region'], $plugin, $i - 30, $visibility[$spec['placement']], $spec['fields']['heading'] ?? '', $spec['view_mode'] ?? 'full');
   }
   // Preserve former pages and revisions as unpublished copies. Release only
   // aliases pointing to the matching source node.

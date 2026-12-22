@@ -1,8 +1,0 @@
-uuid: 42fed39f-bb38-4311-b3fb-5eea0154c21b
-langcode: en
-status: true
-dependencies: {  }
-id: callout
-label: Callout
-revision: true
-description: null

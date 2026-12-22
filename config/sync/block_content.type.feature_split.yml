@@ -3,6 +3,6 @@ langcode: en
 status: true
 dependencies: {  }
 id: feature_split
-label: 'Feature split'
+label: 'Feature and image'
 revision: true
 description: null

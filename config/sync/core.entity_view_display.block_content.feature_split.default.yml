@@ -5,6 +5,7 @@ dependencies:
   config:
     - block_content.type.feature_split
     - field.field.block_content.feature_split.field_badge
+    - field.field.block_content.feature_split.field_caption
     - field.field.block_content.feature_split.field_copy
     - field.field.block_content.feature_split.field_heading
     - field.field.block_content.feature_split.field_image
@@ -74,5 +75,6 @@ content:
     weight: 5
     region: content
 hidden:
+  field_caption: true
   field_needs_review: true
   field_source_key: true

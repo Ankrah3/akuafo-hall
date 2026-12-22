@@ -6,6 +6,8 @@ dependencies:
     - block_content.type.rich_text
     - field.field.block_content.rich_text.field_copy
     - field.field.block_content.rich_text.field_heading
+    - field.field.block_content.rich_text.field_intro
+    - field.field.block_content.rich_text.field_link
     - field.field.block_content.rich_text.field_needs_review
     - field.field.block_content.rich_text.field_source_key
     - field.field.block_content.rich_text.field_subheading
@@ -42,5 +44,7 @@ content:
     weight: 1
     region: content
 hidden:
+  field_intro: true
+  field_link: true
   field_needs_review: true
   field_source_key: true

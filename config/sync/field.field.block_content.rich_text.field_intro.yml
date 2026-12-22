@@ -1,14 +1,14 @@
-uuid: 341bfb38-67a8-49f2-841f-f0b5eac5bc40
+uuid: 18648e0e-322d-4771-bd5f-a9f1eb8a36b5
 langcode: en
 status: true
 dependencies:
   config:
-    - block_content.type.section_heading
+    - block_content.type.rich_text
     - field.storage.block_content.field_intro
-id: block_content.section_heading.field_intro
+id: block_content.rich_text.field_intro
 field_name: field_intro
 entity_type: block_content
-bundle: section_heading
+bundle: rich_text
 label: Intro
 description: ''
 required: false

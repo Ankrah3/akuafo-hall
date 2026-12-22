@@ -42,3 +42,7 @@ python3 scripts/compare.py
 ```
 
 For the optional browser check, copy scripts/responsive.mjs to a local QA directory with playwright-core 1.66.1 and @sparticuz/chromium 158.0.1 installed. Run the script there via DDEV Node with Chromium’s runtime libraries available. It checks six pages at three widths, exercises navigation and pause and resume on both active dots and checks a deliberately unknown path for HTTP 404. Screenshots stay in the QA directory.
+
+## Existing sites upgrading from the separate section types
+
+Back up the database before updating a populated copy. Before importing the reduced configuration on a site still using the old bundles, run `ddev drush scr ../scripts/share-lists.php`, then `ddev drush scr ../scripts/consolidate-types.php` and `ddev drush cr`. Check the placements with `ddev drush scr ../scripts/check-blocks.php` and review the affected pages. The second pass `ddev exec 'HALL_RETIRE_EMPTY=1 vendor/bin/drush scr ../scripts/consolidate-types.php'` retires only empty definitions. Import the exported configuration after migration. A fresh installation skips these upgrade steps.

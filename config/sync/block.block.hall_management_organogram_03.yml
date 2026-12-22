@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies:
   content:
-    - 'block_content:figure:405fa3d8-69d0-47e2-aa40-f99f41c1ec84'
+    - 'block_content:feature_split:405fa3d8-69d0-47e2-aa40-f99f41c1ec84'
   module:
     - block_content
     - system
@@ -22,7 +22,7 @@ settings:
   provider: block_content
   status: true
   info: ''
-  view_mode: full
+  view_mode: figure
 visibility:
   request_path:
     id: request_path

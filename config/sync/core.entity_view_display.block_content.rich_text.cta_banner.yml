@@ -1,21 +1,24 @@
-uuid: 0d45c44f-7ea6-4f1f-a980-0b43159350fa
+uuid: e3e265e5-1dcf-4ae5-aed3-324b108382aa
 langcode: en
 status: true
 dependencies:
   config:
-    - block_content.type.cta_banner
-    - field.field.block_content.cta_banner.field_copy
-    - field.field.block_content.cta_banner.field_heading
-    - field.field.block_content.cta_banner.field_link
-    - field.field.block_content.cta_banner.field_needs_review
-    - field.field.block_content.cta_banner.field_source_key
+    - block_content.type.rich_text
+    - core.entity_view_mode.block_content.cta_banner
+    - field.field.block_content.rich_text.field_copy
+    - field.field.block_content.rich_text.field_heading
+    - field.field.block_content.rich_text.field_intro
+    - field.field.block_content.rich_text.field_link
+    - field.field.block_content.rich_text.field_needs_review
+    - field.field.block_content.rich_text.field_source_key
+    - field.field.block_content.rich_text.field_subheading
   module:
     - link
     - text
-id: block_content.cta_banner.default
+id: block_content.rich_text.cta_banner
 targetEntityType: block_content
-bundle: cta_banner
-mode: default
+bundle: rich_text
+mode: cta_banner
 content:
   field_copy:
     type: text_default
@@ -45,5 +48,7 @@ content:
     weight: 2
     region: content
 hidden:
+  field_intro: true
   field_needs_review: true
   field_source_key: true
+  field_subheading: true

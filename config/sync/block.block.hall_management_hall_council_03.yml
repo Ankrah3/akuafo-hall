@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies:
   content:
-    - 'block_content:section_heading:065363b9-ad51-5e67-b662-a731add5d381'
+    - 'block_content:rich_text:065363b9-ad51-5e67-b662-a731add5d381'
   module:
     - block_content
     - system
@@ -22,7 +22,7 @@ settings:
   provider: block_content
   status: true
   info: ''
-  view_mode: full
+  view_mode: section_heading
 visibility:
   request_path:
     id: request_path

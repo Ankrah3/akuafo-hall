@@ -25,7 +25,7 @@ Publish a **Newsletter** with an issue date to enter Latest Newsletters. The thr
 
 The first four published **Facilities** by weight appear on the homepage. Update each Facility’s photo, title and optional description in Content. Administrators can edit **Explore Our Facilities** under **Title** and **All facilities** under **More link** in [Hall facilities → Home (block_1)](https://akuafo-hall.ddev.site:8443/admin/structure/views/view/hall_facilities/edit/block_1). The link uses the full listing display.
 
-Administrators can adjust the **Fields** on the Latest block of Hall news and the Upcoming block of Hall events. Keep changes scoped to the block display so the archive pages stay independent.
+For News, Events, Facilities and Announcements, the card displays share **Fields** within each View. An edit for **All displays** changes those cards together. Use **This display** for a deliberate exception. Homepage and combined listing titles and **More link** labels belong to the respective View displays. The JCR executive list uses the People View title.
 
 ## People and assignments
 
@@ -41,7 +41,7 @@ Search Content for the name before creating a Person. Enter the portrait and bio
 ## Edit a page in place
 
 1. Open a public page while signed in. Hover over the section or turn on **Edit** in the toolbar. Use the pencil on a block for text and links, or the pencil on a card to edit the underlying record.
-2. For standalone headings and **View all** links outside the Newsletter and Facilities Views, edit the **Section heading** block. Change the heading, link text and destination. News and Event detail pages omit the related list and return link. Newsletter issues also omit the return link. On other detail pages, edit the return link below the related list.
+2. For a standalone heading or return link, edit its **Text and links** block. Change the heading, link text and destination. News and Event detail pages omit the related list and return link. Newsletter issues also omit the return link. On other detail pages, edit the return link below the related list.
 3. Use **Manage listed content** on a View to find records. Administrators also have **Edit view** for filters, ordering and limits.
 4. Use the homepage banner pencil and choose **Edit**. The **Banner slides** table shows each picture. Choose **Edit** beside a slide, change its photo using Media Library and update the row. Repeat for other pictures, drag rows to reorder them and **Save** the banner. You can create a slide here or select an existing one. Removing a row keeps the slide and its Media for reuse. The **Interval** is in milliseconds (7000 is seven seconds).
 5. Use **Content → Blocks** to find a library block by description. The Hall Master spotlight, Leadership banner, address and social links appear in several places. Check the [placement checklist](REVIEW-CHECKLIST.md) before changing shared material.
@@ -49,6 +49,17 @@ Search Content for the name before creating a Person. Enter the portrait and bio
 Administrators also see **Configure block** and **Remove block** on the banner pencil. These actions change the placement for everyone. To remove a single picture, use **Edit** and remove its row instead.
 
 ## Page structure for site managers
+
+Check the library for an existing section before creating one. A single placement can list several paths when its region, order and layout match. Use another placement of the same record when the region changes, as with the Hall Master welcome.
+
+| Block type | Choose a view mode under Configure block | Examples |
+|---|---|---|
+| Text and links | Full for prose, Section heading for a label and optional link, Call to action for a welcome or recovery message | Hall Rules, Student Support, the five units heading, homepage welcome and 404 |
+| Feature and image | Full for text beside an image, Callout for the motto, Figure for a diagram with caption | About, Our Story, homepage story, Organogram |
+| Page hero | Full | Inner page titles and optional banner images. The four Leadership subpages share one placement. |
+| Message spotlight | Full | Hall Master and JCR President. Choose a Person and group for the portrait and role. |
+
+Use the dedicated Homepage banner and Homepage announcements forms for their ordered items. The contact, enquiry, social and branding blocks have their own fields. Leave types labelled Legacy for historical records.
 
 Open **Structure → Block layout → Hall** to move a block or place an existing library block or Views block. Select the [region](CONTENT-MODEL.md#stable-hall-regions), set **Visibility → Pages** to the exact paths, adjust weight and save. Use `<front>` and `/home` for homepage sections. Check another page to catch accidental global placement. Preserve Main content on Views pages and node details. Edit a related list title through Configure block. A new URL needs a Views page display or explicit route.
 

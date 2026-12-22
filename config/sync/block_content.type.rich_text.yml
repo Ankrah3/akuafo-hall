@@ -3,6 +3,6 @@ langcode: en
 status: true
 dependencies: {  }
 id: rich_text
-label: 'Rich text'
+label: 'Text and links'
 revision: true
 description: null

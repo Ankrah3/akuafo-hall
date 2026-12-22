@@ -23,7 +23,7 @@ Fields are logical names. `?` means optional, `[]` means multiple in editorial o
 | `homepage_slide` | Title for administration, photo, optional heading, formatted copy, link and integer weight | The homepage banner selects and orders these records. Weight controls the separate slide listing. |
 | `person` | Title = display name or supplied role placeholder, portrait?, short bio?, bio? (formatted), appointments[] | Full linked profile, static card, linked card and welcome. Bio can be empty. |
 | `office` | Title = office name, card image?, banner?, summary, responsibilities (formatted), weight (integer) | Directory card and detail with Officers View. |
-| `facility` | Title, image, summary?, body? (formatted), facility type? (term), weight | Grid and detail. Use a short body as the summary fallback. Only Library and IT Lab have copy. |
+| `facility` | Title, image, summary?, body? (formatted), facility type? (term), weight | Grid and detail. Use a short body as the summary fallback. All five facilities have descriptions. |
 | `news` | Publication date, summary?, body (formatted), lead image?, gallery[]?, news category? (term), featured (boolean) | Homepage cards, archive and full article. Derive excerpts when absent. |
 | `event` | Start, end? (date/time), venue?, summary?, body (formatted), image?, gallery[]?, event type? (term), registration link? | Event card and detail. Keep publication and occurrence dates independent. |
 | `announcement` | Publication date, summary?, body (formatted), image?, display start?, expiry?, pin for the standalone View (boolean), weight? | Rotating notice, archive and detail. Use Hall crest fallback for empty card images. |
@@ -41,19 +41,15 @@ Keep article prose, biographies and office responsibilities in their dedicated f
 
 ## Page blocks
 
-All page blocks have an editor-facing description, an importer key and a review flag. Block layout stores each plugin UUID, theme, region, weight and path visibility. Changing a shared block affects all its placements. Drupal renders each placement with access checks, cache metadata and contextual links. The Leadership banner is shared by the four leadership subpages. A single Hall Master spotlight serves home and Management.
+All page blocks have an editor-facing description, an importer key and a review flag. Block layout stores each plugin UUID, theme, region, weight and path visibility. Changing a shared block affects all its placements. Drupal renders each placement with access checks, cache metadata and contextual links. One Leadership banner placement lists all four leadership paths. A single Hall Master spotlight serves home and Management.
 
 | Type | Fields | Use |
 |---|---|---|
 | `homepage_announcements` | Announcements[] → announcement, interval in milliseconds | Ordered inline editing of shared notices. Only published notices within their display dates appear. |
 | `homepage_banner` | Banner slides[] → homepage_slide, interval in milliseconds | The hero region renders selected slides in block order using their card view mode. |
 | `page_hero` | Heading override?, intro?, banner image?, link? | Default to page title. Text-only variant for archives and resources. |
-| `cta_banner` | Heading, text, link | Home introduction and 404 recovery. |
-| `feature_split` | Heading, formatted text, image, image side, badge?, link? | About profile and logo, five story chapters, home story with 1955 badge. No forced year on undated chapters. |
-| `callout` | Heading, highlighted phrase, formatted explanation | About motto. |
-| `section_heading` | Heading, intro?, link? | Standalone group labels such as the five units. |
-| `rich_text` | Heading?, heading level within section, formatted text | One topic per instance, including nested organogram lists and resource guidance. |
-| `figure` | Image, caption?, long description? | Organogram with adjacent explanatory text. |
+| Feature and image (`feature_split`) | Heading, Text, image, image side, badge, caption, link | Full for About, Our Story and the homepage story. Callout for the motto. Figure for the organogram. |
+| Text and links (`rich_text`) | Heading, subheading toggle, intro, formatted Text, link | Full for prose, Section heading for standalone headings and archive links, Call to action for the homepage welcome and 404. |
 | `message_spotlight` | Heading, person reference, group selector, formatted Message, link? | The block owns the message. The matching appointment supplies the role and portrait override. Home links to Leadership, which displays the same message. JCR uses its president. |
 
 Use About navigation before the banner and Leadership navigation after it through menu block placement. Office and current management detail pages have back links instead. Historical profiles retain About navigation. Reuse the same heading and card rendering for matching displays. No separate timeline, statistics, manual card lists or FAQ accordion is needed for the observed layouts.
@@ -101,7 +97,7 @@ Use responsive hero sizes, card, thumbnail, portrait and gallery derivatives. Ke
 | `university`, `networks`, `header`, `action` | University menu, shared Social links, main navigation and newsletter CTA |
 | `highlighted`, `section_nav` | Messages and tabs, About or Leadership menu |
 | `hero`, `welcome`, `news`, `master` | Homepage banner block, introduction CTA, News heading and View, shared Hall Master spotlight |
-| `announcements`, `events`, `newsletters`, `facilities`, `story` | Selected notices, events, newsletters, facilities and illustrated story. The Newsletter and Facilities Views own their headings and archive links. Events uses a separate heading block. |
+| `announcements`, `events`, `newsletters`, `facilities`, `story` | Selected notices, events, newsletters, facilities and illustrated story. Each homepage listing View owns its heading and archive link. |
 | `banner`, `content`, `sidebar`, `related` | Inner banner, page blocks and system main content, optional sidebar, staff or related View and return link |
 | `footer`, `explore`, `resources`, `connect`, `closing`, `copyright` | Identity and address, menu columns, social menu, motto and copyright |
 

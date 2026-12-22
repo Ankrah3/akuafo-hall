@@ -29,6 +29,9 @@ foreach ($data['pages'] as $path => $page) {
       || !in_array($path, explode("\n", $block->getVisibility()['request_path']['pages']))) {
       throw new RuntimeException("Check placement " . $spec['placement']);
     }
+    if (isset($spec['view_mode']) && $block->get('settings')['view_mode'] !== $spec['view_mode']) {
+      throw new RuntimeException("Wrong view mode for " . $spec['placement']);
+    }
     if (isset($spec['uuid'])) {
       $entity = Drupal::service('entity.repository')->loadEntityByUuid('block_content', $spec['uuid']);
       if (!$entity || !$entity->isPublished() || $entity->bundle() !== $spec['type']) {

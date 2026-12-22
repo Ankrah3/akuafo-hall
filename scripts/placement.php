@@ -2,7 +2,7 @@
 
 use Drupal\block\Entity\Block;
 
-function placeHallRegion($id, $region, $plugin, $weight, $paths, $label = '') {
+function placeHallRegion($id, $region, $plugin, $weight, $paths, $label = '', $mode = 'full') {
   if (!Drupal::service('plugin.manager.block')->hasDefinition($plugin)) {
     throw new RuntimeException("Unknown $plugin");
   }
@@ -17,6 +17,9 @@ function placeHallRegion($id, $region, $plugin, $weight, $paths, $label = '') {
   }
   else {
     $settings['label_display'] = '0';
+  }
+  if (str_starts_with($plugin, 'block_content:')) {
+    $settings['view_mode'] = $mode;
   }
   $settings['label'] = $label ?: $id;
   $block->set('settings', $settings)->setRegion($region)->setWeight($weight);

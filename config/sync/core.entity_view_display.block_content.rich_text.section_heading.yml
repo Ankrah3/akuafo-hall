@@ -1,20 +1,23 @@
-uuid: 1538d5e0-edfa-436d-bfc7-2b9cd94445fb
+uuid: 3e4e931d-8172-4984-a3aa-cd054ee8e540
 langcode: en
 status: true
 dependencies:
   config:
-    - block_content.type.section_heading
-    - field.field.block_content.section_heading.field_heading
-    - field.field.block_content.section_heading.field_intro
-    - field.field.block_content.section_heading.field_link
-    - field.field.block_content.section_heading.field_needs_review
-    - field.field.block_content.section_heading.field_source_key
+    - block_content.type.rich_text
+    - core.entity_view_mode.block_content.section_heading
+    - field.field.block_content.rich_text.field_copy
+    - field.field.block_content.rich_text.field_heading
+    - field.field.block_content.rich_text.field_intro
+    - field.field.block_content.rich_text.field_link
+    - field.field.block_content.rich_text.field_needs_review
+    - field.field.block_content.rich_text.field_source_key
+    - field.field.block_content.rich_text.field_subheading
   module:
     - link
-id: block_content.section_heading.default
+id: block_content.rich_text.section_heading
 targetEntityType: block_content
-bundle: section_heading
-mode: default
+bundle: rich_text
+mode: section_heading
 content:
   field_heading:
     type: string
@@ -44,5 +47,7 @@ content:
     weight: 2
     region: content
 hidden:
+  field_copy: true
   field_needs_review: true
   field_source_key: true
+  field_subheading: true

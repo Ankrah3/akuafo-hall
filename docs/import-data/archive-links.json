@@ -1,6 +1,6 @@
 {
   "news": {
-    "type": "section_heading",
+    "type": "rich_text",
     "uuid": "9a977f02-3fa9-5a19-997f-8a37b461ff0a",
     "key": "return/news",
     "fields": {
@@ -9,10 +9,11 @@
         "uri": "internal:/news",
         "title": "View all news"
       }
-    }
+    },
+    "view_mode": "section_heading"
   },
   "events": {
-    "type": "section_heading",
+    "type": "rich_text",
     "uuid": "02c91d36-eabf-5214-b9df-fa8f5eb9421d",
     "key": "return/events",
     "fields": {
@@ -21,10 +22,11 @@
         "uri": "internal:/events",
         "title": "View all events"
       }
-    }
+    },
+    "view_mode": "section_heading"
   },
   "announcements": {
-    "type": "section_heading",
+    "type": "rich_text",
     "uuid": "ae2b971a-1659-5099-b58f-4bfd40a622e6",
     "key": "return/announcements",
     "fields": {
@@ -33,10 +35,11 @@
         "uri": "internal:/announcements",
         "title": "View all announcements"
       }
-    }
+    },
+    "view_mode": "section_heading"
   },
   "newsletters": {
-    "type": "section_heading",
+    "type": "rich_text",
     "uuid": "ef88d612-5b0e-51b4-8530-5b691df5641b",
     "key": "return/newsletters",
     "fields": {
@@ -45,10 +48,11 @@
         "uri": "internal:/newsletters",
         "title": "View all newsletters"
       }
-    }
+    },
+    "view_mode": "section_heading"
   },
   "facilities": {
-    "type": "section_heading",
+    "type": "rich_text",
     "uuid": "7cf999b9-feee-5693-bec2-0fd6614e5b80",
     "key": "return/facilities",
     "fields": {
@@ -57,6 +61,7 @@
         "uri": "internal:/about/facilities",
         "title": "View all facilities"
       }
-    }
+    },
+    "view_mode": "section_heading"
   }
 }

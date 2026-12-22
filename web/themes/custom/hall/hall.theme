@@ -17,7 +17,10 @@ function hall_preprocess_block(&$variables) {
       $variables['social_menu'] = Drupal\hall_layout\ReferencedBlockBuilder::buildPlugin('system_menu_block:social');
     }
     elseif ($record->hasField('field_source_key')) {
-      $variables['component'] = str_replace('_', '-', $record->bundle());
+      // Block layout selects the presentation independently of the stored fields.
+      $mode = $variables['configuration']['view_mode'] ?? 'full';
+      $component = in_array($mode, ['cta_banner', 'section_heading', 'figure', 'callout'], TRUE) ? $mode : $record->bundle();
+      $variables['component'] = str_replace('_', '-', $component);
       hall_section_variables($variables, $record, $parent instanceof Drupal\node\NodeInterface ? $parent : NULL);
     }
   }

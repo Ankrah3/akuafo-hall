@@ -1,16 +1,16 @@
-uuid: 4b900b87-ffba-4413-931f-b7bf79b3673c
+uuid: 71a95277-de99-4ce9-8930-8a8761e79f91
 langcode: en
 status: true
 dependencies:
   config:
-    - block_content.type.section_heading
+    - block_content.type.rich_text
     - field.storage.block_content.field_link
   module:
     - link
-id: block_content.section_heading.field_link
+id: block_content.rich_text.field_link
 field_name: field_link
 entity_type: block_content
-bundle: section_heading
+bundle: rich_text
 label: Link
 description: ''
 required: false

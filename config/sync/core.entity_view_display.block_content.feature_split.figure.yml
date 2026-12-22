@@ -1,0 +1,52 @@
+uuid: 1b9eaa95-3b42-4b20-81dc-9fbadc60f6f6
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.feature_split
+    - core.entity_view_mode.block_content.figure
+    - field.field.block_content.feature_split.field_badge
+    - field.field.block_content.feature_split.field_caption
+    - field.field.block_content.feature_split.field_copy
+    - field.field.block_content.feature_split.field_heading
+    - field.field.block_content.feature_split.field_image
+    - field.field.block_content.feature_split.field_image_left
+    - field.field.block_content.feature_split.field_link
+    - field.field.block_content.feature_split.field_needs_review
+    - field.field.block_content.feature_split.field_source_key
+  module:
+    - text
+id: block_content.feature_split.figure
+targetEntityType: block_content
+bundle: feature_split
+mode: figure
+content:
+  field_caption:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_copy:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_image:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_badge: true
+  field_heading: true
+  field_image_left: true
+  field_link: true
+  field_needs_review: true
+  field_source_key: true

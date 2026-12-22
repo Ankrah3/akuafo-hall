@@ -286,6 +286,10 @@ Path("docs/NEEDS-REVIEW.md").write_text("\n".join(lines)+"\n")
 # Public pages are routes and placements. Keep the library UUIDs stable across installs.
 from uuid import uuid5, NAMESPACE_URL
 uuids = json.loads((out/'block-uuids.json').read_text())
+presentations = {
+    'cta_banner': 'rich_text', 'section_heading': 'rich_text',
+    'figure': 'feature_split', 'callout': 'feature_split',
+}
 home_regions = ['hero','welcome','news','master','announcements','events','newsletters','facilities','story']
 data['pages'] = {}
 for path in list(items):
@@ -308,6 +312,9 @@ for path in list(items):
                 spec['placement'] = 'hall_management_management_01'
             if path in ('/home', '/jcr', '/news-events') and spec['type'] == 'section_heading':
                 spec['disabled'] = True
+            if spec['type'] in presentations:
+                spec['view_mode'] = spec['type']
+                spec['type'] = presentations[spec['type']]
             page_data['blocks'].append(spec)
         if block['type'] == 'listing':
             display = fields['display']

@@ -1698,7 +1698,7 @@
           "placement": "hall_home_01"
         },
         {
-          "type": "cta_banner",
+          "type": "rich_text",
           "fields": {
             "heading": "Welcome to Akuafo Hall",
             "copy": "A vibrant home for leadership, learning and lifelong friendships. Together, we build a stronger and brighter Akuafo community.",
@@ -1710,10 +1710,11 @@
           "key": "/home/cta_banner/1",
           "uuid": "70a841b6-0b5f-4e59-9c0f-f54abcfc9ad9",
           "region": "welcome",
-          "placement": "hall_home_02"
+          "placement": "hall_home_02",
+          "view_mode": "cta_banner"
         },
         {
-          "type": "section_heading",
+          "type": "rich_text",
           "fields": {
             "heading": "Latest News",
             "link": {
@@ -1725,7 +1726,8 @@
           "uuid": "4cf77793-e305-5078-962e-10f87b669980",
           "region": "news",
           "placement": "hall_home_03",
-          "disabled": true
+          "disabled": true,
+          "view_mode": "section_heading"
         },
         {
           "type": "view",
@@ -1769,7 +1771,7 @@
           "placement": "hall_home_06"
         },
         {
-          "type": "section_heading",
+          "type": "rich_text",
           "fields": {
             "heading": "Events",
             "link": {
@@ -1781,7 +1783,8 @@
           "uuid": "502b9ec9-3a7d-50c9-b863-80d835715a71",
           "region": "events",
           "placement": "hall_home_07",
-          "disabled": true
+          "disabled": true,
+          "view_mode": "section_heading"
         },
         {
           "type": "view",
@@ -1793,7 +1796,7 @@
           "placement": "hall_home_08"
         },
         {
-          "type": "section_heading",
+          "type": "rich_text",
           "fields": {
             "heading": "Latest Newsletters",
             "link": {
@@ -1805,7 +1808,8 @@
           "uuid": "1d90ccba-b518-51a3-a117-7182017d1bce",
           "region": "newsletters",
           "placement": "hall_home_09",
-          "disabled": true
+          "disabled": true,
+          "view_mode": "section_heading"
         },
         {
           "type": "view",
@@ -1817,7 +1821,7 @@
           "placement": "hall_home_10"
         },
         {
-          "type": "section_heading",
+          "type": "rich_text",
           "fields": {
             "heading": "Explore Our Facilities",
             "link": {
@@ -1829,7 +1833,8 @@
           "uuid": "65af002c-c9c5-5c2d-ac22-8d544d24eda4",
           "region": "facilities",
           "placement": "hall_home_11",
-          "disabled": true
+          "disabled": true,
+          "view_mode": "section_heading"
         },
         {
           "type": "view",
@@ -1893,7 +1898,7 @@
           "placement": "hall_about_02"
         },
         {
-          "type": "callout",
+          "type": "feature_split",
           "fields": {
             "heading": "Motto",
             "copy": "<p>The motto of Akuafo Hall, <strong>“Laboremus et Sapiamus,” </strong>meaning let us labour and be wise expresses the ideals of <strong>hard work and wisdom</strong> that lie at the heart of the Hall's identity. It calls on every member of the Akuafo community to approach life with diligence while allowing knowledge, sound judgement and wisdom to guide their actions. The motto reflects the belief that meaningful achievement is built not only through persistent effort, but also through thoughtful and responsible decision-making. It therefore serves as an enduring reminder to students, staff and alumni of Akuafo Hall to pursue excellence, contribute positively to society and combine purposeful work with wisdom in all their endeavours.</p>",
@@ -1902,7 +1907,8 @@
           "key": "/about/callout/1",
           "uuid": "9b520e29-9577-4dd1-b4bf-6f5beb454375",
           "region": "content",
-          "placement": "hall_about_03"
+          "placement": "hall_about_03",
+          "view_mode": "callout"
         },
         {
           "type": "feature_split",
@@ -2217,7 +2223,7 @@
           "placement": "hall_management_management_02"
         },
         {
-          "type": "section_heading",
+          "type": "rich_text",
           "fields": {
             "heading": "Akuafo Hall Management",
             "link": null
@@ -2225,7 +2231,8 @@
           "key": "/management/management/people_management/heading",
           "uuid": "80f4b881-3a6e-5c16-bc51-43597dc325e2",
           "region": "content",
-          "placement": "hall_management_management_03"
+          "placement": "hall_management_management_03",
+          "view_mode": "section_heading"
         }
       ],
       "view": "hall_people.page_1"
@@ -2263,7 +2270,7 @@
           "placement": "hall_management_hall_council_02"
         },
         {
-          "type": "section_heading",
+          "type": "rich_text",
           "fields": {
             "heading": "Hall Council Members",
             "link": null
@@ -2271,7 +2278,8 @@
           "key": "/management/hall-council/people_council/heading",
           "uuid": "065363b9-ad51-5e67-b662-a731add5d381",
           "region": "content",
-          "placement": "hall_management_hall_council_03"
+          "placement": "hall_management_hall_council_03",
+          "view_mode": "section_heading"
         }
       ],
       "view": "hall_people.page_2"
@@ -2344,14 +2352,15 @@
           "placement": "hall_management_organogram_02"
         },
         {
-          "type": "figure",
+          "type": "feature_split",
           "fields": {
             "image": "media:9013eb6b59d325f65cf0551a4623c5f75c812d47e63c226dcc99fb819eb9e169"
           },
           "key": "/management/organogram/figure/1",
           "uuid": "405fa3d8-69d0-47e2-aa40-f99f41c1ec84",
           "region": "content",
-          "placement": "hall_management_organogram_03"
+          "placement": "hall_management_organogram_03",
+          "view_mode": "figure"
         },
         {
           "type": "rich_text",
@@ -2378,14 +2387,15 @@
           "placement": "hall_management_organogram_05"
         },
         {
-          "type": "section_heading",
+          "type": "rich_text",
           "fields": {
             "heading": "The Five Units Under the Master"
           },
           "key": "/management/organogram/section_heading/1",
           "uuid": "e61f1e4a-1a26-49f5-b662-24d8b6e3422a",
           "region": "content",
-          "placement": "hall_management_organogram_06"
+          "placement": "hall_management_organogram_06",
+          "view_mode": "section_heading"
         },
         {
           "type": "rich_text",
@@ -2484,7 +2494,7 @@
           "placement": "hall_jcr_02"
         },
         {
-          "type": "section_heading",
+          "type": "rich_text",
           "fields": {
             "heading": "JCR Executives",
             "link": null
@@ -2493,7 +2503,8 @@
           "uuid": "7dec6192-bc0a-5e6a-acef-e29deb7a7b9c",
           "region": "content",
           "placement": "hall_jcr_03",
-          "disabled": true
+          "disabled": true,
+          "view_mode": "section_heading"
         },
         {
           "type": "view",
@@ -2664,7 +2675,7 @@
           "placement": "hall_faqs_01"
         },
         {
-          "type": "section_heading",
+          "type": "rich_text",
           "fields": {
             "heading": "Common questions",
             "link": null
@@ -2672,7 +2683,8 @@
           "key": "/faqs/faqs_all/heading",
           "uuid": "8ec5a378-efe0-51c7-9c6a-70c428d023fb",
           "region": "content",
-          "placement": "hall_faqs_02"
+          "placement": "hall_faqs_02",
+          "view_mode": "section_heading"
         }
       ],
       "view": "hall_faqs.page_1"
@@ -2804,7 +2816,7 @@
           "placement": "hall_news_events_01"
         },
         {
-          "type": "section_heading",
+          "type": "rich_text",
           "fields": {
             "heading": "Latest News",
             "link": {
@@ -2816,7 +2828,8 @@
           "uuid": "600d782a-b82f-5636-84e9-ade09e287629",
           "region": "content",
           "placement": "hall_news_events_02",
-          "disabled": true
+          "disabled": true,
+          "view_mode": "section_heading"
         },
         {
           "type": "view",
@@ -2828,7 +2841,7 @@
           "placement": "hall_news_events_03"
         },
         {
-          "type": "section_heading",
+          "type": "rich_text",
           "fields": {
             "heading": "Events",
             "link": {
@@ -2840,7 +2853,8 @@
           "uuid": "d21d3868-22d8-5e80-96d8-0af439fd890d",
           "region": "content",
           "placement": "hall_news_events_04",
-          "disabled": true
+          "disabled": true,
+          "view_mode": "section_heading"
         },
         {
           "type": "view",
@@ -2852,7 +2866,7 @@
           "placement": "hall_news_events_05"
         },
         {
-          "type": "section_heading",
+          "type": "rich_text",
           "fields": {
             "heading": "Announcements",
             "link": {
@@ -2864,7 +2878,8 @@
           "uuid": "16d05a02-429f-5347-9079-6455b9e34ee3",
           "region": "content",
           "placement": "hall_news_events_06",
-          "disabled": true
+          "disabled": true,
+          "view_mode": "section_heading"
         },
         {
           "type": "view",
@@ -2886,7 +2901,7 @@
       },
       "blocks": [
         {
-          "type": "cta_banner",
+          "type": "rich_text",
           "fields": {
             "heading": "Page not found",
             "copy": "The page may have moved. Use the navigation above or return to the homepage.",
@@ -2898,7 +2913,8 @@
           "key": "/page-not-found/cta_banner/1",
           "uuid": "559417df-482f-41aa-8969-56973857c067",
           "region": "content",
-          "placement": "hall_page_not_found_01"
+          "placement": "hall_page_not_found_01",
+          "view_mode": "cta_banner"
         }
       ]
     }

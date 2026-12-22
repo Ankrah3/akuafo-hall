@@ -264,3 +264,7 @@ Renamed Copy to Text on Feature split blocks. Verified the homepage story form s
 ## Reuse review 1 — lists and placements
 
 Captured 85 routes and backed up the database before consolidation. Shared the field-based cards across the archives and combined lists. Disabled six standalone headings and three duplicate Leadership placements. All 25 layouts and four homepage lists passed. Only /news, /events, /announcements and /news-events changed main text as expected from richer cards. Export and config status passed. Next, consolidate block types while retaining revisions.
+
+## Reuse review 2 — fewer types
+
+Moved 21 blocks into two reusable types with four view modes. Verified stored fields, UUIDs and revision rows before retiring empty definitions. All 96 nodes and 95 block records remain. Node types went from 13 to 11 and block types from 17 to 12, including one and two archive types respectively. Verified 25 page layouts, the editor draft test, view modes, homepage cards and clean config. Next, cross-page and rebuild QA.

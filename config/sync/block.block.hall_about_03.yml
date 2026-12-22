@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies:
   content:
-    - 'block_content:callout:9b520e29-9577-4dd1-b4bf-6f5beb454375'
+    - 'block_content:feature_split:9b520e29-9577-4dd1-b4bf-6f5beb454375'
   module:
     - block_content
     - system
@@ -22,7 +22,7 @@ settings:
   provider: block_content
   status: true
   info: ''
-  view_mode: full
+  view_mode: callout
 visibility:
   request_path:
     id: request_path
