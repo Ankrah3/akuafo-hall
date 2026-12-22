@@ -192,3 +192,7 @@ Switched both placed block_1 displays to Views fields with a three-item cap. Ver
 ## Smaller homepage news cards
 
 Verified the two live stories and a browser-only preview of a third. Cards measured 312px at 1024px and 380px at 1280px with both counts. Checked the stacked phone and two-column tablet layouts. No content changed. Configuration export and status passed.
+
+## Left-aligned News and Events
+
+Verified matching card widths and first-card alignment with each heading in Chromium at 360, 768, 1024 and 1280 pixels. Previewed one to three cards per section in the browser without adding records. Config export and status passed.

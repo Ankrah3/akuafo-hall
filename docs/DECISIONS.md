@@ -153,3 +153,7 @@ Reuse the existing News and Event types, Views and placements. Override the home
 ### Homepage news sizing
 
 At desktop widths from 1024px, size each news card for a three-card row and center the available stories. Keep the single-event layout scoped to Events.
+
+### Shared News and Events sizing
+
+Both homepage lists now reserve three desktop columns, starting at the left edge of their headings. This supersedes centering the News cards and widening a single Event. Empty columns preserve the same width when fewer items are published.

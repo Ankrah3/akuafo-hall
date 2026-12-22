@@ -1,9 +1,10 @@
 .hall-feed {
   display: grid;
   gap: clamp(20px, 2.4vw, 32px);
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr));
 }
 .hall-feed-card {
+  min-width: 0;
   position: relative;
   background: var(--white);
   border: 1px solid var(--line);
@@ -42,32 +43,9 @@
 .hall-feed-card h3 a:hover { color: var(--hall-green); }
 .hall-feed-card p { margin: 0; line-height: 1.6; }
 
-/* Keep a lone upcoming event compact on wide screens. */
-@media (min-width: 760px) {
-  .events-section .hall-feed-card:only-child:has(.hall-feed-card__photo) {
-    display: grid;
-    grid-template-columns: 40% 1fr;
-    align-items: center;
-  }
-  .events-section .hall-feed-card:only-child .hall-feed-card__photo { height: 100%; }
-  .events-section .hall-feed-card:only-child .hall-feed-card__photo img {
-    height: 100%;
-    border-radius: 7px 0 0 7px;
-  }
-}
-
-/* Keep the same card width when a third story joins the row. */
+/* Reserve all three desktop columns even when only one or two items are published. */
 @media (min-width: 1024px) {
-  .news-section .hall-feed {
-    --news-gap: clamp(20px, 2.4vw, 32px);
-    display: flex;
-    justify-content: center;
-    gap: var(--news-gap);
-  }
-  .news-section .hall-feed-card {
-    flex: 0 0 calc((100% - 2 * var(--news-gap)) / 3);
-    min-width: 0;
-  }
-  .news-section .hall-feed-card__body { padding: 22px; }
-  .news-section .hall-feed-card h3 { font-size: 1.35rem; }
+  .hall-feed { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .hall-feed-card__body { padding: 22px; }
+  .hall-feed-card h3 { font-size: 1.35rem; }
 }
