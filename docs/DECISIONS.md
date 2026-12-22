@@ -61,3 +61,7 @@ Use two feature blocks and a motto callout with the page banner.
 ### Review B5: migrate Our Story to reusable blocks
 
 Keep each illustrated chapter independently editable as a feature block.
+
+### Review B6: migrate Management to reusable blocks
+
+Reuse the homepage Hall Master block and suppress the self-link on Management.

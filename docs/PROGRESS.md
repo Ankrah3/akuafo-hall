@@ -96,3 +96,7 @@ Checked About against the mirror. Next, Our Story.
 ## Review B5: migrate Our Story to reusable blocks
 
 Compared all five chapters. Next, Management.
+
+## Review B6: migrate Management to reusable blocks
+
+Verified the shared welcome. Next, JCR.
