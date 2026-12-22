@@ -32,7 +32,7 @@ ddev drush config:status
 
 The editor check validates and saves drafts through Drupal under the Content editor role in a rolled-back database transaction. The crawler targets only the local DDEV origin. Browser coverage and review exceptions are recorded in [PROGRESS.md](PROGRESS.md) and [NEEDS-REVIEW.md](NEEDS-REVIEW.md).
 
-To compare page text after a fresh source import, run these extra checks. The comparison collapses whitespace and strips tags in the main region. Time filtering and the extra pause control make the homepage an expected exception.
+To compare page text after a fresh source import, run these extra checks. The comparison collapses whitespace and strips tags in the main region. Time filtering and the removal of the separate pause button make the homepage an expected exception.
 
 ```sh
 mkdir -p .qa/pages
@@ -40,4 +40,4 @@ ddev exec env HALL_CAPTURE=1 node /var/www/html/scripts/crawl.mjs
 python3 scripts/compare.py
 ```
 
-For the optional browser check, copy scripts/responsive.mjs to a local QA directory with playwright-core 1.66.1 and @sparticuz/chromium 158.0.1 installed. Run the script there via DDEV Node with Chromium’s runtime libraries available. It checks six pages at three widths, exercises navigation and both pause controls and checks a deliberately unknown path for HTTP 404. Screenshots stay in the QA directory.
+For the optional browser check, copy scripts/responsive.mjs to a local QA directory with playwright-core 1.66.1 and @sparticuz/chromium 158.0.1 installed. Run the script there via DDEV Node with Chromium’s runtime libraries available. It checks six pages at three widths, exercises navigation and pause and resume on both active dots and checks a deliberately unknown path for HTTP 404. Screenshots stay in the QA directory.

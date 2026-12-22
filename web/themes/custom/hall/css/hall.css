@@ -12,13 +12,6 @@ img { height: auto; }
   visibility: visible;
   transform: none;
 }
-.announcement-carousel .carousel-pause {
-  background: transparent;
-  width: 30px;
-  height: 30px;
-  color: white;
-  border: 1px solid white;
-}
 .hero__slide picture, .hero__slide img, .section-hero picture, .section-hero picture img {
   display: block;
   width: 100%;
@@ -39,14 +32,6 @@ img { height: auto; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .hero__slide, .announcement-slide { transition: none; }
-}
-.hero__dots button.carousel-pause {
-  width: 28px;
-  height: 28px;
-  background: transparent;
-  border: 1px solid var(--ug-blue);
-  color: var(--ug-blue);
-  line-height: 1;
 }
 .hero__dots { align-items: center; }
 /* Size the notice area to the longest slide, including at higher text zoom. */

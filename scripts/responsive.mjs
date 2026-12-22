@@ -25,13 +25,17 @@ for (const width of [360,768,1280]){
    for(const slider of ['.hero','.announcement-carousel']){
     await page.locator(slider+' [data-dot]').nth(1).click();
     await page.waitForSelector(slider+' [data-slide]:nth-child(2).is-active',{timeout:4000});
-    await page.locator(slider+' [data-pause]').click();
+    const active = page.locator(slider+' [data-dot].is-active');
+    if(await page.locator(slider+' button').count()!==3)errors.push('Unexpected controls '+slider);
+    await active.click();
+    if(await active.getAttribute('aria-label')!=='Play slideshow')errors.push('Pause failed '+slider);
     if(slider==='.announcement-carousel'){
      const link=await page.locator('.announcement-slide.is-active a').boundingBox();
      const controls=await page.locator('.announcement-carousel__dots').boundingBox();
      if(link.y+link.height>controls.y)errors.push('Overlap '+width);
     }
-    console.log(slider,await page.locator(slider+' [data-pause]').getAttribute('aria-label'));
+    await active.click();
+    if(await active.getAttribute('aria-label')!=='Pause slideshow')errors.push('Resume failed '+slider);
    }
   }
  }

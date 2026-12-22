@@ -3311,15 +3311,6 @@ h3 {
 .home-hall-master__grid>img {
   object-position: center top;
 }
-.carousel-pause {
-  width: auto;
-  padding: 4px 8px;
-  color: #fff;
-  border: 1px solid white;
-  border-radius: 3px;
-  font-size: .7rem;
-  background: #0008;
-}
 .react-contact {
   max-width: 900px;
 }

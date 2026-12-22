@@ -1,8 +1,8 @@
 document.querySelectorAll('[data-slider]').forEach(root => {
   const slides = [...root.querySelectorAll('[data-slide]')];
   const dots = [...root.querySelectorAll('[data-dot]')];
-  const pause = root.querySelector('[data-pause]');
-  if (!slides.length || !pause) return;
+  if (slides.length < 2 || dots.length !== slides.length) return;
+  const labels = dots.map(dot => dot.getAttribute('aria-label'));
   let current = 0;
   let paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
   function show(index) {
@@ -12,20 +12,18 @@ document.querySelectorAll('[data-slider]').forEach(root => {
       slide.classList.toggle('is-active', current === i);
       slide.setAttribute('aria-hidden', String(current !== i));
       dots[i].classList.toggle('is-active', current === i);
-      dots[i].setAttribute('aria-pressed', String(current === i));
+      const dot = dots[i];
+      const label = current === i ? (paused ? dot.dataset.play : dot.dataset.stop) : labels[i];
+      dot.setAttribute('aria-label', label);
+      dot.title = label;
+      dot.setAttribute('aria-current', String(current === i));
     });
   }
-  function update() {
-    pause.textContent = paused ? '▶' : 'Ⅱ';
-    pause.setAttribute('aria-label', paused ? pause.dataset.play : pause.dataset.stop);
-  }
-  dots.forEach((dot, index) => dot.addEventListener('click', () => show(index)));
-  pause.addEventListener('click', () => {
-    paused = !paused;
-    update();
-  });
+  dots.forEach((dot, index) => dot.addEventListener('click', () => {
+    if (current === index) paused = !paused;
+    show(index);
+  }));
   show(0);
-  update();
   root.classList.add('ready');
   setInterval(() => {
     if (!paused && !document.hidden && !root.matches(':hover, :focus-within')) {

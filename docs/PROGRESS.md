@@ -176,3 +176,7 @@ Replaced the homepage Slides View placement with a reusable Homepage banner bloc
 ## Banner editing
 
 Reproduced four contextual controls at the same vertical position. The homepage now has one banner pencil. Both roles opened the three-row form and the second picture’s Media Library control in Chromium. Administrator showed Configure block, Remove block and Edit. Content editor showed Edit. Configuration export and status passed. No live image was changed during the test.
+
+## Carousel controls
+
+Removed the separate pause symbol from the shared controls and updated the carousel script and browser checks. Next, the welcome block label, button and browser verification.

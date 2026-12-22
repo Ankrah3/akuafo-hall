@@ -20,8 +20,9 @@ if mirror.exists():
     if path == '/home':
         assert page.count('data-slide>') == 6
         # Archived events stay available via the archive link.
+        # The mirror has a separate pause button. Hall uses the active dot.
+        a = words(re.sub(r'<button[^>]*aria-label="Pause slideshow"[^>]*>.*?</button>', '', source))
         a = a[:a.index('10', a.index('Upcoming'))] + a[a.index('Latest', a.index('Upcoming')):]
-        b.pop(b.index('Ⅱ', b.index('Latest')))
     if a != b:
         print([(a[i:j][:10], b[k:l][:10]) for t,i,j,k,l in difflib.SequenceMatcher(None,a,b).get_opcodes() if t!='equal'][:6])
         raise SystemExit(1)

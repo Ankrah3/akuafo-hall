@@ -137,3 +137,7 @@ Use the reusable homepage_banner block in the existing hall_home_01 placement. I
 ### Banner editing and placement permissions
 
 Use Inline Entity Form for ordered slide references with Media thumbnails. Removing a row preserves the underlying slide record. Suppress nested contextual controls only on cards embedded in a homepage banner. Keep Drupal’s placement permissions unchanged so content editing cannot remove a site-wide block.
+
+### Carousel controls
+
+Both carousels now use the active navigation dot to pause or resume playback. Its accessible label and tooltip show the available action. Other dots jump to their slide. Keep the unmodified mirror as the comparison source.
