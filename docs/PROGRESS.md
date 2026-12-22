@@ -112,3 +112,7 @@ Verified the facility grid. Next, Hall Rules.
 ## Review B9: migrate Hall Rules to reusable blocks
 
 Verified rules text. Next, Residential Information.
+
+## Review B10: migrate Residential Information to reusable blocks
+
+Verified residence guidance. Next, Student Support.

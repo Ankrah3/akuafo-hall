@@ -77,3 +77,7 @@ The two facility paths share the same node and full grid display.
 ### Review B9: migrate Hall Rules to reusable blocks
 
 Keep starter text intact in a reviewable rich text block.
+
+### Review B10: migrate Residential Information to reusable blocks
+
+Reuse the banner and rich text types for residence instructions.
