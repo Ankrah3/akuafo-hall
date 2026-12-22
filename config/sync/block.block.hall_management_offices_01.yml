@@ -1,6 +1,6 @@
 uuid: b632ba60-7fac-4af4-8ea5-d525e2d4cf74
 langcode: en
-status: true
+status: false
 dependencies:
   content:
     - 'block_content:page_hero:5231cf3b-b9de-47ed-b0c8-89bec4d81628'

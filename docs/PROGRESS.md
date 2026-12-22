@@ -260,3 +260,7 @@ Saved new revisions for Chapel, Reading Room and TV Room. Verified the three det
 ## Story edit form
 
 Renamed Copy to Text on Feature split blocks. Verified the homepage story form shows Text with the existing value, the public homepage comparison passes and Drupal configuration is clean. Ready for review.
+
+## Reuse review 1 — lists and placements
+
+Captured 85 routes and backed up the database before consolidation. Shared the field-based cards across the archives and combined lists. Disabled six standalone headings and three duplicate Leadership placements. All 25 layouts and four homepage lists passed. Only /news, /events, /announcements and /news-events changed main text as expected from richer cards. Export and config status passed. Next, consolidate block types while retaining revisions.

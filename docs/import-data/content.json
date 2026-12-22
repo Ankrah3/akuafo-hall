@@ -1724,7 +1724,8 @@
           "key": "/home/news_latest/heading",
           "uuid": "4cf77793-e305-5078-962e-10f87b669980",
           "region": "news",
-          "placement": "hall_home_03"
+          "placement": "hall_home_03",
+          "disabled": true
         },
         {
           "type": "view",
@@ -1779,7 +1780,8 @@
           "key": "/home/events_upcoming/heading",
           "uuid": "502b9ec9-3a7d-50c9-b863-80d835715a71",
           "region": "events",
-          "placement": "hall_home_07"
+          "placement": "hall_home_07",
+          "disabled": true
         },
         {
           "type": "view",
@@ -2246,7 +2248,7 @@
           "key": "shared/leadership",
           "uuid": "5231cf3b-b9de-47ed-b0c8-89bec4d81628",
           "region": "banner",
-          "placement": "hall_management_hall_council_01"
+          "placement": "hall_management_management_01"
         },
         {
           "type": "rich_text",
@@ -2292,7 +2294,7 @@
           "key": "shared/leadership",
           "uuid": "5231cf3b-b9de-47ed-b0c8-89bec4d81628",
           "region": "banner",
-          "placement": "hall_management_offices_01"
+          "placement": "hall_management_management_01"
         },
         {
           "type": "rich_text",
@@ -2327,7 +2329,7 @@
           "key": "shared/leadership",
           "uuid": "5231cf3b-b9de-47ed-b0c8-89bec4d81628",
           "region": "banner",
-          "placement": "hall_management_organogram_01"
+          "placement": "hall_management_management_01"
         },
         {
           "type": "rich_text",
@@ -2490,7 +2492,8 @@
           "key": "/jcr/people_jcr/heading",
           "uuid": "7dec6192-bc0a-5e6a-acef-e29deb7a7b9c",
           "region": "content",
-          "placement": "hall_jcr_03"
+          "placement": "hall_jcr_03",
+          "disabled": true
         },
         {
           "type": "view",
@@ -2812,7 +2815,8 @@
           "key": "/news-events/news_combined/heading",
           "uuid": "600d782a-b82f-5636-84e9-ade09e287629",
           "region": "content",
-          "placement": "hall_news_events_02"
+          "placement": "hall_news_events_02",
+          "disabled": true
         },
         {
           "type": "view",
@@ -2835,7 +2839,8 @@
           "key": "/news-events/events_combined/heading",
           "uuid": "d21d3868-22d8-5e80-96d8-0af439fd890d",
           "region": "content",
-          "placement": "hall_news_events_04"
+          "placement": "hall_news_events_04",
+          "disabled": true
         },
         {
           "type": "view",
@@ -2858,7 +2863,8 @@
           "key": "/news-events/announcements_combined/heading",
           "uuid": "16d05a02-429f-5347-9079-6455b9e34ee3",
           "region": "content",
-          "placement": "hall_news_events_06"
+          "placement": "hall_news_events_06",
+          "disabled": true
         },
         {
           "type": "view",

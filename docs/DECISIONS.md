@@ -221,3 +221,7 @@ Store the approved Chapel, Reading Room and TV Room text in each existing Facili
 ### Story text label
 
 Use Text for the formatted field on the Feature split block type shared by the homepage story, About and Our Story. Keep field_copy as the machine name so existing values and import mappings remain intact.
+
+### Shared listing displays and Leadership banner
+
+Use one set of Views fields per content type across the news, events, facilities and announcement card displays. Keep filters, limits and ordering independent. The announcement carousel and newsletter PDF list retain their specialized rendering. Homepage and combined list headings and More links belong to Views. Use one placement with four paths for the Leadership banner. The Hall Master still needs two placements because the regions differ.

@@ -304,7 +304,9 @@ for path in list(items):
             name = re.sub('[^a-z0-9]+','_',path.strip('/'))
             spec.update(region=region, placement=f"hall_{name}_{len(page_data['blocks'])+1:02d}")
             # Retain the old library entry and stable placement IDs for existing sites.
-            if spec['key'] in ('/home/newsletters_latest/heading', '/home/facilities_home/heading'):
+            if spec['key'] == 'shared/leadership':
+                spec['placement'] = 'hall_management_management_01'
+            if path in ('/home', '/jcr', '/news-events') and spec['type'] == 'section_heading':
                 spec['disabled'] = True
             page_data['blocks'].append(spec)
         if block['type'] == 'listing':

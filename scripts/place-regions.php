@@ -8,6 +8,7 @@ $data = json_decode(file_get_contents(__DIR__ . '/../docs/import-data/content.js
 require __DIR__ . '/placement.php';
 $storage = Drupal::entityTypeManager()->getStorage('node');
 $aliases = Drupal::entityTypeManager()->getStorage('path_alias');
+$visibility = [];
 foreach ($data['pages'] as $path => $page) {
   $paths = array_merge([$path], array_keys($data['aliases'], $path));
   if ($path === '/home') {
@@ -22,7 +23,8 @@ foreach ($data['pages'] as $path => $page) {
       continue;
     }
     $plugin = $spec['type'] === 'view' ? 'views_block:' . $spec['key'] : 'block_content:' . $spec['uuid'];
-    placeHallRegion($spec['placement'], $spec['region'], $plugin, $i - 30, $paths, $spec['fields']['heading'] ?? '');
+    $visibility[$spec['placement']] = array_merge($visibility[$spec['placement']] ?? [], $paths);
+    placeHallRegion($spec['placement'], $spec['region'], $plugin, $i - 30, $visibility[$spec['placement']], $spec['fields']['heading'] ?? '');
   }
   // Preserve former pages and revisions as unpublished copies. Release only
   // aliases pointing to the matching source node.

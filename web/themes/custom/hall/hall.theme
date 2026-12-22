@@ -172,7 +172,7 @@ function hall_section_variables(&$variables, $p, $parent) {
 
 function hall_preprocess_views_view(&$variables) {
   $view = $variables['view'];
-  if (in_array($view->id(), ['hall_newsletters', 'hall_facilities'], TRUE) && $view->current_display === 'block_1') {
+  if (str_starts_with($view->id(), 'hall_') && in_array($view->current_display, ['block_1', 'combined'], TRUE)) {
     $variables['section_title'] = $view->getTitle();
     if (!empty($variables['more'])) {
       // Place the native Views link directly beside the heading.
@@ -193,6 +193,10 @@ function hall_theme_suggestions_views_view_unformatted_alter(&$suggestions, $var
   }
 }
 
+function hall_uses_feed_cards($view) {
+  return str_starts_with($view->id(), 'hall_') && $view->display_handler->getOption('row')['type'] === 'fields';
+}
+
 function hall_preprocess_views_view_unformatted(&$variables) {
   $view = $variables['view'];
   if (!str_starts_with($view->id(), 'hall_')) {
@@ -201,7 +205,7 @@ function hall_preprocess_views_view_unformatted(&$variables) {
   $mode = hall_layout_mode($view, $view->current_display);
   $variables['display'] = substr($view->id(), 5) . '_' . $mode;
   $variables['mode'] = $mode;
-  if ($view->current_display === 'block_1' && in_array($view->id(), ['hall_news', 'hall_events', 'hall_newsletters', 'hall_facilities'], TRUE)) {
+  if (hall_uses_feed_cards($view)) {
     $variables['feed'] = TRUE;
     foreach ($view->result as $i => $row) {
       $variables['rows'][$i]['content'] = [
@@ -251,7 +255,7 @@ function hall_theme_suggestions_node_alter(&$suggestions, $variables) {
 
 function hall_theme_suggestions_views_view_fields_alter(&$suggestions, $variables) {
   $view = $variables['view'];
-  if (in_array($view->id(), ['hall_news', 'hall_events', 'hall_newsletters', 'hall_facilities'], TRUE) && $view->current_display === 'block_1') {
+  if (hall_uses_feed_cards($view)) {
     $suggestions[] = 'views_view_fields__hall_feed';
   }
 }

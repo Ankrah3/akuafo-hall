@@ -27,4 +27,8 @@ visibility:
   request_path:
     id: request_path
     negate: false
-    pages: /management/management
+    pages: |-
+      /management/management
+      /management/hall-council
+      /management/offices
+      /management/organogram

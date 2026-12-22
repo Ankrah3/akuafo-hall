@@ -88,6 +88,7 @@ display:
     display_plugin: block
     position: 6
     display_options:
+      title: 'JCR Executives'
       pager:
         type: none
       access:
@@ -155,6 +156,7 @@ display:
       query:
         type: views_query
       defaults:
+        title: false
         pager: false
         sorts: false
         arguments: false

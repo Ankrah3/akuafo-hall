@@ -27,6 +27,55 @@ display:
     display_plugin: default
     position: 0
     display_options:
+      fields:
+        field_photo:
+          id: field_photo
+          table: node__field_photo
+          field: field_photo
+          relationship: none
+          entity_type: node
+          entity_field: field_photo
+          plugin_id: field
+          label: ''
+          hide_empty: true
+          type: media_thumbnail
+          settings:
+            image_link: ''
+            image_style: hall_card
+            image_loading:
+              attribute: lazy
+        title:
+          id: title
+          table: node_field_data
+          field: title
+          relationship: none
+          entity_type: node
+          entity_field: title
+          plugin_id: field
+          label: ''
+          hide_empty: true
+          type: string
+          settings:
+            link_to_entity: false
+        field_copy:
+          id: field_copy
+          table: node__field_copy
+          field: field_copy
+          relationship: none
+          entity_type: node
+          entity_field: field_copy
+          plugin_id: field
+          label: ''
+          alter:
+            max_length: 155
+            word_boundary: true
+            ellipsis: true
+            strip_tags: true
+            trim: true
+            html: false
+          hide_empty: true
+          type: text_default
+          settings: {  }
       pager:
         type: none
       access:
@@ -65,10 +114,13 @@ display:
     cache_metadata:
       max-age: -1
       contexts:
+        - 'languages:language_content'
         - 'languages:language_interface'
         - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.field_copy'
+        - 'config:field.storage.node.field_photo'
   all:
     id: all
     display_title: All
@@ -134,10 +186,13 @@ display:
     cache_metadata:
       max-age: -1
       contexts:
+        - 'languages:language_content'
         - 'languages:language_interface'
         - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.field_copy'
+        - 'config:field.storage.node.field_photo'
   block_1:
     id: block_1
     display_title: Home
@@ -145,55 +200,6 @@ display:
     position: 4
     display_options:
       title: 'Explore Our Facilities'
-      fields:
-        field_photo:
-          id: field_photo
-          table: node__field_photo
-          field: field_photo
-          relationship: none
-          entity_type: node
-          entity_field: field_photo
-          plugin_id: field
-          label: ''
-          hide_empty: true
-          type: media_thumbnail
-          settings:
-            image_link: ''
-            image_style: hall_card
-            image_loading:
-              attribute: lazy
-        title:
-          id: title
-          table: node_field_data
-          field: title
-          relationship: none
-          entity_type: node
-          entity_field: title
-          plugin_id: field
-          label: ''
-          hide_empty: true
-          type: string
-          settings:
-            link_to_entity: false
-        field_copy:
-          id: field_copy
-          table: node__field_copy
-          field: field_copy
-          relationship: none
-          entity_type: node
-          entity_field: field_copy
-          plugin_id: field
-          label: ''
-          alter:
-            max_length: 155
-            word_boundary: true
-            ellipsis: true
-            strip_tags: true
-            trim: true
-            html: false
-          hide_empty: true
-          type: text_default
-          settings: {  }
       pager:
         type: some
         options:
@@ -257,7 +263,6 @@ display:
         link_url: false
         style: false
         row: false
-        fields: false
         sorts: false
         arguments: false
         filters: false
@@ -346,10 +351,13 @@ display:
     cache_metadata:
       max-age: -1
       contexts:
+        - 'languages:language_content'
         - 'languages:language_interface'
         - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.field_copy'
+        - 'config:field.storage.node.field_photo'
   page_1:
     id: page_1
     display_title: 'Page /about/facilities'
@@ -401,14 +409,17 @@ display:
       style:
         type: default
       row:
-        type: 'entity:node'
+        type: fields
         options:
-          view_mode: card
+          default_field_elements: false
+          hide_empty: true
       query:
         type: views_query
       defaults:
         title: false
         pager: false
+        style: false
+        row: false
         sorts: false
         arguments: false
         filters: false
@@ -418,10 +429,13 @@ display:
     cache_metadata:
       max-age: -1
       contexts:
+        - 'languages:language_content'
         - 'languages:language_interface'
         - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.field_copy'
+        - 'config:field.storage.node.field_photo'
   related:
     id: related
     display_title: Related
@@ -499,8 +513,11 @@ display:
     cache_metadata:
       max-age: -1
       contexts:
+        - 'languages:language_content'
         - 'languages:language_interface'
         - url
         - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.field_copy'
+        - 'config:field.storage.node.field_photo'
