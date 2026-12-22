@@ -88,3 +88,7 @@ Added eleven block types, editor permissions and an ordered Blocks field. Next, 
 ## Review B3: migrate home to reusable blocks
 
 Migrated nine homepage sections. Matched 353 words after excluding the elapsed event and additional pause control. Next, About.
+
+## Review B4: migrate About to reusable blocks
+
+Checked About against the mirror. Next, Our Story.

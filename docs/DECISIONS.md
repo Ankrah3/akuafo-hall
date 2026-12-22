@@ -53,3 +53,7 @@ Use a field formatter backed by Drupal’s BlockViewBuilder to preserve plugin a
 ### Review B3: migrate home to reusable blocks
 
 Preserve the source order and time filter. Keep the second news item compact and use a shared Hall Master block with a home-only link.
+
+### Review B4: migrate About to reusable blocks
+
+Use two feature blocks and a motto callout with the page banner.
