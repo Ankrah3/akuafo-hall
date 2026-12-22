@@ -15,7 +15,18 @@ if (!BlockContentType::load($type)) {
 }
 $repo = Drupal::service('entity_display.repository');
 $repo->getFormDisplay('block_content', $type)
-  ->setComponent('field_banner_slides', ['type' => 'entity_reference_autocomplete', 'weight' => 2])
+  ->setComponent('field_banner_slides', [
+    'type' => 'inline_entity_form_complex',
+    'weight' => 2,
+    'settings' => [
+      'allow_new' => TRUE,
+      'allow_existing' => TRUE,
+      'removed_reference' => 'keep',
+      'override_labels' => TRUE,
+      'label_singular' => 'slide',
+      'label_plural' => 'slides',
+    ],
+  ])
   ->setComponent('field_interval', ['type' => 'number', 'weight' => 3])
   ->setComponent('field_needs_review', ['type' => 'boolean_checkbox', 'weight' => 5])
   ->save();

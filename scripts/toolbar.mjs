@@ -29,6 +29,29 @@ for (const line of logins) {
    console.log(role,path,response.status(),state.top,state.bar, state.links.filter(a=>a[1]).map(a=>a[0]).join(','));
    await page.screenshot({path:'.qa/'+role+path.replace('/','_')+'.png'});
    if(!state.bar||state.top<state.bar||!['node','entity.view.edit_form','block_content'].every(k=>state.links.some(([a,b])=>a.includes(k)&&b)))process.exitCode=1;
+   if(path==='/'){
+    const hero=page.locator('#block-hall-home-01');
+    await hero.hover();
+    await page.waitForTimeout(600);
+    const menu=hero.locator('.contextual');
+    const count=await menu.count();
+    if(count!==1) throw Error('Expected one banner menu, got '+count);
+    await menu.locator('button.trigger').click({timeout:7000});
+    const links=await menu.locator('a').allTextContents();
+    console.log(role,links);
+    for (const label of ['Configure block','Remove block']) {
+      if(links.includes(label)!==(role==='administrator')) throw Error('Unexpected access to '+label);
+    }
+    await menu.getByRole('link',{name:'Edit',exact:true}).click({timeout:7000});
+    await page.waitForLoadState('networkidle');
+    const rows=page.locator('.ief-row-entity');
+    const thumbs=rows.locator('img');
+    console.log(role,'rows',await rows.count(),'images',await thumbs.count(), 'actions',await rows.first().locator('input[type=submit]').evaluateAll(els=>els.map(e=>e.value)));
+    if(await rows.count()!==3 || await thumbs.count()!==3) throw Error('Missing banner pictures');
+    await rows.nth(1).locator('input[value="Edit"]').click({timeout:7000});
+    await page.locator('.ief-row-form .media-library-widget, .ief-form .media-library-widget, [data-drupal-selector*="field-photo-media-library"]').first().waitFor({timeout:12000});
+    console.log(role,'second slide Media Library opened');
+   }
   }
  }catch(e){console.log(role,e.name,e.message.split('\n')[0].replace(/https?:\S+/g,'[URL]'));process.exitCode=1}
  finally{await browser.close()}

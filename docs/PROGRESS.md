@@ -172,3 +172,7 @@ Next, restore access to the existing DDEV runtime. Verify the isolated database 
 ## Homepage banner
 
 Replaced the homepage Slides View placement with a reusable Homepage banner block. The importer uses the placement UUID and the three original slide references. Running the setup twice reused the same block. Verified the custom block pencil for Content editor and Administrator, checked the original text, tested slideshow navigation and pause at 360, 768 and 1280 pixels, and checked 25 routes. Config export and status passed. No further banner work is pending.
+
+## Banner editing
+
+Reproduced four contextual controls at the same vertical position. The homepage now has one banner pencil. Both roles opened the three-row form and the second picture’s Media Library control in Chromium. Administrator showed Configure block, Remove block and Edit. Content editor showed Edit. Configuration export and status passed. No live image was changed during the test.

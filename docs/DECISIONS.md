@@ -133,3 +133,7 @@ The checklist now reads the route and placement manifest directly. Each entry na
 ### Homepage banner
 
 Use the reusable homepage_banner block in the existing hall_home_01 placement. It references ordered Homepage slide nodes directly and stores the rotation interval. The slide records retain their Media, optional copy and links. The independent slide archive still sorts by weight. Its View has no role in rendering the homepage.
+
+### Banner editing and placement permissions
+
+Use Inline Entity Form for ordered slide references with Media thumbnails. Removing a row preserves the underlying slide record. Suppress nested contextual controls only on cards embedded in a homepage banner. Keep Drupal’s placement permissions unchanged so content editing cannot remove a site-wide block.

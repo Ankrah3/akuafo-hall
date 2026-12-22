@@ -2,8 +2,26 @@
 
 use Drupal\Core\Url;
 
+/** Route edits through the enclosing banner, without affecting other slide cards. */
+function hall_layout_block_content_view_alter(&$build, $block, $display) {
+  if ($block->bundle() === 'homepage_banner' && isset($build['field_banner_slides'])) {
+    $slides = &$build['field_banner_slides'];
+    foreach (Drupal\Core\Render\Element::children($slides) as $delta) {
+      $slides[$delta]['#hall_banner_slide'] = TRUE;
+      // Keep the standalone card's contextual links in a separate cache entry.
+      if (isset($slides[$delta]['#cache']['keys'])) {
+        $slides[$delta]['#cache']['keys'][] = 'hall_banner';
+      }
+    }
+  }
+}
+
 /** Provide the edit link even when the node is the current canonical route. */
 function hall_layout_node_view_alter(&$build, $node, $display) {
+  if (!empty($build['#hall_banner_slide'])) {
+    unset($build['#contextual_links']['node']);
+    return;
+  }
   if ($node->hasField('field_source_key') && !$node->isNew() && empty($node->in_preview)) {
     $build['#contextual_links']['node'] = ['route_parameters' => ['node' => $node->id()]];
   }
@@ -82,5 +100,17 @@ function hall_layout_block_build_alter(&$build, $plugin) {
     if (in_array($plugin->getDerivativeId(), ['hall_events-block_1','hall_events-past','hall_announcements-block_1'])) {
       $build['#cache']['max-age'] = 300;
     }
+  }
+}
+
+/** Show each image next to the slide's inline editing controls. */
+function hall_layout_inline_entity_form_table_fields_alter(array &$fields, array $context) {
+  if ($context['parent_bundle'] === 'homepage_banner' && $context['field_name'] === 'field_banner_slides') {
+    $fields['field_photo'] = [
+      'type' => 'field',
+      'label' => t('Picture'),
+      'weight' => -10,
+      'display_options' => ['type' => 'media_thumbnail', 'settings' => ['image_style' => 'thumbnail']],
+    ];
   }
 }
