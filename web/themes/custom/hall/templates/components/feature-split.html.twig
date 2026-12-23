@@ -3,7 +3,7 @@
 {% if record.field_badge.value %}
 <section class="home-story"><div class="container home-story__grid">
   <div class="home-story__visual">{{ image }}<span class="home-story__year">{{ record.field_badge.value }}</span></div>
-  <div class="home-story__content"><h2>{{ title }}</h2><p>{{ copy }}</p>{% if href %}<a class="button home-story__link" href="{{ href }}">{{ link_text }}</a>{% endif %}</div>
+  <div class="home-story__content"><h2>{{ title }}</h2>{% if "<p" in record.field_copy.value %}{{ copy }}{% else %}<p>{{ copy }}</p>{% endif %}{% if href %}<a class="button home-story__link" href="{{ href }}">{{ link_text }}</a>{% endif %}</div>
 </div></section>
 {% elseif layout == 'about' %}
 <section class="about-overview-section {{ left ? 'about-logo-section' : 'about-profile-section' }}">
@@ -16,6 +16,6 @@
 {% else %}
 <section class="container story-chapter story-chapter--{{ left ? 'right' : 'left' }}">
   <div class="story-copy"><h2>{{ title }}</h2><div class="about-prose">{{ copy }}</div>{% if href %}<a href="{{ href }}">{{ link_text }}</a>{% endif %}</div>
-  <div class="story-images story-images--1"><figure>{{ image }}</figure></div>
+  <div class="story-images story-images--1"><figure>{{ image }}{% if record.field_caption.value %}<figcaption>{{ record.field_caption.value }}</figcaption>{% endif %}</figure></div>
 </section>
 {% endif %}

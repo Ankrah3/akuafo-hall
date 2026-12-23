@@ -1,0 +1,5 @@
+services:
+  hall_layout.contact_route:
+    class: Drupal\hall_layout\ContactRouteSubscriber
+    tags:
+      - { name: event_subscriber }

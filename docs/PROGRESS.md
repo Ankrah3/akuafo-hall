@@ -268,3 +268,7 @@ Captured 85 routes and backed up the database before consolidation. Shared the f
 ## Reuse review 2 — fewer types
 
 Moved 21 blocks into two reusable types with four view modes. Verified stored fields, UUIDs and revision rows before retiring empty definitions. All 96 nodes and 95 block records remain. Node types went from 13 to 11 and block types from 17 to 12, including one and two archive types respectively. Verified 25 page layouts, the editor draft test, view modes, homepage cards and clean config. Next, cross-page and rebuild QA.
+
+## Reuse review 3 — cross-page QA complete
+
+Fixed the News archive link, duplicate Contact forms and shared template output. Passed 85 routes and 59 assets, 61 reference text comparisons with approved changes, and 32 pages at three widths. Administrator and Content editor checks passed on / and /news, including block, View and node links. Both temporary accounts are blocked. The isolated SQLite rebuild of the consolidated model produced identical entity counts and block IDs across two imports. The isolated SQLite config status still flags core.extension even though the export reports no changes and strict comparison of active and sync storage returned identical arrays after restoring the driver order. Main DDEV export and config status are clean. Next, owner review using REVIEW-CHECKLIST.md. Existing Admin Toolbar Extra Tools changes remain separate.

@@ -46,3 +46,5 @@ For the optional browser check, copy scripts/responsive.mjs to a local QA direct
 ## Existing sites upgrading from the separate section types
 
 Back up the database before updating a populated copy. Before importing the reduced configuration on a site still using the old bundles, run `ddev drush scr ../scripts/share-lists.php`, then `ddev drush scr ../scripts/consolidate-types.php` and `ddev drush cr`. Check the placements with `ddev drush scr ../scripts/check-blocks.php` and review the affected pages. The second pass `ddev exec 'HALL_RETIRE_EMPTY=1 vendor/bin/drush scr ../scripts/consolidate-types.php'` retires only empty definitions. Import the exported configuration after migration. A fresh installation skips these upgrade steps.
+
+For the shared layout regression check, copy `scripts/check-layout.mjs` into `.qa/` with the browser dependencies above. Run `ddev exec 'cd .qa && LD_LIBRARY_PATH=/var/www/html/.qa/lib node check-layout.mjs'` with runtime libraries in .qa/lib. This covers all page paths in the manifest and a sample of detail pages at three widths.

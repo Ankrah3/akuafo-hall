@@ -48,7 +48,13 @@ foreach ($sections as $name => $headings) {
     $label = $record?->field_link->title ?? $spec['fields']['link']['title'] ?? NULL;
     $settings = ['title' => $title];
     if ($label) {
-      $settings += ['use_more' => TRUE, 'use_more_always' => TRUE, 'use_more_text' => $label, 'link_display' => 'page_1', 'link_url' => ''];
+      // The optional news category argument would otherwise generate /news/all,
+      // which misses the /news banner and archive placement visibility.
+      $settings += [
+        'use_more' => TRUE, 'use_more_always' => TRUE, 'use_more_text' => $label,
+        'link_display' => $name === 'hall_news' ? 'custom_url' : 'page_1',
+        'link_url' => $name === 'hall_news' ? '/news' : '',
+      ];
     }
     foreach ($settings as $key => $value) {
       $displays[$id]['display_options']['defaults'][$key] = FALSE;

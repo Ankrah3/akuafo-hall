@@ -2,5 +2,7 @@
   {% if record.field_heading.value %}
     {% if record.field_subheading.value %}<h3>{{ record.field_heading.value }}</h3>{% else %}<h2>{{ record.field_heading.value }}</h2>{% endif %}
   {% endif %}
+  {% if record.field_intro.value %}<p>{{ record.field_intro.value }}</p>{% endif %}
   {{ copy }}
+  {% if href %}<a class="text-link" href="{{ href }}">{{ link_text }}</a>{% endif %}
 </section>

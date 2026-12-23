@@ -1,0 +1,41 @@
+import {chromium} from 'playwright-core';
+import binary from '@sparticuz/chromium';
+import fs from 'node:fs';
+const data=JSON.parse(fs.readFileSync(new URL('../docs/import-data/content.json',import.meta.url)));
+const paths = new Set(Object.keys(data.pages).map(p=>p==='/home'?'/':p));
+for(const type of new Set(Object.values(data.items).map(i=>i.type))){
+ const path=Object.values(data.items).find(i=>i.type===type&&i.path)?.path;
+ if(path)paths.add(path);
+}
+const browser=await chromium.launch({args:binary.args,executablePath:await binary.executablePath()});
+const errors=[];
+const queue=[...paths];
+try{
+ const pages=await Promise.all([1,2].map(()=>browser.newPage({ignoreHTTPSErrors:true})));
+ await Promise.all(pages.map(async page=>{
+  page.on('pageerror',e=>errors.push(e.message));
+  while(queue.length){
+   const path=queue.shift();
+   const response=await page.goto('https://akuafo-hall.ddev.site:8443'+path,{timeout:120000,waitUntil:'domcontentloaded'});
+   if(response.status()!==200)errors.push([path,response.status()]);
+   for(const width of [360,768,1280]){
+    await page.setViewportSize({width,height:900});
+    if(path==='/contact' && await page.locator('main form').count()!==1)errors.push([path,'form count']);
+    if((path==='/'||path==='/news-events') && await page.locator('main .view-hall-news .section-heading a').getAttribute('href')!=='/news')errors.push([path,'news link']);
+    const fail=await page.evaluate(async()=>{
+     await document.fonts.ready;
+     const issues=[];
+     if(document.body.scrollWidth>innerWidth+1)issues.push('overflow '+document.body.scrollWidth);
+     if(document.querySelectorAll('main h1').length!==1)issues.push('h1 '+document.querySelectorAll('main h1').length);
+     const titles=Array.from(document.querySelectorAll('main .section-heading h2'),h=>h.textContent);
+     if(new Set(titles).size!==titles.length)issues.push('duplicate headings');
+     return issues;
+    });
+    if(fail.length)errors.push([path,width,...fail]);
+   }
+   console.log('checked',path);
+  }
+ }));
+}finally{await browser.close()}
+console.log(paths.size,'pages x 3 widths',JSON.stringify(errors));
+if(errors.length)process.exitCode=1;

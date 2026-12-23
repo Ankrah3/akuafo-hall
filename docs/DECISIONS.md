@@ -231,3 +231,7 @@ Use one set of Views fields per content type across the news, events, facilities
 Retain ten distinct editorial node types. The empty Download type powers Forms and Downloads when documents arrive. An Office holds a remit and associated staff. People use appointments for multiple roles, including former Hall Masters. Keep separate newsletter PDFs, dated events and display-window announcements. The former landing bundle and two old block types preserve unpublished history.
 
 Retire the empty Basic page, Article and Basic block. Move CTA and heading records to Text and links, and figures and callouts to Feature and image. Reuse existing field storage and retain IDs, UUIDs and all revisions. Select presentation in Block layout. Check the stored data before removing the empty source definitions. Dedicated contact, enquiry, branding, social, message, announcement and slide forms keep their distinct fields and editing behaviour.
+
+## Shared layout QA
+
+Use the explicit /news URL for the News View's More link. The optional category argument otherwise adds /all and skips the listing banner's path rule. Serve the Hall enquiry page once at /contact using the core route name, preserving links and individual contact form routes. This avoids duplicate forms and mobile overflow. Shared feature and text templates retain captions, formatted paragraphs, introductions and links across display modes.
