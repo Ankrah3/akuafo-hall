@@ -235,3 +235,7 @@ Retire the empty Basic page, Article and Basic block. Move CTA and heading recor
 ## Shared layout QA
 
 Use the explicit /news URL for the News View's More link. The optional category argument otherwise adds /all and skips the listing banner's path rule. Serve the Hall enquiry page once at /contact using the core route name, preserving links and individual contact form routes. This avoids duplicate forms and mobile overflow. Shared feature and text templates retain captions, formatted paragraphs, introductions and links across display modes.
+
+## Retain Drupal Standard content types
+
+The owner wants the original Article and Basic page options available for future use. This supersedes their retirement in the reuse review. Restore their original fields, displays and editor permissions without reinstalling the Standard profile. Limit the section consolidation script to custom blocks. The shared Hall layouts and listing queries stay unchanged.

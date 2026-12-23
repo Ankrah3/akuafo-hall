@@ -2,6 +2,8 @@
 
 Sign in as a Content editor and open **Content → Add content**. Use the relevant Hall type. Enter the title, choose an existing image in the Media Library or upload one with descriptive alt text, then preview. Leave **Published** unchecked for drafts. Under **Listing and review**, check **Needs review** for incomplete or conflicting details. The flag alone does not hide published content.
 
+**Article** and **Basic page** are also available under **Content → Add content** for standalone posts and simple pages. Choose **News** for items that should appear in the Hall news listings. Keep using Block layout for shared landing page sections.
+
 ## Publishing and directories
 
 | Choose | Fill in | Where it appears |

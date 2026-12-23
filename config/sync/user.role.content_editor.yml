@@ -17,6 +17,7 @@ dependencies:
     - media.type.document
     - media.type.image
     - node.type.announcement
+    - node.type.article
     - node.type.download
     - node.type.event
     - node.type.facility
@@ -25,6 +26,7 @@ dependencies:
     - node.type.news
     - node.type.newsletter
     - node.type.office
+    - node.type.page
     - node.type.person
     - taxonomy.vocabulary.tags
   module:
@@ -54,6 +56,7 @@ permissions:
   - 'access media overview'
   - 'access toolbar'
   - 'create announcement content'
+  - 'create article content'
   - 'create document media'
   - 'create download content'
   - 'create event content'
@@ -68,13 +71,18 @@ permissions:
   - 'create news content'
   - 'create newsletter content'
   - 'create office content'
+  - 'create page content'
   - 'create page_hero block content'
   - 'create person content'
   - 'create rich_text block content'
   - 'create social_links block content'
   - 'create terms in tags'
   - 'create url aliases'
+  - 'delete article revisions'
+  - 'delete own article content'
   - 'delete own files'
+  - 'delete own page content'
+  - 'delete page revisions'
   - 'edit any announcement content'
   - 'edit any brand_tagline block content'
   - 'edit any contact_info block content'
@@ -98,6 +106,7 @@ permissions:
   - 'edit any rich_text block content'
   - 'edit any social_links block content'
   - 'edit own announcement content'
+  - 'edit own article content'
   - 'edit own comments'
   - 'edit own download content'
   - 'edit own event content'
@@ -107,6 +116,7 @@ permissions:
   - 'edit own news content'
   - 'edit own newsletter content'
   - 'edit own office content'
+  - 'edit own page content'
   - 'edit own person content'
   - 'edit terms in tags'
   - 'revert all revisions'

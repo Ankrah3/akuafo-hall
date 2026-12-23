@@ -4,6 +4,10 @@
 
 The mirror supplies the initial content and reading order. The approved review changes replace the original section paragraphs with reusable library blocks. Core Block layout handles global placements. Layout Builder is disabled. Administrators place blocks by path and region. Editors use contextual pencils on reusable blocks and nodes.
 
+## Standard content types
+
+Keep Drupal Standard’s Article (`article`, body, image, tags and comments) and Basic page (`page`, body) available for standalone content. Both retain the original form and display settings. The Hall importer and homepage Views continue to use dedicated Hall content types.
+
 ## Leadership and institutional history
 
 **A person owns their identity. An appointment describes how that person appears in one roster. An office owns its responsibilities.** Editors can change the staff of an office without rewriting its remit, or update a biography without editing each roster.

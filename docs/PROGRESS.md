@@ -272,3 +272,7 @@ Moved 21 blocks into two reusable types with four view modes. Verified stored fi
 ## Reuse review 3 — cross-page QA complete
 
 Fixed the News archive link, duplicate Contact forms and shared template output. Passed 85 routes and 59 assets, 61 reference text comparisons with approved changes, and 32 pages at three widths. Administrator and Content editor checks passed on / and /news, including block, View and node links. Both temporary accounts are blocked. The isolated SQLite rebuild of the consolidated model produced identical entity counts and block IDs across two imports. The isolated SQLite config status still flags core.extension even though the export reports no changes and strict comparison of active and sync storage returned identical arrays after restoring the driver order. Main DDEV export and config status are clean. Next, owner review using REVIEW-CHECKLIST.md. Existing Admin Toolbar Extra Tools changes remain separate.
+
+## Standard content types restored
+
+Restored Article and Basic page from the original configuration, bringing the site back to 13 node types. The block consolidation remains in place with 12 block types. Updated the upgrade script to leave node types alone. Verified both draft saves and own-edit access as Content editor with all test writes rolled back. Existing draft checks, cache rebuild, homepage request, config export and config status passed. Both types are ready under Content → Add content.

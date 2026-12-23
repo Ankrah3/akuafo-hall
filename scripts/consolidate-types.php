@@ -4,7 +4,6 @@ use Drupal\block\Entity\Block;
 use Drupal\block_content\Entity\BlockContentType;
 use Drupal\Core\Entity\Entity\EntityViewMode;
 use Drupal\field\Entity\FieldConfig;
-use Drupal\node\Entity\NodeType;
 
 // One-time upgrade for the populated site, before importing the reduced config.
 // A clean installation uses the exported config directly.
@@ -18,13 +17,8 @@ $manager = Drupal::entityTypeManager();
 $storage = $manager->getStorage('block_content');
 $repo = Drupal::service('entity_display.repository');
 $db = Drupal::database();
-$empty = ['node' => ['article', 'page'], 'block_content' => ['basic']];
-foreach ($empty as $entity => $bundles) {
-  foreach ($bundles as $bundle) {
-    if (Drupal::entityQuery($entity)->accessCheck(FALSE)->condition('type', $bundle)->count()->execute()) {
-      throw new RuntimeException("Unexpected content in $entity.$bundle");
-    }
-  }
+if (Drupal::entityQuery('block_content')->accessCheck(FALSE)->condition('type', 'basic')->count()->execute()) {
+  throw new RuntimeException('Unexpected content in block_content.basic');
 }
 
 // All source fields use the same field storage as their destinations.
@@ -161,6 +155,3 @@ foreach (array_keys($map) as $bundle) {
   BlockContentType::load($bundle)?->delete();
 }
 BlockContentType::load('basic')?->delete();
-foreach ($empty['node'] as $bundle) {
-  NodeType::load($bundle)?->delete();
-}

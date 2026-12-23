@@ -25,6 +25,17 @@ try {
     throw new RuntimeException('Cannot configure heading');
   }
   $new->save();
+  foreach (['article', 'page'] as $bundle) {
+    $draft = Node::create(['type' => $bundle, 'title' => 'Editor check', 'status' => 0, 'body' => 'Draft text']);
+    if (!$draft->access('create', $account) || !$draft->get('body')->access('edit', $account) || count($draft->validate())) {
+      throw new RuntimeException("Cannot create a valid $bundle draft");
+    }
+    $draft->save();
+    if (!$draft->access('update', $account)) {
+      throw new RuntimeException("Cannot edit own $bundle draft");
+    }
+    print "Verified $bundle draft creation and edit access\n";
+  }
   foreach (['news','event','newsletter','faq','person','homepage_slide'] as $bundle) {
     if (!Drupal::entityTypeManager()->getAccessControlHandler('node')->createAccess($bundle, $account)) {
       throw new RuntimeException("Cannot create $bundle");
