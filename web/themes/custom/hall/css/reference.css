@@ -1830,7 +1830,7 @@ h3 {
   transition: .2s ease;
 }
 .leadership-tabs a:hover,.leadership-tabs a.is-active {
-  color: var(--ug-blue);
+  color: var(--hall-green);
 }
 .leadership-tabs a:hover:after,.leadership-tabs a.is-active:after {
   right: 0;

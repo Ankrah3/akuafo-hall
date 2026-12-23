@@ -283,3 +283,7 @@ Apply akuafohall_ to the default connection after the DDEV conditional so the sa
 ## Management welcome heading
 
 Hide the decorative line on the Overview welcome heading using the same rule as the newsletter heading. Keep other section decorations unchanged.
+
+## Management tab text
+
+Match the Management tab text to the green underline on hover and on the active tab. Keep the default text color for inactive tabs.

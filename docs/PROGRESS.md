@@ -320,3 +320,7 @@ Moved the prefix assignment outside the DDEV include. Confirmed the prefix with 
 ## Management welcome heading
 
 Removed the line beside Welcome from the Hall Master on /management. Verified at 360 and 1280 pixels in Chromium. Cache rebuilt and configuration export clean. Ready for review.
+
+## Management tab text
+
+Verified green hover text and underlines on all five links and green active text in Chromium. Cache rebuilt and configuration clean. Ready for review.
