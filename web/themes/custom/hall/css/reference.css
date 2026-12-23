@@ -1640,45 +1640,11 @@ h3 {
   color: #000;
   font-size: 1.55rem;
 }
-.masters-grid {
-  display: grid;
-  padding-block: 90px 110px;
-  grid-template-columns: repeat(3,1fr);
-  gap: 28px;
-}
 .masters-hero .container {
   padding-bottom: 58px;
 }
 .masters-hero h1 {
   margin-bottom: 0;
-}
-.master-card {
-  color: #000;
-}
-.master-card>img,.master-card>.master-placeholder {
-  width: 100%;
-  height: 410px;
-  min-height: 0;
-  object-fit: cover;
-}
-.master-card>div:last-child {
-  padding: 22px 4px 30px;
-}
-.master-card p {
-  margin: 0 0 7px;
-  font-size: .72rem;
-  font-weight: 700;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-}
-.master-card h2 {
-  margin-bottom: 12px;
-  color: #000;
-  font-size: 1.28rem;
-}
-.master-card span {
-  font-size: .78rem;
-  font-weight: 700;
 }
 .master-profile {
   padding-block: 90px;
@@ -2628,7 +2594,7 @@ h3 {
   .statistics-bar__grid {
     grid-template-columns: repeat(3,1fr);
   }
-  .about-paths,.masters-grid,.people-grid,.content-card-grid,.news-archive-grid,.related-news__grid {
+  .about-paths,.people-grid,.content-card-grid,.news-archive-grid,.related-news__grid {
     grid-template-columns: repeat(2,1fr);
   }
   .story-chapter {
@@ -2772,7 +2738,7 @@ h3 {
     border-right: 0;
     border-bottom: 1px solid var(--line);
   }
-  .about-paths,.masters-grid {
+  .about-paths {
     padding-block: 65px;
     grid-template-columns: 1fr;
   }
@@ -2966,17 +2932,17 @@ h3 {
 .news-list article>a,.event-list article>a {
   font-weight: 600;
 }
-.news-archive-card h2,.content-card h3,.related-news__card h3,.event-archive h3,.person-card h3,.master-card h2,.about-facility-grid h2,.student-feature-grid h2 {
+.news-archive-card h2,.content-card h3,.related-news__card h3,.event-archive h3,.person-card h3,.about-facility-grid h2,.student-feature-grid h2 {
   font-size: var(--type-card);
   font-weight: 600;
   line-height: 1.45;
   letter-spacing: 0;
 }
-.content-card p,.person-card p,.master-card p,.news-archive-card time,.related-news__card time,.event-card-location {
+.content-card p,.person-card p,.news-archive-card time,.related-news__card time,.event-card-location {
   font-weight: 500;
   letter-spacing: .04em;
 }
-.person-card span,.master-card span,.content-card span {
+.person-card span,.content-card span {
   font-weight: 600;
 }
 .announcement-slide h2 {

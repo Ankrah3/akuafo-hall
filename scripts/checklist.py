@@ -59,7 +59,7 @@ for key, node in (data["items"] | data["pages"]).items():
         "/home":"three slides, active dot playback controls, 2 equal news cards, 3 notices editable from the block pencil, one event card and larger right-aligned News and Events links, 1 newsletter card with courtyard photo and a right-aligned archive link, 4 facilities and 1955 badge",
         "/about":"Profile and Motto visible with either image position, Logo placement disabled",
         "/about/facilities":"5 images, all five descriptions and order",
-        "/about/past-hall-masters":"Views fields, 20 original portraits, tenure ranges and links, editor-only Add past Hall Master",
+        "/about/past-hall-masters":"Views fields, 20 cards, portrait or initials, tenure ranges and profile links, no add button",
         "/management":"same welcome as home without CTA",
         "/management/hall-council":"17 static cards, including variant titles",
         "/management/management":"7 profile links in source order",

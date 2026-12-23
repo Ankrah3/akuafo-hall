@@ -263,3 +263,7 @@ Use **Text** wherever the formatted field was labeled **Copy**, including Facili
 ## Past Hall Masters editing
 
 Keep Person as the content type so a Council member or manager can also have a past Hall Master appointment without duplicating their profile. Use the existing Hall people page and block with Views fields. The editor shortcut starts a new Person and preselects the group, role and profile link. Preserve printed tenure when present and fall back to the numeric years. A shared placeholder image has misleading Media alt text, so portrait thumbnails adjacent to names use empty alt text.
+
+## Past Hall Masters directory cards
+
+Remove the add action from the directory for every role. Keep the prefilled Person URL in the editor guide and retain card pencils. Display initials for missing photos and the imported generic avatar, preserving the Media records. Use the selected portrait for any real photo. Keep names, tenure and links in the same Views fields on both displays.

@@ -186,15 +186,6 @@ function hall_preprocess_views_view(&$variables) {
       unset($variables['more']);
     }
   }
-  if ($view->id() === 'hall_people' && $view->current_display === 'page_3') {
-    $url = Drupal\Core\Url::fromRoute('node.add', ['node_type' => 'person'], [
-      'query' => ['past_hall_master' => 1, 'destination' => '/about/past-hall-masters'],
-    ]);
-    $variables['header']['add_master'] = [
-      '#type' => 'link', '#title' => t('Add past Hall Master'), '#url' => $url,
-      '#attributes' => ['class' => ['button']], '#access' => $url->access(NULL, TRUE),
-    ];
-  }
   if ($view->id() === 'hall_news' && $view->current_display === 'page_1') {
     $variables['categories'] = Drupal::entityTypeManager()->getStorage('taxonomy_term')->loadTree('news_category');
     $variables['selected'] = Drupal::request()->query->getInt('category');
@@ -281,4 +272,29 @@ function hall_preprocess_image_formatter(&$variables) {
   if ($variables['image_style'] === 'hall_portrait' && $variables['item']->getParent()->getFieldDefinition()->getName() === 'thumbnail') {
     $variables['image']['#alt'] = '';
   }
+}
+
+/** Replace the mirror's shared avatar with initials, keeping real uploads intact. */
+function hall_preprocess_views_view_fields(&$variables) {
+  $view = $variables['view'];
+  if ($view->id() !== 'hall_people' || hall_layout_mode($view, $view->current_display) !== 'past') {
+    return;
+  }
+  $row = $variables['row'];
+  $fields = $variables['fields'];
+  $appointment = $row->_relationship_entities['field_appointments'] ?? NULL;
+  $portrait = isset($fields['field_image']) ? $appointment?->field_image->entity : $row->_entity->field_photo->entity;
+  // Only Avatar_0.png from the original import is a placeholder.
+  $file = $portrait?->field_media_image->entity;
+  if ($file && $file->getFilename() !== '8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c.png') {
+    return;
+  }
+  $name = $appointment?->field_display_name->value ?: $row->_entity->label();
+  $name = preg_replace('/^(?:(?:prof|dr|mr|mrs|ms|rev)\.?\s+)+/iu', '', trim($name));
+  $parts = preg_split('/\s+/u', $name);
+  $initials = mb_substr($parts[0], 0, 1);
+  if (count($parts) > 1) {
+    $initials .= mb_substr(end($parts), 0, 1);
+  }
+  $variables['initials'] = mb_strtoupper($initials);
 }

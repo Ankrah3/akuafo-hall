@@ -29,6 +29,11 @@ try{
       if(!image || !text || image.y+image.height>text.y)errors.push([path,width,'image must precede Profile']);
      }
     }
+    if(path==='/about/past-hall-masters'){
+     const cards=page.locator('.masters-grid .master-card');
+     if(await cards.count()<20 || await page.locator('a[href*="past_hall_master=1"]').count())errors.push([path,width,'directory cards or add link']);
+     if(!await cards.first().locator('.master-card__portrait').isVisible())errors.push([path,width,'portrait or initials']);
+    }
     if(path==='/contact' && await page.locator('main form').count()!==1)errors.push([path,'form count']);
     if((path==='/'||path==='/news-events') && await page.locator('main .view-hall-news .section-heading a').getAttribute('href')!=='/news')errors.push([path,'news link']);
     const fail=await page.evaluate(async()=>{

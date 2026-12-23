@@ -151,6 +151,3 @@ html { scroll-padding-top: var(--drupal-displace-offset-top, 0px); }
   font-size: 1.25rem;
   text-align: center;
 }
-
-.hall-master-row .master-card { display: block; }
-.view-hall-people .view-header .button { margin-top: 1.5rem; }

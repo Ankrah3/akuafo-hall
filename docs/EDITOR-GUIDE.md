@@ -31,9 +31,9 @@ For News, Events, Facilities and Announcements, the card displays share **Fields
 
 ## Add a past Hall Master
 
-1. Search **Content** for the name. For a new person, open [Past Hall Masters](/about/past-hall-masters) while signed in and select **Add past Hall Master**. The shortcut opens **Person** with the group, role and profile link selected. If the person already exists, edit that Person and add an Appointment to the **Past Hall Masters** group with role **Hall Master**.
+1. Search **Content** for the name. For a new person, use the [prefilled Person form](/node/add/person?past_hall_master=1&destination=/about/past-hall-masters) or go to **Content → Add content → Person** and add an Appointment manually. If the person already exists, edit that Person and add an Appointment to the **Past Hall Masters** group with role **Hall Master**.
 2. Enter the name in **Title**, select a **Photo**, and enter the biography in **Bio**. Expand the Appointment to fill in **Start year** and **End year**. Leave **Tenure** empty to display those years automatically or supply a printed range. Keep **Profile link** checked to link to the biography.
-3. Select **Published** and save. The card appears in start-year order. Drafts stay hidden. Use the pencil on an existing card to edit it.
+3. Select **Published** and save. The card appears in start-year order. Drafts stay hidden. Use the pencil on an existing card to edit it. Cards show initials when there is no photo or the original placeholder is still selected.
 
 ## People and assignments
 
