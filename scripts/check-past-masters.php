@@ -5,6 +5,7 @@ use Drupal\user\Entity\User;
 use Drupal\views\Views;
 
 [$shortcut, $group, $displays] = match (TRUE) {
+  getenv('HALL_JCR') === '1' => ['jcr_executive', 'JCR Executives', ['block_1', 'jcr']],
   getenv('HALL_MANAGEMENT') === '1' => ['hall_management', 'Akuafo Hall Management', ['page_1', 'management']],
   getenv('HALL_COUNCIL') === '1' => ['hall_council', 'Hall Council Members', ['page_2', 'council']],
   default => ['past_hall_master', 'Past Hall Masters', ['page_3', 'past']],
@@ -27,7 +28,7 @@ try {
     $term->set('field_role', 'Directory test role');
   }
   if (!$person->access('create') || !$term || $term->field_group->entity->label() !== $group
-    || ($shortcut !== 'hall_council' && !$term->field_profile_link->value) || !$term->field_role->value || !$person->field_appointments->access('edit')) {
+    || ((bool) $term->field_profile_link->value !== in_array($shortcut, ['past_hall_master', 'hall_management'], TRUE)) || !$term->field_role->value || !$person->field_appointments->access('edit')) {
     throw new RuntimeException('Check editor access and prefilled appointment.');
   }
   if ($shortcut === 'past_hall_master') {

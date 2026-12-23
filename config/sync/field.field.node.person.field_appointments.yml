@@ -13,7 +13,7 @@ field_name: field_appointments
 entity_type: node
 bundle: person
 label: Appointments
-description: 'Choose Akuafo Hall Management or Hall Council Members and enter the role. For Past Hall Masters, also enter the years served. Enable Profile link for a public biography on Management or Past Hall Masters.'
+description: 'Choose the group and enter the role. For JCR Executives, leave Welcome blank to appear in the cards. For Past Hall Masters, enter the years served. Enable Profile link for a public biography on Management or Past Hall Masters.'
 required: false
 translatable: true
 default_value: {  }

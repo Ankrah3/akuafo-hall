@@ -155,6 +155,7 @@ function hall_layout_node_prepare_form($node, $operation, $form_state) {
     return;
   }
   $group = match (TRUE) {
+    $query->getBoolean('jcr_executive') => 'JCR Executives',
     $query->getBoolean('hall_management') => 'Akuafo Hall Management',
     $query->getBoolean('hall_council') => 'Hall Council Members',
     $query->getBoolean('past_hall_master') => 'Past Hall Masters',
@@ -171,7 +172,7 @@ function hall_layout_node_prepare_form($node, $operation, $form_state) {
       'type' => 'appointment',
       'field_group' => reset($groups)->id(),
       'field_role' => $group === 'Past Hall Masters' ? 'Hall Master' : NULL,
-      'field_profile_link' => $group === 'Hall Council Members' ? 0 : 1,
+      'field_profile_link' => in_array($group, ['Hall Council Members', 'JCR Executives'], TRUE) ? 0 : 1,
     ])]);
   }
 }

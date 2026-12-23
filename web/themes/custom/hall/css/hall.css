@@ -177,3 +177,10 @@ html { scroll-padding-top: var(--drupal-displace-offset-top, 0px); }
   margin-bottom: 0;
 }
 .archive-page:has(.newsletter-library-intro) .listing-section { padding-top: 58px; }
+
+.jcr-role,
+.jcr-president__message h3,
+.jcr-page .view-hall-people .hall-feed-card h3,
+.view-hall-people .section-heading > .jcr-add-executive {
+  color: var(--hall-green);
+}

@@ -37,6 +37,9 @@ for key, node in (data["items"] | data["pages"]).items():
     elif path in ("/about/past-hall-masters", "/management/hall-council", "/management/management"):
         kind = "views_page + person"
         paragraphs = ["appointment"]
+    elif path == "/jcr":
+        kind = "block route + person"
+        paragraphs = ["appointment"]
     elif kind == "person":
         paragraphs = ["appointment"]
         a = values["appointments"][0]["fields"]
@@ -67,7 +70,7 @@ for key, node in (data["items"] | data["pages"]).items():
         "/management/management":"Message spotlight, View heading, 7 member cards with roles and profile links in source order",
         "/management/offices":"Offices Message spotlight with four paragraphs, then 6 alternating Office cards with photos, titles, summaries and green View full details links",
         "/management/organogram":"one Basic page edit form, uncropped chart, hierarchy, all five units and nested lists",
-        "/jcr":"full-width aerial banner with centered title, president and three separate executive cards",
+        "/jcr":"full-width aerial banner with centered title, president, three executive cards with green names and roles, Add JCR executive for editors only",
         "/contact":"shared address, phone, email and mail client draft",
         "/faqs":"two visible answers in order",
         "/news":"full-width aerial banner with centered title, new residents then Farmers’ Market",

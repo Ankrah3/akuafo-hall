@@ -20,7 +20,7 @@ for page in pages:
     capture = captures / (path.replace("/", "_") + ".html")
     expected = page.read_text().split("<main")[1].split(">", 1)[1].split("</main>")[0]
     actual = capture.read_text()
-    if path in ('/about/past-hall-masters', '/management/hall-council', '/management/management'):
+    if path in ('/about/past-hall-masters', '/management/hall-council', '/management/management', '/jcr', '/student-life'):
         # Decorative initials replace the shared portrait placeholder.
         actual = re.sub(r'<div class="hall-feed-card__series hall-feed-card__initials">.*?</div>', '', actual, flags=re.S)
     if path == '/about':

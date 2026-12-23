@@ -339,3 +339,7 @@ The Offices directory uses the existing Office content type and its Pathauto pat
 Use Message spotlight for all former Text and links blocks. Full, Section heading and Call to action retain the existing layouts. The formatted Text field maps to Message, including text formats and revision history. Preserve original UUIDs, source keys, placement visibility and publication status, including disabled placements and archived introductions. The separate legacy Paragraph type belongs to archived pages and remains unchanged.
 
 JCR, Events, News and Newsletters use the existing Page hero presentation from About and Leadership. Their original image fields were empty, so each references the same aerial Media item as Leadership. The four blocks remain independent to preserve page-specific titles, introductory text and pencil editing. Archive banners sit outside the listing width constraint.
+
+## JCR executive cards
+
+JCR uses Person appointments and the same Views fields, portrait framing and initials as Hall Council. The JCR President welcome remains separate. The Add JCR executive link checks Drupal access to the Person creation route. The shortcut preselects JCR Executives and returns to /jcr after saving. The president label, executive names and roles use Hall green.

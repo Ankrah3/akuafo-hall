@@ -47,6 +47,12 @@ On **Leadership → Offices**, use the pencil beside **Offices** and select **Ed
 
 On **Leadership → Management**, use the pencil beside **Management** and choose **Edit**. Change the introduction in **Message**. The optional Person, Leadership role and Portrait fields work the same way as on Hall Council. This spotlight is independent of the Council and Hall Master messages.
 
+## Add a JCR executive
+
+Sign in, open [JCR](/jcr) and select **Add JCR executive** next to **JCR Executives**. The [Person form](/node/add/person?jcr_executive=1&destination=/jcr) preselects the group. Enter the name, portrait and appointment **Role**. Leave **Welcome** blank. Lower **Weight** values appear first. Select **Published** and save to return to JCR.
+
+Use the pencil on a card to update an existing executive. If the person already has another profile, add a **JCR Executives** appointment to that Person instead of creating a duplicate. Change the Person title and photo to replace the imported role labels and initials.
+
 ## Add a Management member
 
 Search **Content** for an existing Person and add an appointment to that profile. For a new person, open the [Management member form](/node/add/person?hall_management=1&destination=/management/management) and enter the name and portrait. The shortcut selects **Akuafo Hall Management** and enables **Profile link**.

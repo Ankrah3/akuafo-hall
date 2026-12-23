@@ -38,12 +38,16 @@ try{
       if(!image || !text || image.y+image.height>text.y)errors.push([path,width,'image must precede Profile']);
      }
     }
-    if(['/management/hall-council','/management/management','/about/past-hall-masters'].includes(path)){
+    if(['/management/hall-council','/management/management','/about/past-hall-masters','/jcr'].includes(path)){
      const roster=page.locator('.view-hall-people');
      const cropped=await roster.locator('.hall-feed-card__photo > :is(img, .hall-feed-card__initials)').evaluateAll(images=>images.some(img=>{
       const style=getComputedStyle(img);
       return style.objectPosition!=='50% 12%' || style.aspectRatio!=='4 / 3';
      }));
+     if(path==='/jcr'){
+      if(await roster.locator('.hall-feed-card h3').count()<3 || await roster.locator('.jcr-add-executive').count())errors.push([path,width,'public JCR directory']);
+      if(await page.locator('.jcr-role,.hall-feed-card__date,.hall-feed-card h3').evaluateAll(items=>items.some(el=>getComputedStyle(el).color!=='rgb(7, 91, 58)')))errors.push([path,width,'JCR text color']);
+     }
      if(cropped)errors.push([path,width,'directory portrait framing']);
      if(path==='/management/management' && (await roster.locator('.hall-feed-card h3 a').count()<7 || await roster.locator('.section-heading h2').count()!==1))errors.push([path,width,'management profiles or heading']);
      if(path==='/management/hall-council' && (await roster.locator('.hall-feed-card h3').count()<17 || await roster.locator('.section-heading h2').count()!==1))errors.push([path,width,'council cards or heading']);

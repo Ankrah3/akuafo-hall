@@ -388,3 +388,7 @@ Backed up the local database, moved 36 blocks with their revisions, verified the
 ## Page banners
 
 Applied the Leadership aerial image to the existing JCR, Events, News and Newsletters Page hero blocks. Compared width, height, heading and overlay with About and Leadership at 360, 768 and 1280 px. Verified the Newsletter introduction and text-only Announcements heading. A second upgrade run made no changes. Configuration is in sync. Ready for review.
+
+## JCR Executives
+
+Converted both JCR displays to Fields and reused the Person directory cards. The president and executive labels are green. Tested the add link, preselected group and card pencils as Content editor and Administrator. Anonymous visitors saw no add link. Draft and publication checks passed with rollback. Verified three cards at 360, 768 and 1280 px and compared 61 snapshots. Configuration is in sync. Ready for review. The three records still need real names and portraits.
