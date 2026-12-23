@@ -37,6 +37,12 @@ For News, Events, Facilities and Announcements, the card displays share **Fields
 
 On **Leadership → Management**, use the pencil beside **Management** and choose **Edit**. Change the introduction in **Message**. The optional Person, Leadership role and Portrait fields work the same way as on Hall Council. This spotlight is independent of the Council and Hall Master messages.
 
+## Add a Management member
+
+Search **Content** for an existing Person and add an appointment to that profile. For a new person, open the [Management member form](/node/add/person?hall_management=1&destination=/management/management) and enter the name and portrait. The shortcut selects **Akuafo Hall Management** and enables **Profile link**.
+
+Under **Appointments**, use **Akuafo Hall Management** as the group, enter the **Role** and set **Weight** for ordering. Lower numbers appear first. Keep **Profile link** checked for a linked card. Publish and save to show the member automatically. Use the card pencil to edit the profile.
+
 ## Edit the Hall Council introduction
 
 On **Management → Hall Council**, use the pencil beside **Hall Council** and select **Edit**. The three paragraphs are in **Message**. The block uses Message spotlight, just like the Hall Master welcome, but has its own content. Leave **Person**, **Leadership role** and **Portrait** empty for a full-width introduction. Adding a portrait places it beside the message on wider screens. The member list is a separate View.

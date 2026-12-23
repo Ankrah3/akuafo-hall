@@ -12,13 +12,20 @@ $fields['field_role'] = array_replace($fields['field_display_name'], [
   'id' => 'field_role', 'field' => 'field_role', 'entity_field' => 'field_role',
   'table' => 'paragraph__field_role',
 ]);
-$heading = Block::load('hall_management_hall_council_03');
+$management = getenv('HALL_MANAGEMENT') === '1';
+if ($management) {
+  $fields['field_profile_link'] = $source['fields']['field_profile_link'];
+}
+$heading = Block::load($management ? 'hall_management_management_03' : 'hall_management_hall_council_03');
 $title = $heading?->status() ? Drupal::service('entity.repository')->loadEntityByUuid('block_content', $heading->getPlugin()->getDerivativeId())?->field_heading->value : NULL;
-foreach (['page_2' => 'Hall Council Members page', 'council' => 'Hall Council Members block'] as $id => $label) {
+$targets = $management
+  ? ['page_1' => 'Management page', 'management' => 'Management block']
+  : ['page_2' => 'Hall Council Members page', 'council' => 'Hall Council Members block'];
+foreach ($targets as $id => $label) {
   $displays[$id]['display_title'] = $label;
   $options = &$displays[$id]['display_options'];
   if (($options['row']['type'] ?? '') !== 'fields') {
-    $options['title'] = $title ?: 'Hall Council Members';
+    $options['title'] = $title ?: ($management ? 'Akuafo Hall Management' : 'Hall Council Members');
     $options['row'] = $source['row'];
     $options['fields'] = $fields;
     foreach (['row', 'style', 'fields', 'title'] as $option) {
@@ -32,4 +39,4 @@ if ($heading?->status()) {
   $heading->disable()->save();
 }
 FieldConfig::loadByName('node', 'person', 'field_appointments')
-  ->setDescription('For Hall Council, choose Hall Council Members and enter the role. For a past Hall Master, choose Past Hall Masters, enter the role and years served, and enable Profile link for a public biography.')->save();
+  ->setDescription('Choose Akuafo Hall Management or Hall Council Members and enter the role. For Past Hall Masters, also enter the years served. Enable Profile link for a public biography on Management or Past Hall Masters.')->save();

@@ -11,12 +11,9 @@
 </div>
 <div class="hall-feed-card__body">
   <div class="hall-feed-card__date">{{ fields.field_role.content ?? fields.field_tenure.content ?? years }}</div>
-  {% if fields.field_role %}
-    <h3>{{ name }}</h3>
-  {% elseif linked %}
-    <h2><a href="{{ path('entity.node.canonical', {node: row._entity.id}) }}">{{ name }}</a></h2>
-    <span class="text-link">{{ 'View profile'|t }}</span>
-  {% else %}
-    <h2>{{ name }}</h2>
-  {% endif %}
+  {% set heading = fields.field_role ? 'h3' : 'h2' %}
+  <{{ heading }}>
+    {% if linked %}<a href="{{ path('entity.node.canonical', {node: row._entity.id}) }}">{{ name }}</a>{% else %}{{ name }}{% endif %}
+  </{{ heading }}>
+  {% if linked %}<span class="text-link">{{ 'View profile'|t }}</span>{% endif %}
 </div>

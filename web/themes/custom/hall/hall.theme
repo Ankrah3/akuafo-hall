@@ -186,8 +186,8 @@ function hall_preprocess_views_view(&$variables) {
   if ($view->id() === 'hall_people' && hall_uses_feed_cards($view)) {
     $variables['attributes']['class'][] = 'container';
   }
-  $council = $view->id() === 'hall_people' && hall_layout_mode($view, $view->current_display) === 'council';
-  if ($council || (str_starts_with($view->id(), 'hall_') && in_array($view->current_display, ['block_1', 'combined'], TRUE))) {
+  $directory = $view->id() === 'hall_people' && in_array(hall_layout_mode($view, $view->current_display), ['council', 'management'], TRUE);
+  if ($directory || (str_starts_with($view->id(), 'hall_') && in_array($view->current_display, ['block_1', 'combined'], TRUE))) {
     $variables['section_title'] = $view->getTitle();
     if (!empty($variables['more'])) {
       // Place the native Views link directly beside the heading.
@@ -283,7 +283,7 @@ function hall_preprocess_image_formatter(&$variables) {
 /** Replace the mirror's shared avatar with initials, keeping real uploads intact. */
 function hall_preprocess_views_view_fields(&$variables) {
   $view = $variables['view'];
-  if ($view->id() !== 'hall_people' || !in_array(hall_layout_mode($view, $view->current_display), ['past', 'council'], TRUE)) {
+  if ($view->id() !== 'hall_people' || !in_array(hall_layout_mode($view, $view->current_display), ['past', 'council', 'management'], TRUE)) {
     return;
   }
   $row = $variables['row'];

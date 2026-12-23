@@ -64,3 +64,5 @@ To verify Council editing, run `ddev exec 'HALL_COUNCIL=1 vendor/bin/drush scr .
 On an existing site upgrading the Hall Council introduction, run `ddev drush scr ../scripts/council-spotlight.php` before importing the updated placement. It migrates the current formatted text once and unpublishes the former block. Fresh sites use the normal content import.
 
 For the equivalent Management upgrade, run `ddev drush scr ../scripts/management-spotlight.php` before configuration import. The two spotlight upgrades use the same conversion code. Fresh installs use the normal import.
+
+Run `ddev exec 'HALL_MANAGEMENT=1 vendor/bin/drush scr ../scripts/check-past-masters.php'` to check the Management form and both displays with a temporary Person. The test rolls back its changes.

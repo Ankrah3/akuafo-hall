@@ -151,20 +151,27 @@ function hall_layout_theme() {
 /** Preselect an appointment only for the directory's new Person shortcut. */
 function hall_layout_node_prepare_form($node, $operation, $form_state) {
   $query = Drupal::request()->query;
-  $council = $query->getBoolean('hall_council');
-  if ($node->bundle() !== 'person' || !$node->isNew() || !$node->field_appointments->isEmpty()
-    || (!$council && !$query->getBoolean('past_hall_master'))) {
+  if ($node->bundle() !== 'person' || !$node->isNew() || !$node->field_appointments->isEmpty()) {
+    return;
+  }
+  $group = match (TRUE) {
+    $query->getBoolean('hall_management') => 'Akuafo Hall Management',
+    $query->getBoolean('hall_council') => 'Hall Council Members',
+    $query->getBoolean('past_hall_master') => 'Past Hall Masters',
+    default => NULL,
+  };
+  if (!$group) {
     return;
   }
   $groups = Drupal::entityTypeManager()->getStorage('taxonomy_term')->loadByProperties([
-    'vid' => 'person_group', 'name' => $council ? 'Hall Council Members' : 'Past Hall Masters',
+    'vid' => 'person_group', 'name' => $group,
   ]);
   if ($groups) {
     $node->field_appointments->appendItem(['entity' => Drupal\paragraphs\Entity\Paragraph::create([
       'type' => 'appointment',
       'field_group' => reset($groups)->id(),
-      'field_role' => $council ? NULL : 'Hall Master',
-      'field_profile_link' => $council ? 0 : 1,
+      'field_role' => $group === 'Past Hall Masters' ? 'Hall Master' : NULL,
+      'field_profile_link' => $group === 'Hall Council Members' ? 0 : 1,
     ])]);
   }
 }

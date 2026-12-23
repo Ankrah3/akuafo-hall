@@ -13,7 +13,7 @@ field_name: field_appointments
 entity_type: node
 bundle: person
 label: Appointments
-description: 'For Hall Council, choose Hall Council Members and enter the role. For a past Hall Master, choose Past Hall Masters, enter the role and years served, and enable Profile link for a public biography.'
+description: 'Choose Akuafo Hall Management or Hall Council Members and enter the role. For Past Hall Masters, also enter the years served. Enable Profile link for a public biography on Management or Past Hall Masters.'
 required: false
 translatable: true
 default_value: {  }

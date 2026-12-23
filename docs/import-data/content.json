@@ -2222,7 +2222,8 @@
           "uuid": "80f4b881-3a6e-5c16-bc51-43597dc325e2",
           "region": "content",
           "placement": "hall_management_management_03",
-          "view_mode": "section_heading"
+          "view_mode": "section_heading",
+          "disabled": true
         }
       ],
       "view": "hall_people.page_1"

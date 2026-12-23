@@ -360,3 +360,7 @@ Moved the introduction into Message spotlight block 100 and archived the previou
 ## Management review 1
 
 Converted both Management introduction paragraphs to Message spotlight 101. Verified unchanged page text and clean export. Next, apply the Council directory design and test the editor workflow.
+
+## Management review 2
+
+Verified all seven profile links in order, the published member test, both editor roles, 25 block routes and layouts at 360, 768 and 1280 px. All 61 saved page comparisons passed for main text. Configuration is in sync. Next, raise the portraits slightly on Management.

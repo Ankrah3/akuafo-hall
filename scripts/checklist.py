@@ -34,7 +34,7 @@ for key, node in (data["items"] | data["pages"]).items():
     compare = [x["fields"]["heading"] for x in node.get("blocks", []) if x["fields"].get("heading")]
     if kind == "page":
         placements.append("content → hall_main (Basic page Body)")
-    elif path in ("/about/past-hall-masters", "/management/hall-council"):
+    elif path in ("/about/past-hall-masters", "/management/hall-council", "/management/management"):
         kind = "views_page + person"
         paragraphs = ["appointment"]
     elif kind == "person":
@@ -64,7 +64,7 @@ for key, node in (data["items"] | data["pages"]).items():
         "/about/past-hall-masters":"Views fields, 20 Events-style cards, portrait or initials, tenure ranges and profile links, no add button",
         "/management":"same welcome as home without CTA",
         "/management/hall-council":"Message spotlight with three introductory paragraphs, View heading without a line, 17 Events-style cards, names and roles, portraits or initials",
-        "/management/management":"7 profile links in source order",
+        "/management/management":"Message spotlight, View heading, 7 member cards with roles and profile links in source order",
         "/management/offices":"6 alternating unit cards and summaries",
         "/management/organogram":"one Basic page edit form, uncropped chart, hierarchy, all five units and nested lists",
         "/jcr":"president and three separate executive cards",

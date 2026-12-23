@@ -323,3 +323,5 @@ Use the same Message spotlight type as the Hall Master welcome with a separate b
 ## Management introduction
 
 Use the same Message spotlight type and migration as Hall Council, with separate content and an independent placement. Preserve the original rich text record unpublished and retain all paragraphs in Message.
+
+Management and Council share Person appointments and the same Views card template. Management retains profile links. The View controls the directory heading so the separate heading placement is disabled.

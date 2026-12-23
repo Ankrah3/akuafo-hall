@@ -95,7 +95,7 @@
   flex-direction: column;
 }
 .view-hall-people .hall-feed-card__body { flex: 1; overflow-wrap: anywhere; }
-.view-hall-people .hall-feed-card h2 { flex: 1; }
+.view-hall-people .hall-feed-card :is(h2, h3) { flex: 1; }
 .view-hall-people .hall-feed-card .text-link { color: var(--hall-green); }
 
 /* Give directory portraits more height and keep the top of the photo in frame. */
