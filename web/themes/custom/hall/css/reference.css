@@ -2759,6 +2759,9 @@ h3 {
   .about-intro,.about-overview-grid,.about-logo-grid,.about-profile-grid,.story-chapter,.about-facility-grid,.master-profile__grid {
     grid-template-columns: 1fr;
   }
+  .about-profile-grid .about-profile-media {
+    order: -1;
+  }
   .about-intro,.story-timeline,.about-facility-grid,.master-profile {
     padding-block: 65px;
   }

@@ -288,3 +288,7 @@ Combined the supplied Motto and existing Profile in one Text field. Unpublished 
 ## Overview image positioning
 
 Restored visibility with Image left checked. Verified the saved page and simulated both column positions in Chromium at 360, 768 and 1280 pixels. All 25 placement checks and 61 text comparisons passed. Config export clean. Ready for review on /about.
+
+## Mobile Overview image first
+
+Verified image-first stacking at 360, 390 and 720 pixels and left/right positioning at 721, 768 and 1280 pixels in Chromium. Added a mobile order regression check. Configuration export clean. Ready for review on /about.

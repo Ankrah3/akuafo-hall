@@ -23,6 +23,11 @@ try{
     if(path==='/about'){
      const profile=page.locator('.about-profile-grid');
      if(!await profile.locator('.about-prose').isVisible() || !await profile.locator('img').isVisible())errors.push([path,width,'hidden profile']);
+     if(width<=720){
+      const image=await profile.locator('img').boundingBox();
+      const text=await profile.locator('.about-overview-copy').boundingBox();
+      if(!image || !text || image.y+image.height>text.y)errors.push([path,width,'image must precede Profile']);
+     }
     }
     if(path==='/contact' && await page.locator('main form').count()!==1)errors.push([path,'form count']);
     if((path==='/'||path==='/news-events') && await page.locator('main .view-hall-news .section-heading a').getAttribute('href')!=='/news')errors.push([path,'news link']);

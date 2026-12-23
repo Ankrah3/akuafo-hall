@@ -251,3 +251,7 @@ Keep Motto as a second heading within Profile’s formatted Text field. Remove t
 ## Overview image position
 
 Use Image left only to order the Profile columns. Previously it selected the hidden Logo template, hiding the entire Profile. Keep the unfinished Logo block and its content available with its placement disabled in Block layout. Preserve the editor’s saved left alignment in the import data.
+
+## Mobile Overview order
+
+At 720 pixels and below, place the image above the Profile heading and text for either Image left setting. Wider screens retain the editor’s choice of column.
