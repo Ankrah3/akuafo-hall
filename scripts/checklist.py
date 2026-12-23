@@ -54,7 +54,7 @@ for key, node in (data["items"] | data["pages"]).items():
     notes = {
         "/newsletters/academic-and-student-life-bulletin":"larger download button and no View all newsletters link",
         "/home":"three slides, active dot playback controls, 2 equal news cards, 3 notices editable from the block pencil, one event card and larger right-aligned News and Events links, 1 newsletter card with courtyard photo and a right-aligned archive link, 4 facilities and 1955 badge",
-        "/about":"Profile and Motto in one Text field, separate Logo instruction",
+        "/about":"Profile and Motto visible with either image position, Logo placement disabled",
         "/about/facilities":"5 images, all five descriptions and order",
         "/about/past-hall-masters":"20 portraits, exact tenure ranges and links",
         "/management":"same welcome as home without CTA",

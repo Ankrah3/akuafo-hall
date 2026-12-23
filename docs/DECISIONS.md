@@ -247,3 +247,7 @@ Use the existing Hall green variable for the shared About tab underline so it ma
 ## About profile and motto
 
 Keep Motto as a second heading within Profile’s formatted Text field. Remove the independent placement and import entry. Preserve the previous block unpublished for revision history.
+
+## Overview image position
+
+Use Image left only to order the Profile columns. Previously it selected the hidden Logo template, hiding the entire Profile. Keep the unfinished Logo block and its content available with its placement disabled in Block layout. Preserve the editor’s saved left alignment in the import data.

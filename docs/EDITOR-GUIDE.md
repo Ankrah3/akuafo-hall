@@ -72,3 +72,5 @@ The importer restores source values for matched records. Back up editorial chang
 ## Editing the About profile and motto
 
 On **About → Overview**, use the pencil on **Profile** and choose **Edit**. Scroll to the end of **Text** to edit the Motto heading, bold Latin phrase and explanation. Save once for both sections. The previous standalone Motto block is unpublished.
+
+Check **Image left** on Profile to put the image to the left of the text on wider screens. Clear it to move the image to the right. On phones the image follows the text. The separate unfinished Logo placement is disabled in Block layout.

@@ -20,6 +20,9 @@ for page in pages:
     capture = captures / (path.replace("/", "_") + ".html")
     expected = page.read_text().split("<main")[1].split(">", 1)[1].split("</main>")[0]
     actual = capture.read_text()
+    if path == '/about':
+        # The mirror hides the unfinished logo section with CSS. Drupal disables its placement.
+        expected = re.sub(r'<section class="about-overview-section about-logo-section">.*?</section>', '', expected, flags=re.S)
     if path in ('/', '/newsletters', '/facilities', '/about/facilities'):
         # These pages have explicit checks for the approved cover, descriptions
         # and live card layouts in addition to the mirror text.

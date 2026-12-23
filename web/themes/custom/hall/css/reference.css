@@ -1365,6 +1365,14 @@ h3 {
   gap: clamp(50px,8vw,110px);
   align-items: start;
 }
+@media (min-width: 721px) {
+  .about-profile-grid--image-left {
+    grid-template-columns: minmax(360px,.92fr) minmax(0,1fr);
+  }
+  .about-profile-grid--image-left .about-profile-media {
+    order: -1;
+  }
+}
 .about-profile-grid .about-overview-copy {
   max-width: none;
   padding-top: 2px;
@@ -3085,9 +3093,6 @@ h3 {
   .about-hero h1,.section-hero h1,.inner-title h1 {
     font-size: clamp(2rem,9vw,2.7rem);
   }
-}
-.about-logo-section {
-  display: none;
 }
 .jcr-introduction {
   max-width: 900px;

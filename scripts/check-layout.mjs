@@ -20,6 +20,10 @@ try{
    if(response.status()!==200)errors.push([path,response.status()]);
    for(const width of [360,768,1280]){
     await page.setViewportSize({width,height:900});
+    if(path==='/about'){
+     const profile=page.locator('.about-profile-grid');
+     if(!await profile.locator('.about-prose').isVisible() || !await profile.locator('img').isVisible())errors.push([path,width,'hidden profile']);
+    }
     if(path==='/contact' && await page.locator('main form').count()!==1)errors.push([path,'form count']);
     if((path==='/'||path==='/news-events') && await page.locator('main .view-hall-news .section-heading a').getAttribute('href')!=='/news')errors.push([path,'news link']);
     const fail=await page.evaluate(async()=>{

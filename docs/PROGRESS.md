@@ -284,3 +284,7 @@ Verified green hover underlines on Overview, Our Story, Facilities and Past Hall
 ## About profile and motto
 
 Combined the supplied Motto and existing Profile in one Text field. Unpublished the former block and removed its placement. Verified exact rendered HTML, one Motto heading, 25 routes and clean config. Ready for review on /about.
+
+## Overview image positioning
+
+Restored visibility with Image left checked. Verified the saved page and simulated both column positions in Chromium at 360, 768 and 1280 pixels. All 25 placement checks and 61 text comparisons passed. Config export clean. Ready for review on /about.

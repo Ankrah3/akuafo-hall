@@ -6,11 +6,14 @@
   <div class="home-story__content"><h2>{{ title }}</h2>{% if "<p" in record.field_copy.value %}{{ copy }}{% else %}<p>{{ copy }}</p>{% endif %}{% if href %}<a class="button home-story__link" href="{{ href }}">{{ link_text }}</a>{% endif %}</div>
 </div></section>
 {% elseif layout == 'about' %}
-<section class="about-overview-section {{ left ? 'about-logo-section' : 'about-profile-section' }}">
-  <div class="container {{ left ? 'about-logo-layout' : 'about-profile-grid' }}">
-    {% if left %}<h2>{{ title }}</h2><div class="about-logo-media">{{ image }}</div>{% endif %}
-    <div class="{{ left ? 'about-logo-copy' : 'about-overview-copy' }}">{% if not left %}<h2>{{ title }}</h2>{% endif %}<div class="about-prose">{{ copy }}</div>{% if href %}<a href="{{ href }}">{{ link_text }}</a>{% endif %}</div>
-    {% if not left %}<div class="about-profile-media">{{ image }}</div>{% endif %}
+<section class="about-overview-section about-profile-section">
+  <div class="container about-profile-grid{{ left ? ' about-profile-grid--image-left' : '' }}">
+    <div class="about-overview-copy">
+      <h2>{{ title }}</h2>
+      <div class="about-prose">{{ copy }}</div>
+      {% if href %}<a href="{{ href }}">{{ link_text }}</a>{% endif %}
+    </div>
+    <div class="about-profile-media">{{ image }}</div>
   </div>
 </section>
 {% else %}
