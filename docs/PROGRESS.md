@@ -280,3 +280,7 @@ Restored Article and Basic page from the original configuration, bringing the si
 ## About menu hover
 
 Verified green hover underlines on Overview, Our Story, Facilities and Past Hall Masters in Chromium on /about. Cache rebuilt and configuration export clean. Ready for review.
+
+## About profile and motto
+
+Combined the supplied Motto and existing Profile in one Text field. Unpublished the former block and removed its placement. Verified exact rendered HTML, one Motto heading, 25 routes and clean config. Ready for review on /about.

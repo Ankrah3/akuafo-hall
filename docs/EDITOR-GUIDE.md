@@ -57,7 +57,7 @@ Check the library for an existing section before creating one. A single placemen
 | Block type | Choose a view mode under Configure block | Examples |
 |---|---|---|
 | Text and links | Full for prose, Section heading for a label and optional link, Call to action for a welcome or recovery message | Hall Rules, Student Support, the five units heading, homepage welcome and 404 |
-| Feature and image | Full for text beside an image, Callout for the motto, Figure for a diagram with caption | About, Our Story, homepage story, Organogram |
+| Feature and image | Full for text beside an image, Figure for a diagram with caption | About, Our Story, homepage story, Organogram |
 | Page hero | Full | Inner page titles and optional banner images. The four Leadership subpages share one placement. |
 | Message spotlight | Full | Hall Master and JCR President. Choose a Person and group for the portrait and role. |
 
@@ -68,3 +68,7 @@ Open **Structure → Block layout → Hall** to move a block or place an existin
 Use **Structure → Menus** for navigation and social destinations. Social links supplies the footer heading. Contact opens an email draft in the visitor’s mail client. Former landing pages are unpublished archive copies. Do not publish them to change public sections.
 
 The importer restores source values for matched records. Back up editorial changes before refreshing.
+
+## Editing the About profile and motto
+
+On **About → Overview**, use the pencil on **Profile** and choose **Edit**. Scroll to the end of **Text** to edit the Motto heading, bold Latin phrase and explanation. Save once for both sections. The previous standalone Motto block is unpublished.

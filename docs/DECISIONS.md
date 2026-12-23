@@ -243,3 +243,7 @@ The owner wants the original Article and Basic page options available for future
 ## About menu hover
 
 Use the existing Hall green variable for the shared About tab underline so it matches the main navigation.
+
+## About profile and motto
+
+Keep Motto as a second heading within Profile’s formatted Text field. Remove the independent placement and import entry. Preserve the previous block unpublished for revision history.

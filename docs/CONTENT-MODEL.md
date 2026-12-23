@@ -52,7 +52,7 @@ All page blocks have an editor-facing description, an importer key and a review 
 | `homepage_announcements` | Announcements[] → announcement, interval in milliseconds | Ordered inline editing of shared notices. Only published notices within their display dates appear. |
 | `homepage_banner` | Banner slides[] → homepage_slide, interval in milliseconds | The hero region renders selected slides in block order using their card view mode. |
 | `page_hero` | Heading override?, intro?, banner image?, link? | Default to page title. Text-only variant for archives and resources. |
-| Feature and image (`feature_split`) | Heading, Text, image, image side, badge, caption, link | Full for About, Our Story and the homepage story. Callout for the motto. Figure for the organogram. |
+| Feature and image (`feature_split`) | Heading, Text, image, image side, badge, caption, link | Full for About, Our Story and the homepage story. Profile includes the Motto heading, Latin phrase and explanation in the same Text field. Figure for the organogram. |
 | Text and links (`rich_text`) | Heading, subheading toggle, intro, formatted Text, link | Full for prose, Section heading for standalone headings and archive links, Call to action for the homepage welcome and 404. |
 | `message_spotlight` | Heading, person reference, group selector, formatted Message, link? | The block owns the message. The matching appointment supplies the role and portrait override. Home links to Leadership, which displays the same message. JCR uses its president. |
 
