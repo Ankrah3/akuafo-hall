@@ -364,3 +364,7 @@ Converted both Management introduction paragraphs to Message spotlight 101. Veri
 ## Management review 2
 
 Verified all seven profile links in order, the published member test, both editor roles, 25 block routes and layouts at 360, 768 and 1280 px. All 61 saved page comparisons passed for main text. Configuration is in sync. Next, raise the portraits slightly on Management.
+
+## Management review 3
+
+Raised the Management portraits and checked all seven images at 360, 768 and 1280 px. Verified visible heads and updated the layout test. Configuration is in sync. Ready for review.

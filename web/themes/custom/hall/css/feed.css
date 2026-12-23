@@ -103,3 +103,8 @@
   aspect-ratio: 4 / 3;
   object-position: center top;
 }
+
+/* Raise Management portraits slightly while preserving headroom on close-ups. */
+.view-hall-people:is(.view-display-id-page_1, .view-display-id-management) .hall-feed-card__photo img {
+  object-position: center 12%;
+}
