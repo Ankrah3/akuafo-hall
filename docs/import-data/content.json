@@ -2249,14 +2249,13 @@
           "placement": "hall_management_management_01"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Hall Council",
-            "copy": "<p>Providing governance, oversight and strategic direction for Akuafo Hall.</p><p>The Hall Council is responsible for the broad governance and strategic direction of Akuafo Hall. It considers policies affecting the Hall, supports responsible administration and helps ensure that the Hall operates in accordance with University regulations.</p><p>The Council reviews matters concerning development, finance, residential welfare, discipline and the preservation of the Hall’s identity. Its members bring together institutional experience and diverse perspectives to guide decisions in the long-term interest of the Hall community.</p>",
-            "subheading": 0
+            "message": "<p>Providing governance, oversight and strategic direction for Akuafo Hall.</p><p>The Hall Council is responsible for the broad governance and strategic direction of Akuafo Hall. It considers policies affecting the Hall, supports responsible administration and helps ensure that the Hall operates in accordance with University regulations.</p><p>The Council reviews matters concerning development, finance, residential welfare, discipline and the preservation of the Hall’s identity. Its members bring together institutional experience and diverse perspectives to guide decisions in the long-term interest of the Hall community.</p>"
           },
-          "key": "/management/hall-council/rich_text/1",
-          "uuid": "0140acd8-98ce-4aea-9754-415e44c24209",
+          "key": "/management/hall-council/message_spotlight/1",
+          "uuid": "2da703b2-a7df-4af9-979b-258a5c1d3811",
           "region": "content",
           "placement": "hall_management_hall_council_02"
         },

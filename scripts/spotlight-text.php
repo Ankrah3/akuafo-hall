@@ -15,7 +15,7 @@ foreach (['field_person_name' => 'Person', 'field_leadership_role' => 'Leadershi
   if (!FieldConfig::loadByName('block_content', $bundle, $name)) {
     FieldConfig::create([
       'entity_type' => 'block_content', 'bundle' => $bundle,
-      'field_name' => $name, 'label' => $label, 'required' => !$image,
+      'field_name' => $name, 'label' => $label, 'required' => FALSE,
       'settings' => $image ? ['handler' => 'default:media', 'handler_settings' => ['target_bundles' => ['image' => 'image']]] : [],
     ])->save();
   }
@@ -46,7 +46,7 @@ $view->save();
 Drupal::service('entity_field.manager')->clearCachedFieldDefinitions();
 $storage = Drupal::entityTypeManager()->getStorage('block_content');
 foreach ($storage->loadByProperties(['type' => $bundle]) as $block) {
-  if (!$block->field_person_name->isEmpty() || !$block->field_leadership_role->isEmpty()) {
+  if ($block->field_person->isEmpty() || !$block->field_person_name->isEmpty() || !$block->field_leadership_role->isEmpty()) {
     continue;
   }
   $person = $block->field_person->entity;

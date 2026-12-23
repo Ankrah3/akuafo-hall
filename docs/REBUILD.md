@@ -60,3 +60,5 @@ On a populated site with the older Message spotlight references, run `ddev drush
 Fresh imports seed the Basic page after Media import. To upgrade the former block route on a populated site, deploy the code, run `ddev drush cr`, then `ddev drush scr ../scripts/organogram-upgrade.php` before configuration import. The script reuses an existing Organogram by UUID, unpublishes the old section blocks, removes their placements and refreshes the menu. Later imports preserve edits.
 
 To verify Council editing, run `ddev exec 'HALL_COUNCIL=1 vendor/bin/drush scr ../scripts/check-past-masters.php'`. The roster test checks the prefilled Person form and both displays while rolling back its temporary editor, draft and published record.
+
+On an existing site upgrading the Hall Council introduction, run `ddev drush scr ../scripts/council-spotlight.php` before importing the updated placement. It migrates the current formatted text once and unpublishes the former block. Fresh sites use the normal content import.

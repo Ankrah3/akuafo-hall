@@ -33,6 +33,10 @@ The first four published **Facilities** by weight appear on the homepage. Update
 
 For News, Events, Facilities and Announcements, the card displays share **Fields** within each View. An edit for **All displays** changes those cards together. Use **This display** for a deliberate exception. Homepage and combined listing titles and **More link** labels belong to the respective View displays. The JCR executive list uses the People View title.
 
+## Edit the Hall Council introduction
+
+On **Management → Hall Council**, use the pencil beside **Hall Council** and select **Edit**. The three paragraphs are in **Message**. The block uses Message spotlight, just like the Hall Master welcome, but has its own content. Leave **Person**, **Leadership role** and **Portrait** empty for a full-width introduction. Adding a portrait places it beside the message on wider screens. The member list is a separate View.
+
 ## Add a Hall Council member
 
 Search **Content** for the member’s name first. If they already have a Person profile, edit it and add an Appointment. Otherwise open the [Council member form](/node/add/person?hall_council=1&destination=/management/hall-council) or go to **Content → Add content → Person**.
@@ -78,7 +82,7 @@ Check the library for an existing section before creating one. A single placemen
 | Text and links | Full for prose, Section heading for a label and optional link, Call to action for a welcome or recovery message | Hall Rules, Student Support, the five units heading, homepage welcome and 404 |
 | Feature and image | Full for text beside an image, Figure for a diagram with caption | About, Our Story, homepage story |
 | Page hero | Full | Inner page titles and optional banner images. The four Leadership subpages share one placement. |
-| Message spotlight | Full | Hall Master and JCR President. Type Person and Leadership role, then choose the Portrait. |
+| Message spotlight | Full | Hall Master, Hall Council and JCR President. Person, Leadership role and Portrait are optional. |
 
 Use the dedicated Homepage banner and Homepage announcements forms for their ordered items. The contact, enquiry, social and branding blocks have their own fields. Leave types labelled Legacy for historical records.
 

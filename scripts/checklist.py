@@ -63,7 +63,7 @@ for key, node in (data["items"] | data["pages"]).items():
         "/about/facilities":"5 images, all five descriptions and order",
         "/about/past-hall-masters":"Views fields, 20 Events-style cards, portrait or initials, tenure ranges and profile links, no add button",
         "/management":"same welcome as home without CTA",
-        "/management/hall-council":"View heading without a line, 17 Events-style cards, names and roles, portraits or initials",
+        "/management/hall-council":"Message spotlight with three introductory paragraphs, View heading without a line, 17 Events-style cards, names and roles, portraits or initials",
         "/management/management":"7 profile links in source order",
         "/management/offices":"6 alternating unit cards and summaries",
         "/management/organogram":"one Basic page edit form, uncropped chart, hierarchy, all five units and nested lists",

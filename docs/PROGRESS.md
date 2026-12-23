@@ -352,3 +352,7 @@ Reviewed all ten portraits against their full photos. Verified top-aligned 4:3 f
 ## Past Hall Masters portrait check
 
 Extended Council framing and regression coverage to Past Hall Masters. Verified 20 cards and links at 360, 768 and 1280 pixels plus all 17 Council cards. Past Hall Masters currently has 19 initials and one silhouette. Configuration clean. Ready for review.
+
+## Hall Council Message spotlight
+
+Moved the introduction into Message spotlight block 100 and archived the previous block. Confirmed the same public text and 17 cards. Both editor roles reached the correct form with three Message paragraphs and optional name and role fields. Verified the full-width message at 360, 768 and 1280 pixels. All 61 text comparisons, 25 route checks and configuration status passed. Ready for review.

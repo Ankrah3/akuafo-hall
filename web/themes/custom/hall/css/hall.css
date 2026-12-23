@@ -162,3 +162,5 @@ html { scroll-padding-top: var(--drupal-displace-offset-top, 0px); }
   color: var(--hall-green-dark);
 }
 .leadership-body ul { padding-inline-start: 1.5rem; }
+
+.spotlight--text-only { grid-template-columns: minmax(0, 1fr); }

@@ -315,3 +315,7 @@ Keep the shared Events card styling and use a taller 4:3 image area for Hall Cou
 ## Consistent portrait framing
 
 Use the same top-aligned 4:3 frame for Hall Council and Past Hall Masters, including initials and future portrait uploads. Keep Events unchanged.
+
+## Hall Council introduction
+
+Use the same Message spotlight type as the Hall Master welcome with a separate block instance. Allow an introduction without a named speaker. Empty name, role and portrait fields render no extra elements, and the message fills the available width when there is no portrait. Preserve the previous rich text block unpublished.

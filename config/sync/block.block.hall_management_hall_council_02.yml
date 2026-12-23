@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies:
   content:
-    - 'block_content:rich_text:0140acd8-98ce-4aea-9754-415e44c24209'
+    - 'block_content:message_spotlight:2da703b2-a7df-4af9-979b-258a5c1d3811'
   module:
     - block_content
     - system
@@ -14,9 +14,9 @@ theme: hall
 region: content
 weight: -29
 provider: null
-plugin: 'block_content:0140acd8-98ce-4aea-9754-415e44c24209'
+plugin: 'block_content:2da703b2-a7df-4af9-979b-258a5c1d3811'
 settings:
-  id: 'block_content:0140acd8-98ce-4aea-9754-415e44c24209'
+  id: 'block_content:2da703b2-a7df-4af9-979b-258a5c1d3811'
   label: 'Hall Council'
   label_display: '0'
   provider: block_content
