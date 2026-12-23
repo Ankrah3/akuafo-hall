@@ -307,3 +307,7 @@ Keep Person as the content type and use a Hall Council Members appointment for e
 ## Shared Events card layout for people
 
 Hall Council and Past Hall Masters now use the same card wrapper, responsive grid and typography as Events. The people fields template puts the role or tenure above the name. Keep full-width photographs with a higher crop for faces, and initials for missing portraits. Maintain the Past Hall Masters profile links and the contextual edit controls for both directories.
+
+## Council portrait framing
+
+Keep the shared Events card styling and use a taller 4:3 image area for Hall Council only. Anchor the crop at the top to preserve heads. Match the height of initials to photos.

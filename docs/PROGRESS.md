@@ -344,3 +344,7 @@ Converted the Council page and block to Views fields with the heading in the Vie
 ## Council and Past Hall Masters Events cards
 
 Replaced both custom card layouts with the shared Events grid, full-width photos, green role or tenure, and name. Verified matching card widths at 360, 768 and 1280 pixels. All 37 members and 20 profile links remain. Both roles had all 37 pencil controls. All 61 text comparisons passed, configuration clean. Ready for review.
+
+## Hall Council portrait crops
+
+Reviewed all ten portraits against their full photos. Verified top-aligned 4:3 frames on the 17-card Council directory at 360, 768 and 1280 pixels. Added a layout regression check. Cache rebuilt and configuration clean. Ready for review.
