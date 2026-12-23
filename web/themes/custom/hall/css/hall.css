@@ -141,6 +141,7 @@ html { scroll-padding-top: var(--drupal-displace-offset-top, 0px); }
   font-size: clamp(1rem, 1.5vw, 1.125rem);
 }
 
+.leadership-content--overview > .section-heading h2::after,
 .home-newsletters .section-heading h2::after { display: none; }
 
 .home-newsletters .hall-feed-card__read {

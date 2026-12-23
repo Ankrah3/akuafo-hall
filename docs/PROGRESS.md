@@ -316,3 +316,7 @@ Renamed all 279 tables to use `akuafohall_`. Verified the backup before migratio
 ## Database prefix across environments
 
 Moved the prefix assignment outside the DDEV include. Confirmed the prefix with the DDEV flag off in an isolated settings check. Local Drupal read 96 nodes and returned HTTP 200 on the homepage. Cache rebuilt and config export clean. No database migration needed.
+
+## Management welcome heading
+
+Removed the line beside Welcome from the Hall Master on /management. Verified at 360 and 1280 pixels in Chromium. Cache rebuilt and configuration export clean. Ready for review.

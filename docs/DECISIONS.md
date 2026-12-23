@@ -279,3 +279,7 @@ Use `akuafohall_` on the default DDEV connection. Keep this override in tracked 
 ## Shared database prefix
 
 Apply akuafohall_ to the default connection after the DDEV conditional so the same prefixed dump works across environments. Deployment must provide its own connection details before that assignment.
+
+## Management welcome heading
+
+Hide the decorative line on the Overview welcome heading using the same rule as the newsletter heading. Keep other section decorations unchanged.
