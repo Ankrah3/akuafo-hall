@@ -343,3 +343,5 @@ JCR, Events, News and Newsletters use the existing Page hero presentation from A
 ## JCR executive cards
 
 JCR uses Person appointments and the same Views fields, portrait framing and initials as Hall Council. The JCR President welcome remains separate. The Add JCR executive link checks Drupal access to the Person creation route. The shortcut preselects JCR Executives and returns to /jcr after saving. The president label, executive names and roles use Hall green.
+
+JCR editors now add executives through the standard Person form and select the JCR Executives appointment group. The directory keeps its individual edit pencils and omits the add link for all roles. Existing published executives remain in the same View.

@@ -45,7 +45,7 @@ try{
       return style.objectPosition!=='50% 12%' || style.aspectRatio!=='4 / 3';
      }));
      if(path==='/jcr'){
-      if(await roster.locator('.hall-feed-card h3').count()<3 || await roster.locator('.jcr-add-executive').count())errors.push([path,width,'public JCR directory']);
+      if(await roster.locator('.hall-feed-card h3').count()<3 || await roster.locator('a[href*="/node/add/person"]').count())errors.push([path,width,'public JCR directory']);
       if(await page.locator('.jcr-role,.hall-feed-card__date,.hall-feed-card h3').evaluateAll(items=>items.some(el=>getComputedStyle(el).color!=='rgb(7, 91, 58)')))errors.push([path,width,'JCR text color']);
      }
      if(cropped)errors.push([path,width,'directory portrait framing']);

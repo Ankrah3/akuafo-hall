@@ -197,18 +197,6 @@ function hall_preprocess_views_view(&$variables) {
       unset($variables['more']);
     }
   }
-  if ($view->id() === 'hall_people' && hall_layout_mode($view, $view->current_display) === 'jcr') {
-    $url = Drupal\Core\Url::fromRoute('node.add', ['node_type' => 'person'], [
-      'query' => ['jcr_executive' => 1, 'destination' => '/jcr'],
-    ]);
-    $variables['section_link'] = [
-      '#type' => 'link',
-      '#title' => t('Add JCR executive'),
-      '#url' => $url,
-      '#access' => $url->access(NULL, TRUE),
-      '#attributes' => ['class' => ['jcr-add-executive']],
-    ];
-  }
   if ($view->id() === 'hall_news' && $view->current_display === 'page_1') {
     $variables['categories'] = Drupal::entityTypeManager()->getStorage('taxonomy_term')->loadTree('news_category');
     $variables['selected'] = Drupal::request()->query->getInt('category');

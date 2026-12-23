@@ -83,4 +83,4 @@ Check the homepage welcome, FAQ heading, student information pages, privacy, acc
 
 To add the aerial banner on a populated site, run `ddev drush scr ../scripts/directory-banners.php` and rebuild caches. This fills only empty image fields on JCR, Events, News and Newsletters. New installations use the import manifest.
 
-Run `ddev exec 'HALL_JCR=1 vendor/bin/drush scr ../scripts/check-past-masters.php'` to verify the JCR Person shortcut and draft and published results on both displays. The test rolls back its temporary records.
+Run `ddev exec 'HALL_JCR=1 vendor/bin/drush scr ../scripts/check-past-masters.php'` to verify a manually selected JCR Executives appointment and draft and published results on both displays. The test rolls back its temporary records.

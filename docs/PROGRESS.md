@@ -392,3 +392,7 @@ Applied the Leadership aerial image to the existing JCR, Events, News and Newsle
 ## JCR Executives
 
 Converted both JCR displays to Fields and reused the Person directory cards. The president and executive labels are green. Tested the add link, preselected group and card pencils as Content editor and Administrator. Anonymous visitors saw no add link. Draft and publication checks passed with rollback. Verified three cards at 360, 768 and 1280 px and compared 61 snapshots. Configuration is in sync. Ready for review. The three records still need real names and portraits.
+
+## JCR content entry
+
+Removed the directory add link. Verified the standard Person form, manual JCR Executives group selection and existing card pencils as Content editor and Administrator. The draft test kept all three existing cards and publication added a fourth. Rolled back the test record. Configuration is in sync. Ready for review.
