@@ -4,6 +4,10 @@ Sign in as a Content editor and open **Content → Add content**. Use the releva
 
 **Article** and **Basic page** are also available under **Content → Add content** for standalone posts and simple pages. Choose **News** for items that should appear in the Hall news listings. Keep using Block layout for shared landing page sections.
 
+## Edit the Organogram
+
+Open **Content**, filter by **Basic page** and find **Organogram**, or use the pencil beside the page title on the Organogram tab. Choose **Edit**. The diagram and all text are together in **Body**. Use the image button to replace the diagram and keep the text explanation below it. Save once. Keep the alias `/management/organogram` so the shared Leadership banner and tabs stay visible.
+
 ## Publishing and directories
 
 | Choose | Fill in | Where it appears |
@@ -63,7 +67,7 @@ Check the library for an existing section before creating one. A single placemen
 | Block type | Choose a view mode under Configure block | Examples |
 |---|---|---|
 | Text and links | Full for prose, Section heading for a label and optional link, Call to action for a welcome or recovery message | Hall Rules, Student Support, the five units heading, homepage welcome and 404 |
-| Feature and image | Full for text beside an image, Figure for a diagram with caption | About, Our Story, homepage story, Organogram |
+| Feature and image | Full for text beside an image, Figure for a diagram with caption | About, Our Story, homepage story |
 | Page hero | Full | Inner page titles and optional banner images. The four Leadership subpages share one placement. |
 | Message spotlight | Full | Hall Master and JCR President. Type Person and Leadership role, then choose the Portrait. |
 

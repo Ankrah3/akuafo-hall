@@ -2311,11 +2311,13 @@
       "view": "hall_offices.page_1"
     },
     "/management/organogram": {
-      "type": "block_route",
+      "type": "page",
       "title": "Organogram",
       "path": "/management/organogram",
       "fields": {
-        "needs_review": 0
+        "needs_review": 0,
+        "image": "media:9013eb6b59d325f65cf0551a4623c5f75c812d47e63c226dcc99fb819eb9e169",
+        "body": "<p>The leadership and reporting structure of Akuafo Hall.</p>\n<p>{{ diagram }}</p>\n<p>Akuafo Hall is organised as a hierarchy. Authority starts with the Governing Body and passes down through the Hall Council to the Master's Office. From there it divides into five units that run the Hall's day-to-day life. Each unit has its own head, supporting staff or members, and a clear reporting line. This keeps responsibilities well defined, so the academic, spiritual, financial, intellectual and student-leadership sides of the Hall can each be managed by the people responsible for them.</p>\n<h2>Top-Level Authority</h2>\n<p>The Governing Body is at the top of the structure. It is the highest authority in the Hall and sets the overall direction, policies and standards that everything below it must follow.</p><p>The Hall Council comes directly under the Governing Body. It acts as the link between the Governing Body and the people who manage the Hall, turning policy into decisions that can be carried out.</p><p>The Master's Office (the Master) sits below the Hall Council and is the centre of the Hall's administration. The Master is the head of the Hall and oversees all five units directly. Every unit in the chart reports through this office.</p>\n<h2>The Five Units Under the Master</h2>\n<h3>1. Senior Common Room (SCR)</h3>\n<p>The Senior Common Room is the body for the Hall's senior members. It is led by the SCR President, who oversees two groups: the Fellows and the SCR Staff. Fellows are the senior members associated with the Hall. The SCR Staff support the running of the Senior Common Room.</p>\n<h3>2. Chapel Facilities</h3>\n<p>This unit looks after the Hall's spiritual and worship life. It is headed by the Chapel Warden, who is responsible for the chapel and its activities. The Chapel Steward works under the Warden and handles the daily upkeep and practical running of the chapel.</p>\n<h3>3. Bursar's Office</h3>\n<p>The Bursar's Office manages the Hall's finances and administration. It is led by the Bursar, who oversees two offices:</p><ul><li>The Accounts Office handles financial records and transactions.</li><li>The Admin. Assistants Office supports general administration. It also manages two groups of workers: the Artisans, who provide skilled maintenance and repair work, and the Cleaners, who keep the Hall clean and orderly.</li></ul><p>This makes the Bursar's Office the unit with the most layers of support staff, and it is responsible for the Hall's physical upkeep as well as its money.</p>\n<h3>4. Tutorial Office</h3>\n<p>The Tutorial Office covers the residential and student-welfare side of the Hall, and it has the largest and most detailed branch in the chart. It is headed by the Senior Tutor and Deputy Senior Tutor, who supervise three areas:</p><ul><li>The Tutorial Office, which handles residential affairs and support for students.</li><li>The Hall Assistants, who help with the Hall's daily operations.</li><li>The JCR (Junior Common Room), which is the organised body of the Hall's students.</li></ul><p>The JCR has its own internal structure. It is led by the Senate, headed by the JCR President, which oversees two bodies:</p><ul><li>The Traditional Council, which looks after the Hall's customs, traditions and heritage.</li><li>The JCR Executives, who manage student affairs and activities. They represent and serve the Junior Members, the students of the Hall, at the base of this branch.</li></ul>\n<h3>5. Library</h3>\n<p>The Library supports the academic work of the Hall's members. The Librarian heads it and manages its collections and services. The Library Assistants work under the Librarian and help users and keep the library running smoothly.</p><p>&nbsp;</p>"
       },
       "blocks": [
         {
@@ -2329,126 +2331,9 @@
           "uuid": "5231cf3b-b9de-47ed-b0c8-89bec4d81628",
           "region": "banner",
           "placement": "hall_management_management_01"
-        },
-        {
-          "type": "rich_text",
-          "fields": {
-            "heading": "Organogram",
-            "copy": "<p>The leadership and reporting structure of Akuafo Hall.</p>",
-            "subheading": 0
-          },
-          "key": "/management/organogram/rich_text/1",
-          "uuid": "62c70ffd-6e89-4b60-8cc9-f47f622d6dab",
-          "region": "content",
-          "placement": "hall_management_organogram_02"
-        },
-        {
-          "type": "feature_split",
-          "fields": {
-            "image": "media:9013eb6b59d325f65cf0551a4623c5f75c812d47e63c226dcc99fb819eb9e169"
-          },
-          "key": "/management/organogram/figure/1",
-          "uuid": "405fa3d8-69d0-47e2-aa40-f99f41c1ec84",
-          "region": "content",
-          "placement": "hall_management_organogram_03",
-          "view_mode": "figure"
-        },
-        {
-          "type": "rich_text",
-          "fields": {
-            "heading": "",
-            "copy": "<p>Akuafo Hall is organised as a hierarchy. Authority starts with the Governing Body and passes down through the Hall Council to the Master's Office. From there it divides into five units that run the Hall's day-to-day life. Each unit has its own head, supporting staff or members, and a clear reporting line. This keeps responsibilities well defined, so the academic, spiritual, financial, intellectual and student-leadership sides of the Hall can each be managed by the people responsible for them.</p>",
-            "subheading": 0
-          },
-          "key": "/management/organogram/rich_text/2",
-          "uuid": "b1637afd-173f-4ec0-b52a-39a86a71fa63",
-          "region": "content",
-          "placement": "hall_management_organogram_04"
-        },
-        {
-          "type": "rich_text",
-          "fields": {
-            "heading": "Top-Level Authority",
-            "copy": "<p>The Governing Body is at the top of the structure. It is the highest authority in the Hall and sets the overall direction, policies and standards that everything below it must follow.</p><p>The Hall Council comes directly under the Governing Body. It acts as the link between the Governing Body and the people who manage the Hall, turning policy into decisions that can be carried out.</p><p>The Master's Office (the Master) sits below the Hall Council and is the centre of the Hall's administration. The Master is the head of the Hall and oversees all five units directly. Every unit in the chart reports through this office.</p>",
-            "subheading": 0
-          },
-          "key": "/management/organogram/rich_text/3",
-          "uuid": "e860cb92-cc48-45b0-b68b-d837c0845aac",
-          "region": "content",
-          "placement": "hall_management_organogram_05"
-        },
-        {
-          "type": "rich_text",
-          "fields": {
-            "heading": "The Five Units Under the Master"
-          },
-          "key": "/management/organogram/section_heading/1",
-          "uuid": "e61f1e4a-1a26-49f5-b662-24d8b6e3422a",
-          "region": "content",
-          "placement": "hall_management_organogram_06",
-          "view_mode": "section_heading"
-        },
-        {
-          "type": "rich_text",
-          "fields": {
-            "heading": "1. Senior Common Room (SCR)",
-            "copy": "<p>The Senior Common Room is the body for the Hall's senior members. It is led by the SCR President, who oversees two groups: the Fellows and the SCR Staff. Fellows are the senior members associated with the Hall. The SCR Staff support the running of the Senior Common Room.</p>",
-            "subheading": 1
-          },
-          "key": "/management/organogram/rich_text/4",
-          "uuid": "922e840c-b7c0-4e6b-b236-03234cc64715",
-          "region": "content",
-          "placement": "hall_management_organogram_07"
-        },
-        {
-          "type": "rich_text",
-          "fields": {
-            "heading": "2. Chapel Facilities",
-            "copy": "<p>This unit looks after the Hall's spiritual and worship life. It is headed by the Chapel Warden, who is responsible for the chapel and its activities. The Chapel Steward works under the Warden and handles the daily upkeep and practical running of the chapel.</p>",
-            "subheading": 1
-          },
-          "key": "/management/organogram/rich_text/5",
-          "uuid": "19b157a5-c588-44e3-9bf1-4dea8897950e",
-          "region": "content",
-          "placement": "hall_management_organogram_08"
-        },
-        {
-          "type": "rich_text",
-          "fields": {
-            "heading": "3. Bursar's Office",
-            "copy": "<p>The Bursar's Office manages the Hall's finances and administration. It is led by the Bursar, who oversees two offices:</p><ul><li>The Accounts Office handles financial records and transactions.</li><li>The Admin. Assistants Office supports general administration. It also manages two groups of workers: the Artisans, who provide skilled maintenance and repair work, and the Cleaners, who keep the Hall clean and orderly.</li></ul><p>This makes the Bursar's Office the unit with the most layers of support staff, and it is responsible for the Hall's physical upkeep as well as its money.</p>",
-            "subheading": 1
-          },
-          "key": "/management/organogram/rich_text/6",
-          "uuid": "1649434f-8bca-485e-b676-b65a9c8835e0",
-          "region": "content",
-          "placement": "hall_management_organogram_09"
-        },
-        {
-          "type": "rich_text",
-          "fields": {
-            "heading": "4. Tutorial Office",
-            "copy": "<p>The Tutorial Office covers the residential and student-welfare side of the Hall, and it has the largest and most detailed branch in the chart. It is headed by the Senior Tutor and Deputy Senior Tutor, who supervise three areas:</p><ul><li>The Tutorial Office, which handles residential affairs and support for students.</li><li>The Hall Assistants, who help with the Hall's daily operations.</li><li>The JCR (Junior Common Room), which is the organised body of the Hall's students.</li></ul><p>The JCR has its own internal structure. It is led by the Senate, headed by the JCR President, which oversees two bodies:</p><ul><li>The Traditional Council, which looks after the Hall's customs, traditions and heritage.</li><li>The JCR Executives, who manage student affairs and activities. They represent and serve the Junior Members, the students of the Hall, at the base of this branch.</li></ul>",
-            "subheading": 1
-          },
-          "key": "/management/organogram/rich_text/7",
-          "uuid": "346e899f-2a40-4207-af00-29e94c1c76b1",
-          "region": "content",
-          "placement": "hall_management_organogram_10"
-        },
-        {
-          "type": "rich_text",
-          "fields": {
-            "heading": "5. Library",
-            "copy": "<p>The Library supports the academic work of the Hall's members. The Librarian heads it and manages its collections and services. The Library Assistants work under the Librarian and help users and keep the library running smoothly.</p><p>&nbsp;</p>",
-            "subheading": 1
-          },
-          "key": "/management/organogram/rich_text/8",
-          "uuid": "e2a7f00a-3cb9-4600-af45-6b7fe81e1d7e",
-          "region": "content",
-          "placement": "hall_management_organogram_11"
         }
-      ]
+      ],
+      "uuid": "9cf5e258-b45f-490c-9ee7-b8937ced8236"
     },
     "/jcr": {
       "type": "block_route",

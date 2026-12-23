@@ -30,14 +30,6 @@ hall_layout.management:
   requirements:
     _permission: 'access content'
 
-hall_layout.management_organogram:
-  path: '/management/organogram'
-  defaults:
-    _controller: '\Drupal\hall_layout\PageController::content'
-    _title: "Organogram"
-  requirements:
-    _permission: 'access content'
-
 hall_layout.jcr:
   path: '/jcr'
   defaults:

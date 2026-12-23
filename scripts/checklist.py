@@ -32,7 +32,9 @@ for key, node in (data["items"] | data["pages"]).items():
         kind = 'block route + homepage_slide'
     # Keep original heading text for comparison even when the View now owns it.
     compare = [x["fields"]["heading"] for x in node.get("blocks", []) if x["fields"].get("heading")]
-    if path == "/about/past-hall-masters":
+    if kind == "page":
+        placements.append("content → hall_main (Basic page Body)")
+    elif path == "/about/past-hall-masters":
         kind = "views_page + person"
         paragraphs = ["appointment"]
     elif kind == "person":
@@ -64,7 +66,7 @@ for key, node in (data["items"] | data["pages"]).items():
         "/management/hall-council":"17 static cards, including variant titles",
         "/management/management":"7 profile links in source order",
         "/management/offices":"6 alternating unit cards and summaries",
-        "/management/organogram":"uncropped chart, hierarchy, all five units and nested lists",
+        "/management/organogram":"one Basic page edit form, uncropped chart, hierarchy, all five units and nested lists",
         "/jcr":"president and three separate executive cards",
         "/contact":"shared address, phone, email and mail client draft",
         "/faqs":"two visible answers in order",

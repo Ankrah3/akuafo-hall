@@ -152,3 +152,15 @@ html { scroll-padding-top: var(--drupal-displace-offset-top, 0px); }
   font-size: 1.25rem;
   text-align: center;
 }
+
+.leadership-body img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 2rem auto;
+}
+.leadership-body :is(h2, h3) {
+  margin: 2rem 0 1rem;
+  color: var(--hall-green-dark);
+}
+.leadership-body ul { padding-inline-start: 1.5rem; }

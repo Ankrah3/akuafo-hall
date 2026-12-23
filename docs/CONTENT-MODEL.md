@@ -8,6 +8,8 @@ The mirror supplies the initial content and reading order. The approved review c
 
 Keep Drupal Standard’s Article (`article`, body, image, tags and comments) and Basic page (`page`, body) available for standalone content. Both retain the original form and display settings. The Hall importer and homepage Views continue to use dedicated Hall content types.
 
+The Organogram at `/management/organogram` is a Basic page. Its Title and Basic HTML Body contain the page heading, introduction, inline diagram, hierarchy explanation, authority section, unit headings and nested lists. It uses the shared Leadership banner and navigation. The diagram reuses the existing Media file with its file UUID. Reimports match the node by UUID and preserve edits.
+
 ## Leadership and institutional history
 
 **A person owns their identity. An appointment describes how that person appears in one roster. An office owns its responsibilities.** Editors can change the staff of an office without rewriting its remit, or update a biography without editing each roster.
@@ -16,7 +18,7 @@ Keep Drupal Standard’s Article (`article`, body, image, tags and comments) and
 - Use a separate `office` type for the six units. Each has a URL, card image, summary, banner, responsibilities and contextual roster. The eight officer records become assignments. Explicit source links map officer 89 → profile 63, 71 → 64, 90 → 82 and 88 → 83. Create card-only identities for 92–94 and 96. Keep the four linked cards pointing at management profiles.
 - The 20 past Hall Masters share the portrait, name and profile layout. Put tenure on the appointment so a returning Master could have multiple terms. Store start and end as integer years with the original printed range. Keep 1968–1968 and 1980–1980 as supplied. No invented months, biographies or pictures. Link each historic path to its corresponding profile and term.
 - Council has 17 static cards and separate source IDs. Keep group-specific labels and images even for a confirmed match. Reconcile explicit links first. For unlinked Council records, compare full name, role and portrait and retain unresolved identities separately pending review. Examples include Dr. versus Mr. Moses Bediako, Mrs. versus Ms. Jennifer Awusi Bawuah and the two titles for Kwaku Boamah. Keep JCR role placeholders separate from named Council representatives until terms are verified.
-- The organogram describes five reporting branches. Its branches do not correspond one-to-one to the six office pages. Preserve its diagram, accessible explanation, authority section and five separately editable descriptions. Do not infer reporting relationships from directory membership.
+- The organogram describes five reporting branches. Its branches do not correspond one-to-one to the six office pages. Preserve its diagram, accessible explanation, authority section and five descriptions in the same Basic page Body field. Do not infer reporting relationships from directory membership.
 
 ## Content types
 
@@ -52,7 +54,7 @@ All page blocks have an editor-facing description, an importer key and a review 
 | `homepage_announcements` | Announcements[] → announcement, interval in milliseconds | Ordered inline editing of shared notices. Only published notices within their display dates appear. |
 | `homepage_banner` | Banner slides[] → homepage_slide, interval in milliseconds | The hero region renders selected slides in block order using their card view mode. |
 | `page_hero` | Heading override?, intro?, banner image?, link? | Default to page title. Text-only variant for archives and resources. |
-| Feature and image (`feature_split`) | Heading, Text, image, image side, badge, caption, link | Full for About, Our Story and the homepage story. Profile includes the Motto heading, Latin phrase and explanation in the same Text field. Figure for the organogram. |
+| Feature and image (`feature_split`) | Heading, Text, image, image side, badge, caption, link | Full for About, Our Story and the homepage story. Profile includes the Motto heading, Latin phrase and explanation in the same Text field. Figure remains available for standalone diagrams. |
 | Text and links (`rich_text`) | Heading, subheading toggle, intro, formatted Text, link | Full for prose, Section heading for standalone headings and archive links, Call to action for the homepage welcome and 404. |
 | `message_spotlight` | Heading, Person (plain text), Leadership role (plain text), Portrait (Image Media), formatted Message, link? | The block owns the name, role, portrait and message. The former references are hidden and optional for revision compatibility. Home and Leadership share the same message with an optional homepage link. JCR uses its president. |
 

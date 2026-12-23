@@ -114,6 +114,7 @@ foreach ($data['items'] as $key => $record) {
     $paths[$record['path']] = '/node/' . $node->id();
   }
 }
+require __DIR__ . '/organogram.php';
 importHallBlocks($pages, $refs);
 foreach ($data['aliases'] as $alias => $primary) {
   $paths[$alias] = $primary;

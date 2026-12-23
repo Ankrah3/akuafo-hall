@@ -54,3 +54,7 @@ For the shared layout regression check, copy `scripts/check-layout.mjs` into `.q
 ## Upgrading welcome blocks
 
 On a populated site with the older Message spotlight references, run `ddev drush scr ../scripts/spotlight-text.php` after importing configuration. It copies each current name, appointment role and portrait once. Fresh installations use the import data directly. Reimporting preserves existing welcome blocks.
+
+## Organogram upgrade
+
+Fresh imports seed the Basic page after Media import. To upgrade the former block route on a populated site, deploy the code, run `ddev drush cr`, then `ddev drush scr ../scripts/organogram-upgrade.php` before configuration import. The script reuses an existing Organogram by UUID, unpublishes the old section blocks, removes their placements and refreshes the menu. Later imports preserve edits.

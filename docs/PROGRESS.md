@@ -328,3 +328,7 @@ Verified green hover text and underlines on all five links and green active text
 ## Message spotlight text inputs
 
 Migrated both welcome blocks to manual Person and Leadership role fields with separate Media portraits. Verified typing without lookups as administrator and content editor on both forms. Checked home, Management and JCR output. The migration preserved the Hall Master link in revision 127. A later editor revision 129 cleared it and was left intact. Cache rebuilt and config export clean. Ready for review.
+
+## Organogram Basic page
+
+Moved the ten content sections into the Body of Basic page 200 at /management/organogram. Preserved the shared banner and navigation and archived the original blocks. Repeat import reused page 200. Both editor roles reached the page edit form with one image, five unit headings and seven list items. Verified the diagram and active tab at 360, 768 and 1280 pixels. All 61 text comparisons, 25 route checks and config status passed. Ready for review.

@@ -8,4 +8,9 @@
   {% if c.file %}<p class="newsletter-download"><a class="button" href="{{ c.file }}" download>{{ 'Download newsletter'|t }}</a></p>{% endif %}
   {% if gallery %}<div class="news-detail__gallery">{{ gallery }}</div>{% endif %}
 </article>
+{% elseif node.bundle == 'page' and layout == 'leadership' %}
+  <article{{ attributes.addClass('container', 'leadership-content', 'about-prose') }}>
+    {{ title_prefix }}<h2>{{ label }}</h2>{{ title_suffix }}
+    <div class="leadership-body">{{ content }}</div>
+  </article>
 {% else %}<article{{ attributes.addClass('container') }}>{{ title_prefix }}{{ title_suffix }}<h1>{{ label }}</h1>{{ content }}</article>{% endif %}

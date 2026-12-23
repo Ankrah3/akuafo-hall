@@ -9,6 +9,13 @@ if (Drupal::moduleHandler()->moduleExists('layout_builder')) {
   throw new RuntimeException('Unexpected Layout Builder installation');
 }
 foreach ($data['pages'] as $path => $page) {
+  if ($page['type'] === 'page') {
+    $node = Drupal::service('entity.repository')->loadEntityByUuid('node', $page['uuid']);
+    if (!$node || $node->bundle() !== 'page' || !$node->isPublished() || $node->body->isEmpty()
+      || Drupal::service('path_alias.manager')->getPathByAlias($path) !== '/node/' . $node->id()) {
+      throw new RuntimeException("Check Basic page at $path");
+    }
+  }
   if (isset($page['view'])) {
     [$view, $display] = explode('.', $page['view']);
     if (View::load($view)->get('display')[$display]['display_options']['path'] !== ltrim($path, '/')) {

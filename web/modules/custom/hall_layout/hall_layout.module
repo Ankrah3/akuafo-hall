@@ -50,7 +50,7 @@ function hall_layout_node_view_alter(&$build, $node, $display) {
     unset($build['#contextual_links']['node']);
     return;
   }
-  if ($node->hasField('field_source_key') && !$node->isNew() && empty($node->in_preview)) {
+  if (($node->hasField('field_source_key') || $node->bundle() === 'page') && !$node->isNew() && empty($node->in_preview)) {
     $build['#contextual_links']['node'] = ['route_parameters' => ['node' => $node->id()]];
   }
 }
@@ -165,4 +165,12 @@ function hall_layout_node_prepare_form($node, $operation, $form_state) {
       'field_profile_link' => 1,
     ])]);
   }
+}
+
+/** Allow editors to update this shared page without granting access to every Basic page. */
+function hall_layout_node_access($node, $operation, $account) {
+  if ($operation === 'update' && $node->uuid() === '9cf5e258-b45f-490c-9ee7-b8937ced8236') {
+    return Drupal\Core\Access\AccessResult::allowedIfHasPermission($account, 'edit hall organogram')->addCacheableDependency($node);
+  }
+  return Drupal\Core\Access\AccessResult::neutral();
 }

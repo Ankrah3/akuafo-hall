@@ -291,3 +291,7 @@ Match the Management tab text to the green underline on hover and on the active 
 ## Manual spotlight names and roles
 
 Person and Leadership role are required single-line text fields on Message spotlight. Keep the portrait as an independent Image Media selection so no directory search is required. Copy the current public name, role and portrait into each block once. Preserve prior revisions by hiding the former optional references. The Hall Master block continues to be shared. JCR uses a separate instance. Directory appointments are unchanged.
+
+## Organogram as a Basic page
+
+The owner requested one Basic page for the entire Organogram. Its ten former content placements are retired. Preserve the original block records unpublished on the existing site. Reuse the chart file in the Basic HTML editor so page text, diagram and lists can be edited together. Retain the shared section banner and navigation. A UUID-scoped edit permission maintains Content editor access without granting edit rights to all Basic pages.
