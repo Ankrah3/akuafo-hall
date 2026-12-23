@@ -2270,7 +2270,8 @@
           "uuid": "065363b9-ad51-5e67-b662-a731add5d381",
           "region": "content",
           "placement": "hall_management_hall_council_03",
-          "view_mode": "section_heading"
+          "view_mode": "section_heading",
+          "disabled": true
         }
       ],
       "view": "hall_people.page_2"

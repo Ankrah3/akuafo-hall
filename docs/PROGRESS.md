@@ -336,3 +336,7 @@ Moved the ten content sections into the Body of Basic page 200 at /management/or
 ## Council review 1
 
 Removed the shared heading line and redundant per-section rules. Council page loaded with 17 existing members, cache rebuilt and configuration clean. Next, Council Views fields and cards.
+
+## Council review 2
+
+Converted the Council page and block to Views fields with the heading in the View. Verified all 17 original names, roles and order, 10 portraits and 7 initials. Confirmed desktop, tablet and phone layouts. Both roles saw 17 pencils and a preselected group with an editable role. Draft and published roster checks passed for both Council and Past Hall Masters. All 61 text comparisons passed and config is clean. Ready for review.

@@ -9,6 +9,7 @@ dependencies:
     - field.storage.paragraph.field_end_year
     - field.storage.paragraph.field_image
     - field.storage.paragraph.field_profile_link
+    - field.storage.paragraph.field_role
     - field.storage.paragraph.field_start_year
     - field.storage.paragraph.field_tenure
     - image.style.hall_portrait
@@ -190,10 +191,83 @@ display:
       tags: {  }
   council:
     id: council
-    display_title: Council
+    display_title: 'Hall Council Members block'
     display_plugin: block
     position: 3
     display_options:
+      title: 'Hall Council Members'
+      fields:
+        field_photo:
+          id: field_photo
+          table: node__field_photo
+          field: field_photo
+          relationship: none
+          entity_type: node
+          entity_field: field_photo
+          plugin_id: field
+          label: ''
+          hide_empty: true
+          type: media_thumbnail
+          settings:
+            image_link: ''
+            image_style: hall_portrait
+            image_loading:
+              attribute: lazy
+        field_image:
+          id: field_image
+          table: paragraph__field_image
+          field: field_image
+          relationship: field_appointments
+          entity_type: paragraph
+          entity_field: field_image
+          plugin_id: field
+          label: ''
+          hide_empty: true
+          type: media_thumbnail
+          settings:
+            image_link: ''
+            image_style: hall_portrait
+            image_loading:
+              attribute: lazy
+        title:
+          id: title
+          table: node_field_data
+          field: title
+          relationship: none
+          entity_type: node
+          entity_field: title
+          plugin_id: field
+          label: ''
+          hide_empty: true
+          type: string
+          settings:
+            link_to_entity: false
+        field_display_name:
+          id: field_display_name
+          table: paragraph__field_display_name
+          field: field_display_name
+          relationship: field_appointments
+          entity_type: paragraph
+          entity_field: field_display_name
+          plugin_id: field
+          label: ''
+          hide_empty: true
+          type: string
+          settings:
+            link_to_entity: false
+        field_role:
+          id: field_role
+          table: paragraph__field_role
+          field: field_role
+          relationship: field_appointments
+          entity_type: paragraph
+          entity_field: field_role
+          plugin_id: field
+          label: ''
+          hide_empty: true
+          type: string
+          settings:
+            link_to_entity: false
       pager:
         type: none
       access:
@@ -247,13 +321,18 @@ display:
       style:
         type: default
       row:
-        type: 'entity:node'
+        type: fields
         options:
-          view_mode: card
+          default_field_elements: false
+          hide_empty: true
       query:
         type: views_query
       defaults:
+        title: false
         pager: false
+        style: false
+        row: false
+        fields: false
         sorts: false
         arguments: false
         filters: false
@@ -270,11 +349,16 @@ display:
     cache_metadata:
       max-age: -1
       contexts:
+        - 'languages:language_content'
         - 'languages:language_interface'
         - url
         - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.field_photo'
+        - 'config:field.storage.paragraph.field_display_name'
+        - 'config:field.storage.paragraph.field_image'
+        - 'config:field.storage.paragraph.field_role'
   jcr:
     id: jcr
     display_title: Jcr
@@ -549,11 +633,83 @@ display:
       tags: {  }
   page_2:
     id: page_2
-    display_title: 'Page /management/hall-council'
+    display_title: 'Hall Council Members page'
     display_plugin: page
     position: 8
     display_options:
-      title: 'Hall council'
+      title: 'Hall Council Members'
+      fields:
+        field_photo:
+          id: field_photo
+          table: node__field_photo
+          field: field_photo
+          relationship: none
+          entity_type: node
+          entity_field: field_photo
+          plugin_id: field
+          label: ''
+          hide_empty: true
+          type: media_thumbnail
+          settings:
+            image_link: ''
+            image_style: hall_portrait
+            image_loading:
+              attribute: lazy
+        field_image:
+          id: field_image
+          table: paragraph__field_image
+          field: field_image
+          relationship: field_appointments
+          entity_type: paragraph
+          entity_field: field_image
+          plugin_id: field
+          label: ''
+          hide_empty: true
+          type: media_thumbnail
+          settings:
+            image_link: ''
+            image_style: hall_portrait
+            image_loading:
+              attribute: lazy
+        title:
+          id: title
+          table: node_field_data
+          field: title
+          relationship: none
+          entity_type: node
+          entity_field: title
+          plugin_id: field
+          label: ''
+          hide_empty: true
+          type: string
+          settings:
+            link_to_entity: false
+        field_display_name:
+          id: field_display_name
+          table: paragraph__field_display_name
+          field: field_display_name
+          relationship: field_appointments
+          entity_type: paragraph
+          entity_field: field_display_name
+          plugin_id: field
+          label: ''
+          hide_empty: true
+          type: string
+          settings:
+            link_to_entity: false
+        field_role:
+          id: field_role
+          table: paragraph__field_role
+          field: field_role
+          relationship: field_appointments
+          entity_type: paragraph
+          entity_field: field_role
+          plugin_id: field
+          label: ''
+          hide_empty: true
+          type: string
+          settings:
+            link_to_entity: false
       pager:
         type: none
       access:
@@ -607,14 +763,18 @@ display:
       style:
         type: default
       row:
-        type: 'entity:node'
+        type: fields
         options:
-          view_mode: card
+          default_field_elements: false
+          hide_empty: true
       query:
         type: views_query
       defaults:
         title: false
         pager: false
+        style: false
+        row: false
+        fields: false
         sorts: false
         arguments: false
         filters: false
@@ -632,11 +792,16 @@ display:
     cache_metadata:
       max-age: -1
       contexts:
+        - 'languages:language_content'
         - 'languages:language_interface'
         - url
         - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.field_photo'
+        - 'config:field.storage.paragraph.field_display_name'
+        - 'config:field.storage.paragraph.field_image'
+        - 'config:field.storage.paragraph.field_role'
   page_3:
     id: page_3
     display_title: 'Past Hall Masters page'

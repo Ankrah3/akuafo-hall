@@ -299,3 +299,7 @@ The owner requested one Basic page for the entire Organogram. Its ten former con
 ## Section titles
 
 Remove the shared decorative gold line and the old event card side stripe from the Hall theme. Keep navigation underlines and other brand details.
+
+## Hall Council member directory
+
+Keep Person as the content type and use a Hall Council Members appointment for each position. The Hall people page and block both use Views fields. The Council heading now comes from the display title and the previous standalone heading placement is disabled. Reuse the portrait and display name overrides and initials fallback from Past Hall Masters. The Council form shortcut preselects the group, leaving Role for the editor to type. Keep the public directory free of add buttons.

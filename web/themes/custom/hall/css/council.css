@@ -1,0 +1,49 @@
+.council-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: clamp(18px, 2vw, 28px);
+  padding-bottom: clamp(44px, 6vw, 84px);
+}
+.hall-council-card {
+  min-width: 0;
+  padding: 24px 20px 30px;
+  text-align: center;
+  border: 1px solid #dbe6df;
+  border-radius: 16px;
+  background: linear-gradient(115deg, var(--hall-green-dark), var(--hall-green)) top / 100% 106px no-repeat white;
+  box-shadow: 0 6px 18px rgb(6 69 47 / 7%);
+}
+.council-portrait {
+  display: grid;
+  place-items: center;
+  width: min(100%, 164px);
+  aspect-ratio: 1;
+  margin: 0 auto 18px;
+  overflow: hidden;
+  border: 5px solid white;
+  border-radius: 50%;
+  box-shadow: 0 2px 10px rgb(6 69 47 / 12%);
+  background: #e9f3ed;
+  color: var(--hall-green-dark);
+  font: 600 2.75rem/1 Georgia, serif;
+}
+.council-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hall-council-card p {
+  margin: 0 0 6px;
+  color: var(--hall-green);
+  font-size: 1rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.hall-council-card h3 {
+  margin: 0;
+  font-size: clamp(1.15rem, 1.7vw, 1.35rem);
+  line-height: 1.35;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  color: #172d26;
+}

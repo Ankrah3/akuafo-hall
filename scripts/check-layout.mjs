@@ -29,6 +29,11 @@ try{
       if(!image || !text || image.y+image.height>text.y)errors.push([path,width,'image must precede Profile']);
      }
     }
+    if(path==='/management/hall-council'){
+     const roster=page.locator('.view-hall-people');
+     if(await roster.locator('.hall-council-card h3').count()<17 || await roster.locator('.section-heading h2').count()!==1)errors.push([path,width,'council cards or heading']);
+    }
+    if(await page.locator('main .section-heading h2').evaluateAll(titles=>titles.some(el=>getComputedStyle(el,'::after').content!=='none')))errors.push([path,width,'heading decoration']);
     if(path==='/about/past-hall-masters'){
      const cards=page.locator('.masters-grid .master-card');
      if(await cards.count()<20 || await page.locator('a[href*="past_hall_master=1"]').count())errors.push([path,width,'directory cards or add link']);

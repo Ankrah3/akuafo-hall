@@ -33,6 +33,15 @@ The first four published **Facilities** by weight appear on the homepage. Update
 
 For News, Events, Facilities and Announcements, the card displays share **Fields** within each View. An edit for **All displays** changes those cards together. Use **This display** for a deliberate exception. Homepage and combined listing titles and **More link** labels belong to the respective View displays. The JCR executive list uses the People View title.
 
+## Add a Hall Council member
+
+Search **Content** for the member’s name first. If they already have a Person profile, edit it and add an Appointment. Otherwise open the [Council member form](/node/add/person?hall_council=1&destination=/management/hall-council) or go to **Content → Add content → Person**.
+
+1. Use **Title** for the full name and **Photo** for the portrait.
+2. In **Appointments**, select **Hall Council Members** as the Group and type the leadership role in **Role**. Set **Weight** to control order, with lower numbers first. The shortcut preselects the group.
+3. Use the appointment’s **Display name** or **Image** only for Council-specific overrides. Clear the override to use the main name or photo. Cards with no portrait show initials.
+4. Mark the Person **Published** and save. The Council View lists the member automatically. Edit a card using its pencil.
+
 ## Add a past Hall Master
 
 1. Search **Content** for the name. For a new person, use the [prefilled Person form](/node/add/person?past_hall_master=1&destination=/about/past-hall-masters) or go to **Content → Add content → Person** and add an Appointment manually. If the person already exists, edit that Person and add an Appointment to the **Past Hall Masters** group with role **Hall Master**.
