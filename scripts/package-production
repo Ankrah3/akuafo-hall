@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# Build a code-only release from this checkout. Composer restores core and contrib.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+umask 077
+mkdir -p dist
+output=dist/akuafo-hall-code.tar.gz
+for file in composer.json composer.lock config/sync/core.extension.yml web/.htaccess \
+  web/themes/custom/hall/hall.info.yml web/modules/custom/hall_layout/hall_layout.info.yml; do
+  test -f "$file" || { echo "Missing $file" >&2; exit 1; }
+done
+# Include local edits to tracked code and the current export, even before a commit.
+{
+  printf '%s\0' composer.json composer.lock LICENSE.txt web/.htaccess web/robots.txt web/web.config \
+    web/sites/default/files/.htaccess config/sync/.htaccess config/sync/*.yml
+  git ls-files -z -- web/modules/custom web/themes/custom
+} | tar --create --gzip --file="$output.tmp" --no-recursion --owner=0 --group=0 \
+  --numeric-owner --mode='u=rwX,go=rX' --null --files-from=-
+gzip -t "$output.tmp"
+mv "$output.tmp" "$output"
+echo "$output"

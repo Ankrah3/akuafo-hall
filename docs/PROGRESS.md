@@ -396,3 +396,9 @@ Converted both JCR displays to Fields and reused the Person directory cards. The
 ## JCR content entry
 
 Removed the directory add link. Verified the standard Person form, manual JCR Executives group selection and existing card pencils as Content editor and Administrator. The draft test kept all three existing cards and publication added a fourth. Rolled back the test record. Configuration is in sync. Ready for review.
+
+## Production preparation
+
+Removed approximately 900 MB of generated QA work, including temporary Drupal installations and browser output, and pruned empty custom code directories. Preserved the QA database backup and local test sources under the ignored .backups directory. The local site and original uploads remain in place.
+
+Built the code archive with scripts/package-production, tested an isolated Composer installation without development packages and verified all 898 final entries against the working tree. The local crawl passed 144 checks including 59 assets. Drupal configuration is in sync. The archive includes the current Admin Toolbar Tools export. See [production instructions](PRODUCTION.md) for the separate database, uploaded files and production settings required for migration. No server deployment was performed.

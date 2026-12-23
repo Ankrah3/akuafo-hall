@@ -345,3 +345,7 @@ JCR, Events, News and Newsletters use the existing Page hero presentation from A
 JCR uses Person appointments and the same Views fields, portrait framing and initials as Hall Council. The JCR President welcome remains separate. The Add JCR executive link checks Drupal access to the Person creation route. The shortcut preselects JCR Executives and returns to /jcr after saving. The president label, executive names and roles use Hall green.
 
 JCR editors now add executives through the standard Person form and select the JCR Executives appointment group. The directory keeps its individual edit pencils and omits the add link for all roles. Existing published executives remain in the same View.
+
+## Production cleanup
+
+Keep Composer dependencies available to the running local site and keep the reference assets and import scripts for rebuilds. Package only the files needed to recreate the code release with Composer. Transfer the live database and original uploads separately so a code archive never carries a database dump or environment-specific settings. Generated browser captures and disposable test installations can be discarded.
