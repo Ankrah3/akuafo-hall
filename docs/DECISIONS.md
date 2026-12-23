@@ -311,3 +311,7 @@ Hall Council and Past Hall Masters now use the same card wrapper, responsive gri
 ## Council portrait framing
 
 Keep the shared Events card styling and use a taller 4:3 image area for Hall Council only. Anchor the crop at the top to preserve heads. Match the height of initials to photos.
+
+## Consistent portrait framing
+
+Use the same top-aligned 4:3 frame for Hall Council and Past Hall Masters, including initials and future portrait uploads. Keep Events unchanged.

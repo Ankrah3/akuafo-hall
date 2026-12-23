@@ -84,7 +84,6 @@
   .view-hall-facilities .hall-feed { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
-.view-hall-people .hall-feed-card__photo img { object-position: center 12%; }
 .hall-feed-card__initials {
   background: #e9f3ed;
   color: var(--hall-green);
@@ -99,8 +98,8 @@
 .view-hall-people .hall-feed-card h2 { flex: 1; }
 .view-hall-people .hall-feed-card .text-link { color: var(--hall-green); }
 
-/* Give Council portraits more height and keep the top of the photo in frame. */
-.view-hall-people:is(.view-display-id-page_2, .view-display-id-council) .hall-feed-card__photo > :is(img, .hall-feed-card__initials) {
+/* Give directory portraits more height and keep the top of the photo in frame. */
+.view-hall-people .hall-feed-card__photo > :is(img, .hall-feed-card__initials) {
   aspect-ratio: 4 / 3;
   object-position: center top;
 }

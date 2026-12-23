@@ -348,3 +348,7 @@ Replaced both custom card layouts with the shared Events grid, full-width photos
 ## Hall Council portrait crops
 
 Reviewed all ten portraits against their full photos. Verified top-aligned 4:3 frames on the 17-card Council directory at 360, 768 and 1280 pixels. Added a layout regression check. Cache rebuilt and configuration clean. Ready for review.
+
+## Past Hall Masters portrait check
+
+Extended Council framing and regression coverage to Past Hall Masters. Verified 20 cards and links at 360, 768 and 1280 pixels plus all 17 Council cards. Past Hall Masters currently has 19 initials and one silhouette. Configuration clean. Ready for review.
