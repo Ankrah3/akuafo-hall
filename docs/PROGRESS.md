@@ -384,3 +384,7 @@ Converted the page and block to Fields. Verified six existing titles, summaries,
 ## Consolidate Text and links into Message spotlight
 
 Backed up the local database, moved 36 blocks with their revisions, verified the migrated values and removed the empty block type. Compared main text, links and image sources on 12 pages before and after retirement. All matched. Editor checks passed and the missing-only import preserved the block ID signature across 25 routes. Configuration is in sync. Ready for review.
+
+## Page banners
+
+Applied the Leadership aerial image to the existing JCR, Events, News and Newsletters Page hero blocks. Compared width, height, heading and overlay with About and Leadership at 360, 768 and 1280 px. Verified the Newsletter introduction and text-only Announcements heading. A second upgrade run made no changes. Configuration is in sync. Ready for review.

@@ -169,3 +169,11 @@ html { scroll-padding-top: var(--drupal-displace-offset-top, 0px); }
   color: var(--hall-green);
   font-size: 1.125rem;
 }
+
+/* Keep text-only archive headers aligned with the listing below. */
+.archive-page .newsletter-library-intro {
+  width: min(100% - 2rem, 820px);
+  padding-top: 95px;
+  margin-bottom: 0;
+}
+.archive-page:has(.newsletter-library-intro) .listing-section { padding-top: 58px; }

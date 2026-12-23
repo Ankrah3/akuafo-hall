@@ -2061,7 +2061,7 @@
           "fields": {
             "heading": "News",
             "intro": "",
-            "image": null
+            "image": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9"
           },
           "key": "/news/page_hero/1",
           "uuid": "202df103-f4d3-4099-8d8a-f1577ab736dd",
@@ -2084,7 +2084,7 @@
           "fields": {
             "heading": "Events",
             "intro": "",
-            "image": null
+            "image": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9"
           },
           "key": "/events/page_hero/1",
           "uuid": "07417d51-cf3d-45ec-a3f4-6e456dfaf450",
@@ -2107,7 +2107,7 @@
           "fields": {
             "heading": "Akuafo Hall Newsletter",
             "intro": "Find an edition below and download the newsletter document.",
-            "image": null
+            "image": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9"
           },
           "key": "/newsletters/page_hero/1",
           "uuid": "072daa70-2ab4-4b2b-8a9a-e57b6dc1ac38",
@@ -2347,7 +2347,7 @@
           "fields": {
             "heading": "Junior Common Room",
             "intro": "",
-            "image": null
+            "image": "media:40cba6edb6014f771d59b25366a42e16ddee3fb425784b229941656345b153f9"
           },
           "key": "/jcr/page_hero/1",
           "uuid": "1f4b266a-17be-4994-89ab-31dbcf520c08",

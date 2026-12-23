@@ -337,3 +337,5 @@ The Offices directory uses the existing Office content type and its Pathauto pat
 ## One block type for messages and text
 
 Use Message spotlight for all former Text and links blocks. Full, Section heading and Call to action retain the existing layouts. The formatted Text field maps to Message, including text formats and revision history. Preserve original UUIDs, source keys, placement visibility and publication status, including disabled placements and archived introductions. The separate legacy Paragraph type belongs to archived pages and remains unchanged.
+
+JCR, Events, News and Newsletters use the existing Page hero presentation from About and Leadership. Their original image fields were empty, so each references the same aerial Media item as Leadership. The four blocks remain independent to preserve page-specific titles, introductory text and pencil editing. Archive banners sit outside the listing width constraint.

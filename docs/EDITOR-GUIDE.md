@@ -83,6 +83,10 @@ Search Content for the name before creating a Person. Enter the portrait and bio
 - Hover over **Welcome from the Hall Master** on the homepage or Management page and select the pencil → **Edit**. Edit **Message** and save the block. Both pages use the same text. Type the name in **Person** and the title in **Leadership role**. Both are plain text. Select **Portrait** separately from the Media Library. These edits do not change directory profiles.
 - The JCR President has a separate welcome block with its own **Message**. The older Welcome field on the appointment still identifies the JCR president for the roster filter.
 
+## Edit a page banner
+
+On JCR, Upcoming Events, Latest News or Newsletter, open the banner pencil and choose **Edit**. Use **Heading**, **Intro** and **Image** in the Page hero block. Select a different Media item to change the picture on just that page. Editing the shared aerial photo itself affects every page using it.
+
 ## Edit a page in place
 
 1. Open a public page while signed in. Hover over the section or turn on **Edit** in the toolbar. Use the pencil on a block for text and links, or the pencil on a card to edit the underlying record.

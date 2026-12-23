@@ -53,7 +53,7 @@ All page blocks have an editor-facing description, an importer key and a review 
 |---|---|---|
 | `homepage_announcements` | Announcements[] → announcement, interval in milliseconds | Ordered inline editing of shared notices. Only published notices within their display dates appear. |
 | `homepage_banner` | Banner slides[] → homepage_slide, interval in milliseconds | The hero region renders selected slides in block order using their card view mode. |
-| `page_hero` | Heading override?, intro?, banner image?, link? | Default to page title. Text-only variant for archives and resources. |
+| `page_hero` | Heading override?, intro?, banner image?, link? | Default to page title. JCR, Events, News and Newsletters each reuse the Leadership aerial photo in an independently editable banner. Announcements retains a text-only heading. |
 | Feature and image (`feature_split`) | Heading, Text, image, image side, badge, caption, link | Full for About, Our Story and the homepage story. Profile includes the Motto heading, Latin phrase and explanation in the same Text field. Figure remains available for standalone diagrams. |
 | `message_spotlight` | Heading, optional Intro, Person (optional text), Leadership role (optional text), Portrait (optional Image Media), formatted Message, link? | Full displays prose or a named message. Section heading displays a heading and optional link. Call to action displays the homepage welcome and 404 message. The hidden subheading flag preserves archived revisions. The former references are hidden and optional for revision compatibility. Home and Leadership share the same message with an optional homepage link. JCR uses its president. Hall Council, Management and Offices each have their own instance with Heading and Message only. |
 

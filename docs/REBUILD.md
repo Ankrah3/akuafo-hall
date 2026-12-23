@@ -80,3 +80,5 @@ ddev drush scr ../scripts/check-blocks.php
 ```
 
 Check the homepage welcome, FAQ heading, student information pages, privacy, accessibility and 404. After verification run `ddev exec 'HALL_RETIRE_EMPTY=1 vendor/bin/drush scr ../scripts/merge-text-blocks.php'` to remove the empty type. Then import configuration and rebuild caches. Existing source keys are stable identifiers, including those containing `rich_text`. The archived Paragraph type is separate.
+
+To add the aerial banner on a populated site, run `ddev drush scr ../scripts/directory-banners.php` and rebuild caches. This fills only empty image fields on JCR, Events, News and Newsletters. New installations use the import manifest.

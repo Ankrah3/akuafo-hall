@@ -20,9 +20,9 @@
   {% if page.newsletters %}<section class="section section--muted home-newsletters"><div class="container">{{ page.newsletters }}</div></section>{% endif %}
   {% if page.facilities %}<section class="section facilities"><div class="container">{{ page.facilities }}</div></section>{% endif %}
   {{ page.story }}
-  {% if layout == 'archive' %}<section class="container listing-section news-archive-section">{% endif %}
   {{ page.banner }}
   {% if layout == 'leadership' %}{{ page.section_nav }}{% endif %}
+  {% if layout == 'archive' %}<section class="container listing-section news-archive-section">{% endif %}
   {{ page.content }}
   {% if layout == 'archive' %}</section>{% endif %}
   {% if page.sidebar %}<aside>{{ page.sidebar }}</aside>{% endif %}

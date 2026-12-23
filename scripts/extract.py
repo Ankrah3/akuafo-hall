@@ -238,7 +238,8 @@ for path,title,display in [
     ("/newsletters","Akuafo Hall Newsletter","newsletters_all"),
     ("/announcements","Announcements","announcements_all")]:
     intro = "Find an edition below and download the newsletter document." if path=="/newsletters" else ""
-    page(path,title,hero(title,routes.get(path,{}).get("banner"),intro),embed(display))
+    banner = routes["/management"]["banner"] if path in ("/news", "/events", "/newsletters") else routes.get(path,{}).get("banner")
+    page(path,title,hero(title,banner,intro),embed(display))
 
 page("/management","Overview",hero("Overview",routes["/management"]["banner"]),spotlight())
 for end,display,label in [("management","people_management","Akuafo Hall Management"),
@@ -259,7 +260,7 @@ for end,display,label in [("management","people_management","Akuafo Hall Managem
             level,heading,copy = chunks[i:i+3]
             sections.append(prose(heading,copy,level=="3") if copy.strip() else part("section_heading",heading=heading))
     page(path,p["title"],*sections)
-page("/jcr","Junior Common Room",hero("Junior Common Room"),spotlight(True),embed("people_jcr","JCR Executives"))
+page("/jcr","Junior Common Room",hero("Junior Common Room",routes["/management"]["banner"]),spotlight(True),embed("people_jcr","JCR Executives"))
 for path in ["/student-support","/residential-information","/forms-downloads","/hall-rules","/faqs","/privacy","/accessibility"]:
     p = routes[path]["page"]
     heading,body = re.match("<h2>(.*?)</h2>(.*)",p["body"],re.S).groups()
