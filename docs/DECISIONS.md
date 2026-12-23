@@ -271,3 +271,7 @@ Remove the add action from the directory for every role. Keep the prefilled Pers
 ## Management navigation underline
 
 Use Hall green for the shared hover and active underline on the five Leadership tabs. Preserve the existing label colors and animation.
+
+## MariaDB table prefix
+
+Use `akuafohall_` on the default DDEV connection. Keep this override in tracked settings.php immediately after DDEV loads its generated file so regeneration preserves the setting. Rename the existing tables together in one MariaDB RENAME TABLE statement after checking for collisions and validating a backup. Leave the database name and other connections unchanged.
