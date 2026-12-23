@@ -73,7 +73,9 @@ function hall_card($node, $group = NULL, $office = NULL, $full = FALSE) {
       $card['appointment'] = $a;
       $card['title'] = $a->field_display_name->value ?: $node->label();
       $card['role'] = $a->field_role->value;
-      $card['years'] = $a->field_tenure->value;
+      $card['years'] = $a->field_tenure->value ?: implode('–', array_filter([
+        $a->field_start_year->value, $a->field_end_year->value,
+      ]));
       $card['linked'] = $a->field_profile_link->value;
       $photo = $a->field_image->entity ?: $photo;
     }
@@ -184,6 +186,15 @@ function hall_preprocess_views_view(&$variables) {
       unset($variables['more']);
     }
   }
+  if ($view->id() === 'hall_people' && $view->current_display === 'page_3') {
+    $url = Drupal\Core\Url::fromRoute('node.add', ['node_type' => 'person'], [
+      'query' => ['past_hall_master' => 1, 'destination' => '/about/past-hall-masters'],
+    ]);
+    $variables['header']['add_master'] = [
+      '#type' => 'link', '#title' => t('Add past Hall Master'), '#url' => $url,
+      '#attributes' => ['class' => ['button']], '#access' => $url->access(NULL, TRUE),
+    ];
+  }
   if ($view->id() === 'hall_news' && $view->current_display === 'page_1') {
     $variables['categories'] = Drupal::entityTypeManager()->getStorage('taxonomy_term')->loadTree('news_category');
     $variables['selected'] = Drupal::request()->query->getInt('category');
@@ -209,10 +220,11 @@ function hall_preprocess_views_view_unformatted(&$variables) {
   $variables['display'] = substr($view->id(), 5) . '_' . $mode;
   $variables['mode'] = $mode;
   if (hall_uses_feed_cards($view)) {
-    $variables['feed'] = TRUE;
+    $variables['feed'] = $variables['display'] !== 'people_past';
     foreach ($view->result as $i => $row) {
       $variables['rows'][$i]['content'] = [
         '#theme' => 'hall_feed_card',
+        '#card_class' => $variables['feed'] ? 'hall-feed-card' : 'hall-master-row',
         '#contextual_links' => ['node' => ['route_parameters' => ['node' => $row->_entity->id()]]],
         'content' => $variables['rows'][$i]['content'],
       ];
@@ -259,6 +271,14 @@ function hall_theme_suggestions_node_alter(&$suggestions, $variables) {
 function hall_theme_suggestions_views_view_fields_alter(&$suggestions, $variables) {
   $view = $variables['view'];
   if (hall_uses_feed_cards($view)) {
-    $suggestions[] = 'views_view_fields__hall_feed';
+    $suggestions[] = $view->id() === 'hall_people' && hall_layout_mode($view, $view->current_display) === 'past'
+      ? 'views_view_fields__hall_masters' : 'views_view_fields__hall_feed';
+  }
+}
+
+/** Portrait thumbnails sit beside the person's name, even for shared placeholders. */
+function hall_preprocess_image_formatter(&$variables) {
+  if ($variables['image_style'] === 'hall_portrait' && $variables['item']->getParent()->getFieldDefinition()->getName() === 'thumbnail') {
+    $variables['image']['#alt'] = '';
   }
 }

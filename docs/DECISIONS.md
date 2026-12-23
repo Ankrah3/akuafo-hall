@@ -259,3 +259,7 @@ At 720 pixels and below, place the image above the Profile heading and text for 
 ## Text field labels
 
 Use **Text** wherever the formatted field was labeled **Copy**, including Facilities, other content types and paragraphs. Keep the machine name `field_copy` so existing data, imports, Views and templates continue to work.
+
+## Past Hall Masters editing
+
+Keep Person as the content type so a Council member or manager can also have a past Hall Master appointment without duplicating their profile. Use the existing Hall people page and block with Views fields. The editor shortcut starts a new Person and preselects the group, role and profile link. Preserve printed tenure when present and fall back to the numeric years. A shared placeholder image has misleading Media alt text, so portrait thumbnails adjacent to names use empty alt text.

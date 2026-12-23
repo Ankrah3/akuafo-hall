@@ -147,3 +147,22 @@ function hall_layout_inline_entity_form_table_fields_alter(array &$fields, array
 function hall_layout_theme() {
   return ['hall_feed_card' => ['render element' => 'elements']];
 }
+
+/** Preselect an appointment only for the directory's new Person shortcut. */
+function hall_layout_node_prepare_form($node, $operation, $form_state) {
+  if ($node->bundle() !== 'person' || !$node->isNew() || !$node->field_appointments->isEmpty()
+    || !Drupal::request()->query->getBoolean('past_hall_master')) {
+    return;
+  }
+  $groups = Drupal::entityTypeManager()->getStorage('taxonomy_term')->loadByProperties([
+    'vid' => 'person_group', 'name' => 'Past Hall Masters',
+  ]);
+  if ($groups) {
+    $node->field_appointments->appendItem(['entity' => Drupal\paragraphs\Entity\Paragraph::create([
+      'type' => 'appointment',
+      'field_group' => reset($groups)->id(),
+      'field_role' => 'Hall Master',
+      'field_profile_link' => 1,
+    ])]);
+  }
+}

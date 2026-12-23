@@ -296,3 +296,7 @@ Verified image-first stacking at 360, 390 and 720 pixels and left/right position
 ## Site-wide Text labels
 
 Renamed 12 Copy labels. Verified all 14 field_copy instances now use Text, including the rendered Facility form widget. No Copy field labels remain. Export and config status clean. Ready for editorial review.
+
+## Past Hall Masters directory
+
+Converted hall_people.page_3 and hall_people.past to Views fields on the shared Person content type. Added an access-checked shortcut with an expanded, prefilled Appointment. Verified both roles can open the shortcut and see node pencils. The Content editor form test verified both year inputs and checked draft exclusion and publication on both displays before rolling back the test. All 20 existing names, dates and links match, with the current uploaded portrait retained. All 20 images loaded at 360, 768 and 1280 pixels. Configuration exported and clean. Ready for editorial review.

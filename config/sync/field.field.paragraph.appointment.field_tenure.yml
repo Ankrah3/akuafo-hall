@@ -10,7 +10,7 @@ field_name: field_tenure
 entity_type: paragraph
 bundle: appointment
 label: Tenure
-description: ''
+description: 'Optional printed date range. Leave blank to use the start and end years for a past Hall Master.'
 required: false
 translatable: true
 default_value: {  }

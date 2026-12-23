@@ -13,7 +13,7 @@ field_name: field_appointments
 entity_type: node
 bundle: person
 label: Appointments
-description: ''
+description: 'For a past Hall Master, choose Past Hall Masters, enter the role and years served, and enable Profile link for a public biography.'
 required: false
 translatable: true
 default_value: {  }

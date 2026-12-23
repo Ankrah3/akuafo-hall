@@ -1,0 +1,15 @@
+{{ title_prefix }}{{ title_suffix }}
+{% set linked = fields.field_profile_link.content|default('')|striptags|trim == '1' %}
+{% if linked %}
+  <a class="master-card" href="{{ path('entity.node.canonical', {node: row._entity.id}) }}">
+{% else %}
+  <div class="master-card">
+{% endif %}
+  {{ fields.field_image.content ?? fields.field_photo.content }}
+  <div>
+    {% set years = [fields.field_start_year.content, fields.field_end_year.content]|filter(year => year)|join('–') %}
+    <p>{{ fields.field_tenure.content ?? years }}</p>
+    <h2>{{ fields.field_display_name.content ?? fields.title.content }}</h2>
+    {% if linked %}<span>{{ 'View profile'|t }}</span>{% endif %}
+  </div>
+{% if linked %}</a>{% else %}</div>{% endif %}

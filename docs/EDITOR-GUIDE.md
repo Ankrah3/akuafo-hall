@@ -29,6 +29,12 @@ The first four published **Facilities** by weight appear on the homepage. Update
 
 For News, Events, Facilities and Announcements, the card displays share **Fields** within each View. An edit for **All displays** changes those cards together. Use **This display** for a deliberate exception. Homepage and combined listing titles and **More link** labels belong to the respective View displays. The JCR executive list uses the People View title.
 
+## Add a past Hall Master
+
+1. Search **Content** for the name. For a new person, open [Past Hall Masters](/about/past-hall-masters) while signed in and select **Add past Hall Master**. The shortcut opens **Person** with the group, role and profile link selected. If the person already exists, edit that Person and add an Appointment to the **Past Hall Masters** group with role **Hall Master**.
+2. Enter the name in **Title**, select a **Photo**, and enter the biography in **Bio**. Expand the Appointment to fill in **Start year** and **End year**. Leave **Tenure** empty to display those years automatically or supply a printed range. Keep **Profile link** checked to link to the biography.
+3. Select **Published** and save. The card appears in start-year order. Drafts stay hidden. Use the pencil on an existing card to edit it.
+
 ## People and assignments
 
 Search Content for the name before creating a Person. Enter the portrait and biography once. Add an **Appointment** for each group, assigning its role and order. Use display name or photo overrides only when the roster requires them. Enable Profile link for public biographies and historic profiles.
