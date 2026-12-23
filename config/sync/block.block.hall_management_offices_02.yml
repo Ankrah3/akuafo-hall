@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies:
   content:
-    - 'block_content:rich_text:e20ae528-6b67-4427-9271-6e0681c218b2'
+    - 'block_content:message_spotlight:8602da47-8c60-4edd-b438-98b1b16b114f'
   module:
     - block_content
     - system
@@ -14,9 +14,9 @@ theme: hall
 region: content
 weight: -29
 provider: null
-plugin: 'block_content:e20ae528-6b67-4427-9271-6e0681c218b2'
+plugin: 'block_content:8602da47-8c60-4edd-b438-98b1b16b114f'
 settings:
-  id: 'block_content:e20ae528-6b67-4427-9271-6e0681c218b2'
+  id: 'block_content:8602da47-8c60-4edd-b438-98b1b16b114f'
   label: Offices
   label_display: '0'
   provider: block_content

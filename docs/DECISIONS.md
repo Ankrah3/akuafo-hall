@@ -329,3 +329,5 @@ Management and Council share Person appointments and the same Views card templat
 Management uses a 12% vertical image position within the shared 4:3 cards. This raises the portraits while leaving space above heads. Council and Past Hall Masters keep their original top alignment.
 
 Management, Hall Council and Past Hall Masters now share one 4:3 portrait rule with 12% vertical positioning. Future portraits inherit the same framing. Initials remain centered.
+
+Offices reuses the Management Message spotlight type in its existing content placement. A separate instance keeps the introductions independently editable. The office directory remains a View.

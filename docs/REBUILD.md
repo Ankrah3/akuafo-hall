@@ -66,3 +66,5 @@ On an existing site upgrading the Hall Council introduction, run `ddev drush scr
 For the equivalent Management upgrade, run `ddev drush scr ../scripts/management-spotlight.php` before configuration import. The two spotlight upgrades use the same conversion code. Fresh installs use the normal import.
 
 Run `ddev exec 'HALL_MANAGEMENT=1 vendor/bin/drush scr ../scripts/check-past-masters.php'` to check the Management form and both displays with a temporary Person. The test rolls back its changes.
+
+For the Offices introduction upgrade, run `ddev drush scr ../scripts/offices-spotlight.php` before configuration import. This preserves the live message and archives the old block. Fresh installs use the normal import.

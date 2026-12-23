@@ -372,3 +372,7 @@ Raised the Management portraits and checked all seven images at 360, 768 and 128
 ## Directory portrait alignment
 
 Matched Council and Past Hall Masters to Management. Checked all 17 Council and 20 past Master cards at 360, 768 and 1280 px. The past Masters currently use initials and one placeholder image. Configuration is in sync. Ready for review.
+
+## Offices introduction
+
+Migrated the four paragraphs into Message spotlight 102. Two runs reused the same block. Verified the original text and six office links at 360, 768 and 1280 px. All 25 block routes passed and configuration is in sync. Ready for review.

@@ -33,6 +33,10 @@ The first four published **Facilities** by weight appear on the homepage. Update
 
 For News, Events, Facilities and Announcements, the card displays share **Fields** within each View. An edit for **All displays** changes those cards together. Use **This display** for a deliberate exception. Homepage and combined listing titles and **More link** labels belong to the respective View displays. The JCR executive list uses the People View title.
 
+## Edit the Offices introduction
+
+On **Leadership → Offices**, use the pencil beside **Offices** and select **Edit**. The four paragraphs are in **Message**. Leave Person, Leadership role and Portrait empty for a full-width introduction. Editing this block leaves Management and the six office listings unchanged.
+
 ## Edit the Management introduction
 
 On **Leadership → Management**, use the pencil beside **Management** and choose **Edit**. Change the introduction in **Message**. The optional Person, Leadership role and Portrait fields work the same way as on Hall Council. This spotlight is independent of the Council and Hall Master messages.
@@ -92,7 +96,7 @@ Check the library for an existing section before creating one. A single placemen
 | Text and links | Full for prose, Section heading for a label and optional link, Call to action for a welcome or recovery message | Hall Rules, Student Support, the five units heading, homepage welcome and 404 |
 | Feature and image | Full for text beside an image, Figure for a diagram with caption | About, Our Story, homepage story |
 | Page hero | Full | Inner page titles and optional banner images. The four Leadership subpages share one placement. |
-| Message spotlight | Full | Hall Master, Hall Council, Management and JCR President. Person, Leadership role and Portrait are optional. |
+| Message spotlight | Full | Hall Master, Hall Council, Management, Offices and JCR President. Person, Leadership role and Portrait are optional. |
 
 Use the dedicated Homepage banner and Homepage announcements forms for their ordered items. The contact, enquiry, social and branding blocks have their own fields. Leave types labelled Legacy for historical records.
 

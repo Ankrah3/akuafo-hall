@@ -2296,14 +2296,13 @@
           "placement": "hall_management_management_01"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Offices",
-            "copy": "<p>The Offices of Akuafo Hall form the administrative and operational backbone of the Hall, working together to provide effective leadership, student support and essential services to the Hall community. Each office performs a distinct role while contributing to the shared goal of maintaining a well-managed, supportive and vibrant residential environment.</p><p>From the strategic leadership provided by the Hall Master’s Office to the student-centred responsibilities of the Tutorial Office, the financial stewardship of the Bursar’s Office, and the coordination provided by the Administration, the Hall’s offices operate through collaboration and shared responsibility. This integrated structure ensures that matters relating to governance, student welfare, finance, residential life and daily administration are addressed effectively.</p><p>Beyond administrative functions, the offices serve as important points of engagement between students, staff, Hall Management and the wider University community. They provide guidance, respond to the needs of residents, facilitate communication and support the implementation of programmes and initiatives that enhance life within the Hall.</p><p>Together, the offices reflect Akuafo Hall’s commitment to service, accountability, efficiency and community. Through professional administration and a student-focused approach, they contribute to creating an environment in which members of the Hall can live, learn and thrive while supporting the continued growth and development of Akuafo Hall.</p>",
-            "subheading": 0
+            "message": "<p>The Offices of Akuafo Hall form the administrative and operational backbone of the Hall, working together to provide effective leadership, student support and essential services to the Hall community. Each office performs a distinct role while contributing to the shared goal of maintaining a well-managed, supportive and vibrant residential environment.</p><p>From the strategic leadership provided by the Hall Master’s Office to the student-centred responsibilities of the Tutorial Office, the financial stewardship of the Bursar’s Office, and the coordination provided by the Administration, the Hall’s offices operate through collaboration and shared responsibility. This integrated structure ensures that matters relating to governance, student welfare, finance, residential life and daily administration are addressed effectively.</p><p>Beyond administrative functions, the offices serve as important points of engagement between students, staff, Hall Management and the wider University community. They provide guidance, respond to the needs of residents, facilitate communication and support the implementation of programmes and initiatives that enhance life within the Hall.</p><p>Together, the offices reflect Akuafo Hall’s commitment to service, accountability, efficiency and community. Through professional administration and a student-focused approach, they contribute to creating an environment in which members of the Hall can live, learn and thrive while supporting the continued growth and development of Akuafo Hall.</p>"
           },
-          "key": "/management/offices/rich_text/1",
-          "uuid": "e20ae528-6b67-4427-9271-6e0681c218b2",
+          "key": "/management/offices/message_spotlight/1",
+          "uuid": "8602da47-8c60-4edd-b438-98b1b16b114f",
           "region": "content",
           "placement": "hall_management_offices_02"
         }
