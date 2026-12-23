@@ -368,3 +368,7 @@ Verified all seven profile links in order, the published member test, both edito
 ## Management review 3
 
 Raised the Management portraits and checked all seven images at 360, 768 and 1280 px. Verified visible heads and updated the layout test. Configuration is in sync. Ready for review.
+
+## Directory portrait alignment
+
+Matched Council and Past Hall Masters to Management. Checked all 17 Council and 20 past Master cards at 360, 768 and 1280 px. The past Masters currently use initials and one placeholder image. Configuration is in sync. Ready for review.

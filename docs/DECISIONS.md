@@ -327,3 +327,5 @@ Use the same Message spotlight type and migration as Hall Council, with separate
 Management and Council share Person appointments and the same Views card template. Management retains profile links. The View controls the directory heading so the separate heading placement is disabled.
 
 Management uses a 12% vertical image position within the shared 4:3 cards. This raises the portraits while leaving space above heads. Council and Past Hall Masters keep their original top alignment.
+
+Management, Hall Council and Past Hall Masters now share one 4:3 portrait rule with 12% vertical positioning. Future portraits inherit the same framing. Initials remain centered.

@@ -98,13 +98,8 @@
 .view-hall-people .hall-feed-card :is(h2, h3) { flex: 1; }
 .view-hall-people .hall-feed-card .text-link { color: var(--hall-green); }
 
-/* Give directory portraits more height and keep the top of the photo in frame. */
+/* Use the same framing for Management, Council and past Hall Masters. */
 .view-hall-people .hall-feed-card__photo > :is(img, .hall-feed-card__initials) {
   aspect-ratio: 4 / 3;
-  object-position: center top;
-}
-
-/* Raise Management portraits slightly while preserving headroom on close-ups. */
-.view-hall-people:is(.view-display-id-page_1, .view-display-id-management) .hall-feed-card__photo img {
   object-position: center 12%;
 }
