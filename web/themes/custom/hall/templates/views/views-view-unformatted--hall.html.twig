@@ -2,6 +2,8 @@
 {% if feed %}
   {{ attach_library('hall/feed') }}
   <div class="hall-feed">{% for row in rows %}{{ row.content }}{% endfor %}</div>
+{% elseif display == 'offices_all' %}
+  <div class="office-feature-list">{% for row in rows %}{{ row.content }}{% endfor %}</div>
 {% elseif display == 'slides_block_1' %}
   {{ attach_library('hall/carousel') }}
   <section class="hero" data-slider="7000" aria-label="{{ 'Featured images'|t }}">
@@ -12,7 +14,7 @@
 {% set grids = {
   news_latest:'news-layout', newsletters_latest:'home-newsletters__grid', newsletters_all:'newsletter-library-list',
   events_upcoming:'events-layout', announcements_home:'announcement-carousel__slides',
-  facilities_all:'about-facility-grid', facilities_home:'facilities-grid', offices_all:'office-feature-list',
+  facilities_all:'about-facility-grid', facilities_home:'facilities-grid',
   people_management:'people-grid',
   people_staff:'people-grid', people_jcr:'people-grid jcr-executives', faqs_all:'faq-items', downloads_all:'download-items'
 } %}
@@ -20,7 +22,6 @@
   {% set last_category = null %}
   {% for row in rows %}
     {% set c = cards[loop.index0] %}
-    {% if display == 'offices_all' and loop.index is even %}{% set reverse = true %}{% else %}{% set reverse = false %}{% endif %}
     {% if (c.type == 'download' or (c.type == 'faq' and not loop.first)) and c.node.field_category.target_id != last_category %}<h2>{{ c.node.field_category.entity.label }}</h2>{% endif %}
     {% set last_category = c.node.field_category.target_id %}
     {{ row.content }}

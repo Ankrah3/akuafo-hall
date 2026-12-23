@@ -221,10 +221,14 @@ function hall_preprocess_views_view_unformatted(&$variables) {
   $variables['display'] = substr($view->id(), 5) . '_' . $mode;
   $variables['mode'] = $mode;
   if (hall_uses_feed_cards($view)) {
-    $variables['feed'] = TRUE;
+    $offices = $view->id() === 'hall_offices';
+    $variables['feed'] = !$offices;
     foreach ($view->result as $i => $row) {
       $variables['rows'][$i]['content'] = [
         '#theme' => 'hall_feed_card',
+        '#card_classes' => $offices
+          ? ($i % 2 ? ['office-feature', 'office-feature--reverse'] : ['office-feature'])
+          : ['hall-feed-card'],
         '#contextual_links' => ['node' => ['route_parameters' => ['node' => $row->_entity->id()]]],
         'content' => $variables['rows'][$i]['content'],
       ];
@@ -268,8 +272,11 @@ function hall_theme_suggestions_node_alter(&$suggestions, $variables) {
 function hall_theme_suggestions_views_view_fields_alter(&$suggestions, $variables) {
   $view = $variables['view'];
   if (hall_uses_feed_cards($view)) {
-    $suggestions[] = $view->id() === 'hall_people'
-      ? 'views_view_fields__hall_people' : 'views_view_fields__hall_feed';
+    $suggestions[] = match ($view->id()) {
+      'hall_people' => 'views_view_fields__hall_people',
+      'hall_offices' => 'views_view_fields__hall_offices',
+      default => 'views_view_fields__hall_feed',
+    };
   }
 }
 

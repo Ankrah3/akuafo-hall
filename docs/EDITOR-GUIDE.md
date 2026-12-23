@@ -33,6 +33,12 @@ The first four published **Facilities** by weight appear on the homepage. Update
 
 For News, Events, Facilities and Announcements, the card displays share **Fields** within each View. An edit for **All displays** changes those cards together. Use **This display** for a deliberate exception. Homepage and combined listing titles and **More link** labels belong to the respective View displays. The JCR executive list uses the People View title.
 
+## Add an office
+
+Go to **Content → Add content → [Office](/node/add/office)**. Enter the office name, directory photo and summary. Add the responsibilities for the detail page and set the weight to control the listing order. Lower weights appear first. Check **Published** and save. The Offices directory automatically displays the new entry with a **View full details** link.
+
+Use the pencil on an individual office to edit its content. The Hall offices View controls the fields and link label shared by all entries.
+
 ## Edit the Offices introduction
 
 On **Leadership → Offices**, use the pencil beside **Offices** and select **Edit**. The four paragraphs are in **Message**. Leave Person, Leadership role and Portrait empty for a full-width introduction. Editing this block leaves Management and the six office listings unchanged.

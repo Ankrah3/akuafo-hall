@@ -4,7 +4,7 @@ status: true
 dependencies: {  }
 name: Office
 type: office
-description: null
+description: 'Add an office to the Offices directory with a photo, summary and full responsibilities.'
 help: null
 new_revision: true
 preview_mode: 1

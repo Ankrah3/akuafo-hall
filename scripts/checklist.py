@@ -65,7 +65,7 @@ for key, node in (data["items"] | data["pages"]).items():
         "/management":"same welcome as home without CTA",
         "/management/hall-council":"Message spotlight with three introductory paragraphs, View heading without a line, 17 Events-style cards, names and roles, portraits or initials",
         "/management/management":"Message spotlight, View heading, 7 member cards with roles and profile links in source order",
-        "/management/offices":"Offices Message spotlight with four paragraphs, then 6 alternating unit cards and summaries",
+        "/management/offices":"Offices Message spotlight with four paragraphs, then 6 alternating Office cards with photos, titles, summaries and green View full details links",
         "/management/organogram":"one Basic page edit form, uncropped chart, hierarchy, all five units and nested lists",
         "/jcr":"president and three separate executive cards",
         "/contact":"shared address, phone, email and mail client draft",
