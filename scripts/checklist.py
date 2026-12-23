@@ -99,7 +99,7 @@ for title, paths in [("Saved pages",saved), ("Additional router paths and numeri
     for path in sorted(paths):
         target, row = rows[path]
         lines.append("| ☐ | ["+path+"](https://akuafo-hall.vercel.app"+path+") | ["+target+"]("+base+target+") | "+" | ".join(row)+" |")
-lines += ["", "Also open an unknown URL. Confirm HTTP 404, the shared header and footer and the working Return home link from the CTA in content → hall_page_not_found_01 (Text and links / Call to action) on /page-not-found."]
+lines += ["", "Also open an unknown URL. Confirm HTTP 404, the shared header and footer and the working Return home link from the CTA in content → hall_page_not_found_01 (Message spotlight / Call to action) on /page-not-found."]
 Path("docs/REVIEW-CHECKLIST.md").write_text("\n".join(lines)+"\n")
 print(len(rows),"review rows")
 

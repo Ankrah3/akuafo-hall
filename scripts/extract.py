@@ -287,7 +287,7 @@ Path("docs/NEEDS-REVIEW.md").write_text("\n".join(lines)+"\n")
 from uuid import uuid5, NAMESPACE_URL
 uuids = json.loads((out/'block-uuids.json').read_text())
 presentations = {
-    'cta_banner': 'rich_text', 'section_heading': 'rich_text',
+    'cta_banner': 'message_spotlight', 'section_heading': 'message_spotlight',
     'figure': 'feature_split', 'callout': 'feature_split',
 }
 home_regions = ['hero','welcome','news','master','announcements','events','newsletters','facilities','story']
@@ -315,6 +315,10 @@ for path in list(items):
             if spec['type'] in presentations:
                 spec['view_mode'] = spec['type']
                 spec['type'] = presentations[spec['type']]
+            if spec['type'] == 'rich_text':
+                spec['type'] = 'message_spotlight'
+            if spec['type'] == 'message_spotlight' and 'copy' in spec['fields']:
+                spec['fields']['message'] = spec['fields'].pop('copy')
             page_data['blocks'].append(spec)
         if block['type'] == 'listing':
             display = fields['display']
@@ -331,6 +335,12 @@ for path in list(items):
                 page_data['type']='views_page'
                 page_data['view']='hall_'+name+'.'+plugin
             continue
+        # Three leadership introductions received new IDs before consolidation.
+        # Other former prose blocks keep their original source keys.
+        if block['type'] == 'rich_text':
+            spotlight_key = key.replace('/rich_text/', '/message_spotlight/')
+            if spotlight_key in uuids and key not in uuids:
+                key = block['key'] = spotlight_key
         if 'uuid' not in block:
             block['uuid'] = uuids.get(key,str(uuid5(NAMESPACE_URL,'https://akuafo-hall.vercel.app/'+key)))
         place(block)

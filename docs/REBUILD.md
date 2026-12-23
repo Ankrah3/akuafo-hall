@@ -68,3 +68,15 @@ For the equivalent Management upgrade, run `ddev drush scr ../scripts/management
 Run `ddev exec 'HALL_MANAGEMENT=1 vendor/bin/drush scr ../scripts/check-past-masters.php'` to check the Management form and both displays with a temporary Person. The test rolls back its changes.
 
 For the Offices introduction upgrade, run `ddev drush scr ../scripts/offices-spotlight.php` before configuration import. This preserves the live message and archives the old block. Fresh installs use the normal import.
+
+## Consolidating Text and links on a populated site
+
+Fresh installations already have the merged configuration. For an older database, complete the three leadership introduction upgrades above before this step. Back up the database and use the matching theme and manifests. Run the following before importing the new configuration.
+
+```sh
+ddev drush scr ../scripts/merge-text-blocks.php
+ddev drush cr
+ddev drush scr ../scripts/check-blocks.php
+```
+
+Check the homepage welcome, FAQ heading, student information pages, privacy, accessibility and 404. After verification run `ddev exec 'HALL_RETIRE_EMPTY=1 vendor/bin/drush scr ../scripts/merge-text-blocks.php'` to remove the empty type. Then import configuration and rebuild caches. Existing source keys are stable identifiers, including those containing `rich_text`. The archived Paragraph type is separate.

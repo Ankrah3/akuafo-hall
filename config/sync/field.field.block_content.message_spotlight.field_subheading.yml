@@ -1,14 +1,14 @@
-uuid: 64dc3336-c4ee-4d17-afd9-8418257d39af
+uuid: d972b52f-b300-466e-9c9e-156b5e061f95
 langcode: en
 status: true
 dependencies:
   config:
-    - block_content.type.rich_text
+    - block_content.type.message_spotlight
     - field.storage.block_content.field_subheading
-id: block_content.rich_text.field_subheading
+id: block_content.message_spotlight.field_subheading
 field_name: field_subheading
 entity_type: block_content
-bundle: rich_text
+bundle: message_spotlight
 label: Subheading
 description: ''
 required: false

@@ -1698,10 +1698,10 @@
           "placement": "hall_home_01"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Welcome to Akuafo Hall",
-            "copy": "A vibrant home for leadership, learning and lifelong friendships. Together, we build a stronger and brighter Akuafo community.",
+            "message": "A vibrant home for leadership, learning and lifelong friendships. Together, we build a stronger and brighter Akuafo community.",
             "link": {
               "uri": "internal:/about",
               "title": "Discover Our Hall"
@@ -1714,7 +1714,7 @@
           "view_mode": "cta_banner"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Latest News",
             "link": {
@@ -1772,7 +1772,7 @@
           "placement": "hall_home_06"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Events",
             "link": {
@@ -1797,7 +1797,7 @@
           "placement": "hall_home_08"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Latest Newsletters",
             "link": {
@@ -1822,7 +1822,7 @@
           "placement": "hall_home_10"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Explore Our Facilities",
             "link": {
@@ -2213,7 +2213,7 @@
           "placement": "hall_management_management_02"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Akuafo Hall Management",
             "link": null
@@ -2260,7 +2260,7 @@
           "placement": "hall_management_hall_council_02"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Hall Council Members",
             "link": null
@@ -2370,7 +2370,7 @@
           "placement": "hall_jcr_02"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "JCR Executives",
             "link": null
@@ -2414,10 +2414,10 @@
           "placement": "hall_student_support_01"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Support when you need it",
-            "copy": "<p>Residents can contact the Senior Tutor, Hall administration, student leadership and relevant University services for confidential guidance and practical support.</p>",
+            "message": "<p>Residents can contact the Senior Tutor, Hall administration, student leadership and relevant University services for confidential guidance and practical support.</p>",
             "subheading": 0
           },
           "key": "/student-support/rich_text/1",
@@ -2448,10 +2448,10 @@
           "placement": "hall_residential_information_01"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Preparing for residence",
-            "copy": "<p>Use this page for check-in procedures, room information, permitted items, vacation arrangements and other residential guidance.</p>",
+            "message": "<p>Use this page for check-in procedures, room information, permitted items, vacation arrangements and other residential guidance.</p>",
             "subheading": 0
           },
           "key": "/residential-information/rich_text/1",
@@ -2482,10 +2482,10 @@
           "placement": "hall_forms_downloads_01"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Documents",
-            "copy": "<p>Add links to current application forms, handbooks, residential documents and official notices here.</p>",
+            "message": "<p>Add links to current application forms, handbooks, residential documents and official notices here.</p>",
             "subheading": 0
           },
           "key": "/forms-downloads/rich_text/1",
@@ -2517,10 +2517,10 @@
           "placement": "hall_hall_rules_01"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Living responsibly",
-            "copy": "<p>Residents are expected to respect fellow students, Hall property, University regulations and all safety requirements. Update this page with the approved Hall rules and disciplinary procedures.</p>",
+            "message": "<p>Residents are expected to respect fellow students, Hall property, University regulations and all safety requirements. Update this page with the approved Hall rules and disciplinary procedures.</p>",
             "subheading": 0
           },
           "key": "/hall-rules/rich_text/1",
@@ -2551,7 +2551,7 @@
           "placement": "hall_faqs_01"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Common questions",
             "link": null
@@ -2586,10 +2586,10 @@
           "placement": "hall_privacy_01"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Privacy notice",
-            "copy": "<p>This website should collect only information necessary to respond to enquiries and deliver Hall services. Replace this starter text with the approved University privacy notice.</p>",
+            "message": "<p>This website should collect only information necessary to respond to enquiries and deliver Hall services. Replace this starter text with the approved University privacy notice.</p>",
             "subheading": 0
           },
           "key": "/privacy/rich_text/1",
@@ -2620,10 +2620,10 @@
           "placement": "hall_accessibility_01"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Accessibility commitment",
-            "copy": "<p>Akuafo Hall aims to make its digital information usable by everyone. Contact the Hall if you encounter an accessibility barrier or require information in another format.</p>",
+            "message": "<p>Akuafo Hall aims to make its digital information usable by everyone. Contact the Hall if you encounter an accessibility barrier or require information in another format.</p>",
             "subheading": 0
           },
           "key": "/accessibility/rich_text/1",
@@ -2692,7 +2692,7 @@
           "placement": "hall_news_events_01"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Latest News",
             "link": {
@@ -2717,7 +2717,7 @@
           "placement": "hall_news_events_03"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Events",
             "link": {
@@ -2742,7 +2742,7 @@
           "placement": "hall_news_events_05"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Announcements",
             "link": {
@@ -2777,10 +2777,10 @@
       },
       "blocks": [
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Page not found",
-            "copy": "The page may have moved. Use the navigation above or return to the homepage.",
+            "message": "The page may have moved. Use the navigation above or return to the homepage.",
             "link": {
               "uri": "internal:/",
               "title": "Return home"

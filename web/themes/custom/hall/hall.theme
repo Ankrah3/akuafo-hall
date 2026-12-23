@@ -163,6 +163,7 @@ function hall_section_variables(&$variables, $p, $parent) {
     $variables['slide_count'] = count(Drupal\Core\Render\Element::children($slides));
   }
   if ($type === 'message_spotlight') {
+    $variables['message'] = hall_text($p->field_message);
     $variables['image'] = hall_media($p->field_image->entity, 'portrait', $p->field_person_name->value);
   }
   elseif ($p->hasField('field_image')) {

@@ -1,0 +1,64 @@
+uuid: 34d5799f-dd92-4937-b8ee-167791d3e53c
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.message_spotlight
+    - core.entity_view_mode.block_content.cta_banner
+    - field.field.block_content.message_spotlight.field_group
+    - field.field.block_content.message_spotlight.field_heading
+    - field.field.block_content.message_spotlight.field_image
+    - field.field.block_content.message_spotlight.field_intro
+    - field.field.block_content.message_spotlight.field_leadership_role
+    - field.field.block_content.message_spotlight.field_link
+    - field.field.block_content.message_spotlight.field_message
+    - field.field.block_content.message_spotlight.field_needs_review
+    - field.field.block_content.message_spotlight.field_person
+    - field.field.block_content.message_spotlight.field_person_name
+    - field.field.block_content.message_spotlight.field_source_key
+    - field.field.block_content.message_spotlight.field_subheading
+  module:
+    - link
+    - text
+id: block_content.message_spotlight.cta_banner
+targetEntityType: block_content
+bundle: message_spotlight
+mode: cta_banner
+content:
+  field_heading:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_message:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_group: true
+  field_image: true
+  field_intro: true
+  field_leadership_role: true
+  field_needs_review: true
+  field_person: true
+  field_person_name: true
+  field_source_key: true
+  field_subheading: true

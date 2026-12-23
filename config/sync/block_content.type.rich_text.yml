@@ -1,8 +1,0 @@
-uuid: 02184d83-cce9-44a3-93f8-106f92051d25
-langcode: en
-status: true
-dependencies: {  }
-id: rich_text
-label: 'Text and links'
-revision: true
-description: null

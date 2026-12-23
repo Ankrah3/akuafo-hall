@@ -11,7 +11,6 @@ dependencies:
     - block_content.type.homepage_banner
     - block_content.type.message_spotlight
     - block_content.type.page_hero
-    - block_content.type.rich_text
     - block_content.type.social_links
     - filter.format.basic_html
     - media.type.document
@@ -75,7 +74,6 @@ permissions:
   - 'create page content'
   - 'create page_hero block content'
   - 'create person content'
-  - 'create rich_text block content'
   - 'create social_links block content'
   - 'create terms in tags'
   - 'create url aliases'
@@ -104,7 +102,6 @@ permissions:
   - 'edit any office content'
   - 'edit any page_hero block content'
   - 'edit any person content'
-  - 'edit any rich_text block content'
   - 'edit any social_links block content'
   - 'edit hall organogram'
   - 'edit own announcement content'

@@ -10,7 +10,6 @@ dependencies:
     - block_content.type.listing
     - block_content.type.message_spotlight
     - block_content.type.page_hero
-    - block_content.type.rich_text
     - block_content.type.social_links
     - field.storage.node.field_blocks
     - node.type.landing_page
@@ -31,7 +30,6 @@ settings:
       hero_slider: hero_slider
       page_hero: page_hero
       feature_split: feature_split
-      rich_text: rich_text
       message_spotlight: message_spotlight
       listing: listing
       social_links: social_links

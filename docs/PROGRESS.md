@@ -380,3 +380,7 @@ Migrated the four paragraphs into Message spotlight 102. Two runs reused the sam
 ## Offices directory fields
 
 Converted the page and block to Fields. Verified six existing titles, summaries, photos and detail links with green 18px link text at 360, 768 and 1280 px. The Content editor test in `scripts/check-offices.php` verified that a draft stays hidden and publishing adds one row to each display. Test records were rolled back. Export and configuration checks passed. Ready for review.
+
+## Consolidate Text and links into Message spotlight
+
+Backed up the local database, moved 36 blocks with their revisions, verified the migrated values and removed the empty block type. Compared main text, links and image sources on 12 pages before and after retirement. All matched. Editor checks passed and the missing-only import preserved the block ID signature across 25 routes. Configuration is in sync. Ready for review.

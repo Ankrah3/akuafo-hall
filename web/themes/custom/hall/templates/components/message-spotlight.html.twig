@@ -1,3 +1,6 @@
+{% if layout == 'generic' and not image and not record.field_person_name.value and not record.field_leadership_role.value %}
+  {% include '@hall/components/rich-text.html.twig' with {copy: message} %}
+{% else %}
 {% set kind = layout == 'home' ? 'home-hall-master' : (layout == 'jcr' ? 'jcr-president' : 'hall-master-welcome') %}
 <section class="{{ layout == 'home' ? 'section home-hall-master' : (layout == 'jcr' ? 'jcr-president-section' : 'leadership-layout leadership-layout--full container') }}">
   <div class="{{ layout == 'leadership' ? 'leadership-content leadership-content--overview' : 'container' }}">
@@ -9,8 +12,10 @@
       <div class="{{ kind }}__message">
         {% if record.field_person_name.value %}<h3>{{ record.field_person_name.value }}</h3>{% endif %}
         {% if record.field_leadership_role.value %}<p class="{{ layout == 'jcr' ? 'jcr-role' : kind ~ '__role' }}">{{ record.field_leadership_role.value }}</p>{% endif %}
+        {% if record.field_intro.value %}<p>{{ record.field_intro.value }}</p>{% endif %}
         <div class="about-prose">{{ content.field_message }}</div>{% if href and layout != "leadership" %}<a class="button button--outline home-hall-master__link" href="{{ href }}">{{ link_text }}</a>{% endif %}
       </div>
     </article>
   </div>
 </section>
+{% endif %}

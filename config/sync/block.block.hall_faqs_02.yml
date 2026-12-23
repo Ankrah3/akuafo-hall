@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies:
   content:
-    - 'block_content:rich_text:8ec5a378-efe0-51c7-9c6a-70c428d023fb'
+    - 'block_content:message_spotlight:8ec5a378-efe0-51c7-9c6a-70c428d023fb'
   module:
     - block_content
     - system

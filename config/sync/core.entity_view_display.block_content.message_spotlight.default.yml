@@ -7,6 +7,7 @@ dependencies:
     - field.field.block_content.message_spotlight.field_group
     - field.field.block_content.message_spotlight.field_heading
     - field.field.block_content.message_spotlight.field_image
+    - field.field.block_content.message_spotlight.field_intro
     - field.field.block_content.message_spotlight.field_leadership_role
     - field.field.block_content.message_spotlight.field_link
     - field.field.block_content.message_spotlight.field_message
@@ -14,8 +15,11 @@ dependencies:
     - field.field.block_content.message_spotlight.field_person
     - field.field.block_content.message_spotlight.field_person_name
     - field.field.block_content.message_spotlight.field_source_key
+    - field.field.block_content.message_spotlight.field_subheading
+    - image.style.hall_portrait
   module:
     - link
+    - media
     - text
 id: block_content.message_spotlight.default
 targetEntityType: block_content
@@ -74,6 +78,8 @@ content:
     region: content
 hidden:
   field_group: true
+  field_intro: true
   field_needs_review: true
   field_person: true
   field_source_key: true
+  field_subheading: true

@@ -86,7 +86,7 @@ Search Content for the name before creating a Person. Enter the portrait and bio
 ## Edit a page in place
 
 1. Open a public page while signed in. Hover over the section or turn on **Edit** in the toolbar. Use the pencil on a block for text and links, or the pencil on a card to edit the underlying record.
-2. For a standalone heading or return link, edit its **Text and links** block. Change the heading, link text and destination. News and Event detail pages omit the related list and return link. Newsletter issues also omit the return link. On other detail pages, edit the return link below the related list.
+2. For a standalone heading or return link, edit its **Message spotlight** block. Change the heading, link text and destination. News and Event detail pages omit the related list and return link. Newsletter issues also omit the return link. On other detail pages, edit the return link below the related list.
 3. Use **Manage listed content** on a View to find records. Administrators also have **Edit view** for filters, ordering and limits.
 4. Use the homepage banner pencil and choose **Edit**. The **Banner slides** table shows each picture. Choose **Edit** beside a slide, change its photo using Media Library and update the row. Repeat for other pictures, drag rows to reorder them and **Save** the banner. You can create a slide here or select an existing one. Removing a row keeps the slide and its Media for reuse. The **Interval** is in milliseconds (7000 is seven seconds).
 5. Use **Content → Blocks** to find a library block by description. The Hall Master spotlight, Leadership banner, address and social links appear in several places. Check the [placement checklist](REVIEW-CHECKLIST.md) before changing shared material.
@@ -99,10 +99,11 @@ Check the library for an existing section before creating one. A single placemen
 
 | Block type | Choose a view mode under Configure block | Examples |
 |---|---|---|
-| Text and links | Full for prose, Section heading for a label and optional link, Call to action for a welcome or recovery message | Hall Rules, Student Support, the five units heading, homepage welcome and 404 |
 | Feature and image | Full for text beside an image, Figure for a diagram with caption | About, Our Story, homepage story |
 | Page hero | Full | Inner page titles and optional banner images. The four Leadership subpages share one placement. |
-| Message spotlight | Full | Hall Master, Hall Council, Management, Offices and JCR President. Person, Leadership role and Portrait are optional. |
+| Message spotlight | Full | Hall Master, Hall Council, Management, Offices, JCR President, Hall Rules, Student Support, Residential Information, Forms and Downloads, Privacy and Accessibility. Enter the main text in **Message**. Person, Leadership role and Portrait are optional. |
+| Message spotlight | Section heading | FAQ heading and archive links. Use Heading, Intro and Link. |
+| Message spotlight | Call to action | Homepage welcome and 404. Use Heading, Message and Link. |
 
 Use the dedicated Homepage banner and Homepage announcements forms for their ordered items. The contact, enquiry, social and branding blocks have their own fields. Leave types labelled Legacy for historical records.
 
