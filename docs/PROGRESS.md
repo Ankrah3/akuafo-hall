@@ -356,3 +356,7 @@ Extended Council framing and regression coverage to Past Hall Masters. Verified 
 ## Hall Council Message spotlight
 
 Moved the introduction into Message spotlight block 100 and archived the previous block. Confirmed the same public text and 17 cards. Both editor roles reached the correct form with three Message paragraphs and optional name and role fields. Verified the full-width message at 360, 768 and 1280 pixels. All 61 text comparisons, 25 route checks and configuration status passed. Ready for review.
+
+## Management review 1
+
+Converted both Management introduction paragraphs to Message spotlight 101. Verified unchanged page text and clean export. Next, apply the Council directory design and test the editor workflow.

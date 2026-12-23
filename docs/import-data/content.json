@@ -2202,14 +2202,13 @@
           "placement": "hall_management_management_01"
         },
         {
-          "type": "rich_text",
+          "type": "message_spotlight",
           "fields": {
             "heading": "Management",
-            "copy": "<p>The Management of Akuafo Hall is responsible for the overall administration, development and effective operation of the Hall. Under the leadership of the Hall Master, the Management team oversees student welfare and discipline, financial and administrative affairs, residential services, facilities, academic support and the general well-being of the Hall community. The team works to ensure that the Hall operates in accordance with the policies and regulations of the University of Ghana while maintaining the values, traditions and identity of Akuafo Hall.</p><p>Through its various offices and structures, including the Hall Master, Senior Hall Tutor, Deputy Hall Tutor, Bursar, Hall Librarian, Chapel Warden, Senior Common Room and other administrative units, Management promotes effective governance and collaboration within the Hall. It also works closely with students, staff, alumni, the University administration and other stakeholders to improve facilities, support student development and create a safe, inclusive and conducive environment for academic, personal and social growth.</p>",
-            "subheading": 0
+            "message": "<p>The Management of Akuafo Hall is responsible for the overall administration, development and effective operation of the Hall. Under the leadership of the Hall Master, the Management team oversees student welfare and discipline, financial and administrative affairs, residential services, facilities, academic support and the general well-being of the Hall community. The team works to ensure that the Hall operates in accordance with the policies and regulations of the University of Ghana while maintaining the values, traditions and identity of Akuafo Hall.</p><p>Through its various offices and structures, including the Hall Master, Senior Hall Tutor, Deputy Hall Tutor, Bursar, Hall Librarian, Chapel Warden, Senior Common Room and other administrative units, Management promotes effective governance and collaboration within the Hall. It also works closely with students, staff, alumni, the University administration and other stakeholders to improve facilities, support student development and create a safe, inclusive and conducive environment for academic, personal and social growth.</p>"
           },
-          "key": "/management/management/rich_text/1",
-          "uuid": "842e9e21-5def-4ab5-9301-5c18dbf31e0a",
+          "key": "/management/management/message_spotlight/1",
+          "uuid": "1118e9de-77e8-4374-a173-2c3e5bc3cb5d",
           "region": "content",
           "placement": "hall_management_management_02"
         },

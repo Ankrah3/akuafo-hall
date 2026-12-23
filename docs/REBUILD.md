@@ -62,3 +62,5 @@ Fresh imports seed the Basic page after Media import. To upgrade the former bloc
 To verify Council editing, run `ddev exec 'HALL_COUNCIL=1 vendor/bin/drush scr ../scripts/check-past-masters.php'`. The roster test checks the prefilled Person form and both displays while rolling back its temporary editor, draft and published record.
 
 On an existing site upgrading the Hall Council introduction, run `ddev drush scr ../scripts/council-spotlight.php` before importing the updated placement. It migrates the current formatted text once and unpublishes the former block. Fresh sites use the normal content import.
+
+For the equivalent Management upgrade, run `ddev drush scr ../scripts/management-spotlight.php` before configuration import. The two spotlight upgrades use the same conversion code. Fresh installs use the normal import.

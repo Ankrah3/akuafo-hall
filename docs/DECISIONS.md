@@ -319,3 +319,7 @@ Use the same top-aligned 4:3 frame for Hall Council and Past Hall Masters, inclu
 ## Hall Council introduction
 
 Use the same Message spotlight type as the Hall Master welcome with a separate block instance. Allow an introduction without a named speaker. Empty name, role and portrait fields render no extra elements, and the message fills the available width when there is no portrait. Preserve the previous rich text block unpublished.
+
+## Management introduction
+
+Use the same Message spotlight type and migration as Hall Council, with separate content and an independent placement. Preserve the original rich text record unpublished and retain all paragraphs in Message.

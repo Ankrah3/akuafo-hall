@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies:
   content:
-    - 'block_content:rich_text:842e9e21-5def-4ab5-9301-5c18dbf31e0a'
+    - 'block_content:message_spotlight:1118e9de-77e8-4374-a173-2c3e5bc3cb5d'
   module:
     - block_content
     - system
@@ -14,9 +14,9 @@ theme: hall
 region: content
 weight: -29
 provider: null
-plugin: 'block_content:842e9e21-5def-4ab5-9301-5c18dbf31e0a'
+plugin: 'block_content:1118e9de-77e8-4374-a173-2c3e5bc3cb5d'
 settings:
-  id: 'block_content:842e9e21-5def-4ab5-9301-5c18dbf31e0a'
+  id: 'block_content:1118e9de-77e8-4374-a173-2c3e5bc3cb5d'
   label: Management
   label_display: '0'
   provider: block_content
