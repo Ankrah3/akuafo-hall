@@ -276,3 +276,7 @@ Fixed the News archive link, duplicate Contact forms and shared template output.
 ## Standard content types restored
 
 Restored Article and Basic page from the original configuration, bringing the site back to 13 node types. The block consolidation remains in place with 12 block types. Updated the upgrade script to leave node types alone. Verified both draft saves and own-edit access as Content editor with all test writes rolled back. Existing draft checks, cache rebuild, homepage request, config export and config status passed. Both types are ready under Content → Add content.
+
+## About menu hover
+
+Verified green hover underlines on Overview, Our Story, Facilities and Past Hall Masters in Chromium on /about. Cache rebuilt and configuration export clean. Ready for review.

@@ -239,3 +239,7 @@ Use the explicit /news URL for the News View's More link. The optional category 
 ## Retain Drupal Standard content types
 
 The owner wants the original Article and Basic page options available for future use. This supersedes their retirement in the reuse review. Restore their original fields, displays and editor permissions without reinstalling the Standard profile. Limit the section consolidation script to custom blocks. The shared Hall layouts and listing queries stay unchanged.
+
+## About menu hover
+
+Use the existing Hall green variable for the shared About tab underline so it matches the main navigation.

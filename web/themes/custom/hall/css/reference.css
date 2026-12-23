@@ -1242,7 +1242,7 @@ h3 {
   bottom: 1px;
   left: 50%;
   height: 3px;
-  background: var(--ug-blue);
+  background: var(--hall-green);
   content: "";
   transition: .2s ease;
 }
