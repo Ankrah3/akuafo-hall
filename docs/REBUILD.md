@@ -2,7 +2,7 @@
 
 Use a new, empty database for the installation command. The populated Akuafo Hall project only needs the import command when intentionally refreshing source data. Never run site installation against the populated database.
 
-The DDEV database is `db` and its Drupal tables use `akuafohall_`. The connection override lives in `web/sites/default/settings.php` after the generated DDEV include. Drupal queries use unprefixed logical names through the Database API. Raw SQL uses the physical names, for example `akuafohall_node`. When deploying a prefixed dump outside DDEV, set the same prefix on the target connection. An older unprefixed dump needs matching table names before Drupal can use it.
+The DDEV database is `db` and its Drupal tables use `akuafohall_`. The connection override lives in `web/sites/default/settings.php` after the generated DDEV include. Drupal queries use unprefixed logical names through the Database API. Raw SQL uses the physical names, for example `akuafohall_node`. Outside DDEV, supply the database connection details before the final prefix assignment. The same prefix applies automatically. An older unprefixed dump needs matching table names before Drupal can use it.
 
 From the project root, with DDEV running for this checkout, run the following on a fresh installation.
 

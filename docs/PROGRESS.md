@@ -312,3 +312,7 @@ Verified Hall green on all five tabs in Chromium at /management. Cache rebuilt, 
 ## MariaDB table prefix
 
 Renamed all 279 tables to use `akuafohall_`. Verified the backup before migration. Local recovery files are `.backups/before-akuafohall-prefix-20261223-111159.sql.gz` and `.backups/undo-akuafohall-prefix-20261223-111159.sql`. The inverse rename is specific to this table set and requires removing the corresponding prefix setting. Counts before and after matched for 96 nodes, 95 blocks, 38 media, 5 users, 846 config records and 72 aliases. Drupal bootstrapped, caches rebuilt, homepage and 20 directory cards loaded and configuration status was clean. Migration complete.
+
+## Database prefix across environments
+
+Moved the prefix assignment outside the DDEV include. Confirmed the prefix with the DDEV flag off in an isolated settings check. Local Drupal read 96 nodes and returned HTTP 200 on the homepage. Cache rebuilt and config export clean. No database migration needed.

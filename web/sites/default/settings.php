@@ -878,8 +878,6 @@ $settings['migrate_node_migrate_type_classic'] = FALSE;
 // Automatically generated include for settings managed by ddev.
 if (getenv('IS_DDEV_PROJECT') == 'true' && file_exists(__DIR__ . '/settings.ddev.php')) {
   include __DIR__ . '/settings.ddev.php';
-  // Keep the project prefix outside the generated DDEV settings.
-  $databases['default']['default']['prefix'] = 'akuafohall_';
 }
 
 /**
@@ -901,3 +899,6 @@ if (getenv('IS_DDEV_PROJECT') == 'true' && file_exists(__DIR__ . '/settings.ddev
 # }
 
 $settings['config_sync_directory'] = '../config/sync';
+
+// Use the same table names on the default connection in every environment.
+$databases['default']['default']['prefix'] = 'akuafohall_';

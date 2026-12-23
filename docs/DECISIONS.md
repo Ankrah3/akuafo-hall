@@ -275,3 +275,7 @@ Use Hall green for the shared hover and active underline on the five Leadership 
 ## MariaDB table prefix
 
 Use `akuafohall_` on the default DDEV connection. Keep this override in tracked settings.php immediately after DDEV loads its generated file so regeneration preserves the setting. Rename the existing tables together in one MariaDB RENAME TABLE statement after checking for collisions and validating a backup. Leave the database name and other connections unchanged.
+
+## Shared database prefix
+
+Apply akuafohall_ to the default connection after the DDEV conditional so the same prefixed dump works across environments. Deployment must provide its own connection details before that assignment.
