@@ -74,7 +74,8 @@ function hallFields(string $entity, string $bundle, string $spec): void {
       ];
       FieldConfig::create([
         'field_name' => $name, 'entity_type' => $entity, 'bundle' => $bundle,
-        'label' => ucfirst(str_replace('_', ' ', $key)), 'description' => $help[$key] ?? '',
+        'label' => $key === 'copy' ? 'Text' : ucfirst(str_replace('_', ' ', $key)),
+        'description' => $help[$key] ?? '',
         'required' => $required, 'settings' => $settings,
       ])->save();
     }

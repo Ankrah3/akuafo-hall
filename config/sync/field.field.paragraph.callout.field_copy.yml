@@ -11,7 +11,7 @@ id: paragraph.callout.field_copy
 field_name: field_copy
 entity_type: paragraph
 bundle: callout
-label: Copy
+label: Text
 description: ''
 required: false
 translatable: true

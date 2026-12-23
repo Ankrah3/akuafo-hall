@@ -24,7 +24,7 @@ Fields are logical names. `?` means optional, `[]` means multiple in editorial o
 
 | Type | Fields beyond common metadata | Purpose and displays |
 |---|---|---|
-| `homepage_slide` | Title for administration, photo, optional heading, formatted copy, link and integer weight | The homepage banner selects and orders these records. Weight controls the separate slide listing. |
+| `homepage_slide` | Title for administration, photo, optional heading, formatted Text, link and integer weight | The homepage banner selects and orders these records. Weight controls the separate slide listing. |
 | `person` | Title = display name or supplied role placeholder, portrait?, short bio?, bio? (formatted), appointments[] | Full linked profile, static card, linked card and welcome. Bio can be empty. |
 | `office` | Title = office name, card image?, banner?, summary, responsibilities (formatted), weight (integer) | Directory card and detail with Officers View. |
 | `facility` | Title, image, summary?, body? (formatted), facility type? (term), weight | Grid and detail. Use a short body as the summary fallback. All five facilities have descriptions. |

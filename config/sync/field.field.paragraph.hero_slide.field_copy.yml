@@ -11,7 +11,7 @@ id: paragraph.hero_slide.field_copy
 field_name: field_copy
 entity_type: paragraph
 bundle: hero_slide
-label: Copy
+label: Text
 description: ''
 required: false
 translatable: true

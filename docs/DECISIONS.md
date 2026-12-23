@@ -255,3 +255,7 @@ Use Image left only to order the Profile columns. Previously it selected the hid
 ## Mobile Overview order
 
 At 720 pixels and below, place the image above the Profile heading and text for either Image left setting. Wider screens retain the editor’s choice of column.
+
+## Text field labels
+
+Use **Text** wherever the formatted field was labeled **Copy**, including Facilities, other content types and paragraphs. Keep the machine name `field_copy` so existing data, imports, Views and templates continue to work.

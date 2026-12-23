@@ -11,7 +11,7 @@ id: paragraph.feature_split.field_copy
 field_name: field_copy
 entity_type: paragraph
 bundle: feature_split
-label: Copy
+label: Text
 description: ''
 required: false
 translatable: true

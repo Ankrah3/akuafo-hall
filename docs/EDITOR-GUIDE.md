@@ -8,11 +8,11 @@ Sign in as a Content editor and open **Content → Add content**. Use the releva
 
 | Choose | Fill in | Where it appears |
 |---|---|---|
-| News | Publication date, copy, photo and optional summary, category and gallery. Mark Featured for priority. | Latest News and /news |
-| Event | Start in Accra time, optional end, venue, copy, photo and registration link | /events and the homepage Events section for the three latest start dates |
-| Newsletter | Issue date, series, summary, copy, optional cover and a PDF from Document Media | /newsletters and up to three latest homepage issues |
-| Announcement | Publication date, copy and optional image. Set optional display start and expiry. Select homepage notices in the block. | /announcements, related notices and the home carousel within the display window |
-| Facility | Photo, short description, optional copy and weight | The first four appear on home. All appear under About and /facilities. |
+| News | Publication date, **Text**, photo and optional summary, category and gallery. Mark Featured for priority. | Latest News and /news |
+| Event | Start in Accra time, optional end, venue, **Text**, photo and registration link | /events and the homepage Events section for the three latest start dates |
+| Newsletter | Issue date, series, summary, **Text**, optional cover and a PDF from Document Media | /newsletters and up to three latest homepage issues |
+| Announcement | Publication date, **Text** and optional image. Set optional display start and expiry. Select homepage notices in the block. | /announcements, related notices and the home carousel within the display window |
+| Facility | Photo, short description, optional **Text** and weight | The first four appear on home. All appear under About and /facilities. |
 | FAQ | Use the question as the title. Enter an answer, choose Common questions and set the order. | /faqs |
 | Download | Choose a Document, add a description, optional category, updated date and weight. | /forms-downloads once published |
 | Office | Title, directory photo, summary, banner, responsibilities and weight | /management/offices and a detail page |

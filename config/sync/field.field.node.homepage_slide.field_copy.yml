@@ -11,7 +11,7 @@ id: node.homepage_slide.field_copy
 field_name: field_copy
 entity_type: node
 bundle: homepage_slide
-label: Copy
+label: Text
 description: ''
 required: false
 translatable: true

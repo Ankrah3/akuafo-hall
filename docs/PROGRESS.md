@@ -292,3 +292,7 @@ Restored visibility with Image left checked. Verified the saved page and simulat
 ## Mobile Overview image first
 
 Verified image-first stacking at 360, 390 and 720 pixels and left/right positioning at 721, 768 and 1280 pixels in Chromium. Added a mobile order regression check. Configuration export clean. Ready for review on /about.
+
+## Site-wide Text labels
+
+Renamed 12 Copy labels. Verified all 14 field_copy instances now use Text, including the rendered Facility form widget. No Copy field labels remain. Export and config status clean. Ready for editorial review.

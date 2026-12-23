@@ -11,7 +11,7 @@ id: paragraph.rich_text.field_copy
 field_name: field_copy
 entity_type: paragraph
 bundle: rich_text
-label: Copy
+label: Text
 description: ''
 required: true
 translatable: true
