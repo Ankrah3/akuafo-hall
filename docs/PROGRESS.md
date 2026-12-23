@@ -304,3 +304,7 @@ Converted hall_people.page_3 and hall_people.past to Views fields on the shared 
 ## Past Hall Masters cards
 
 Removed the page add button. Verified 20 cards with 19 initials and one current portrait, matching all original links, names and dates. Checked 360, 768 and 1280 px, both signed-in roles and public access. Both roles retain pencil links. All 61 text comparisons passed and configuration is clean. Ready for review.
+
+## Management navigation underline
+
+Verified Hall green on all five tabs in Chromium at /management. Cache rebuilt, configuration exported and clean. Ready for review.

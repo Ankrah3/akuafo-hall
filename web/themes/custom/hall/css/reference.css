@@ -1825,7 +1825,7 @@ h3 {
   bottom: 14px;
   left: 50%;
   height: 2px;
-  background: var(--ug-blue);
+  background: var(--hall-green);
   content: "";
   transition: .2s ease;
 }

@@ -267,3 +267,7 @@ Keep Person as the content type so a Council member or manager can also have a p
 ## Past Hall Masters directory cards
 
 Remove the add action from the directory for every role. Keep the prefilled Person URL in the editor guide and retain card pencils. Display initials for missing photos and the imported generic avatar, preserving the Media records. Use the selected portrait for any real photo. Keep names, tenure and links in the same Views fields on both displays.
+
+## Management navigation underline
+
+Use Hall green for the shared hover and active underline on the five Leadership tabs. Preserve the existing label colors and animation.
