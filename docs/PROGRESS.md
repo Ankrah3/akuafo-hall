@@ -332,3 +332,7 @@ Migrated both welcome blocks to manual Person and Leadership role fields with se
 ## Organogram Basic page
 
 Moved the ten content sections into the Body of Basic page 200 at /management/organogram. Preserved the shared banner and navigation and archived the original blocks. Repeat import reused page 200. Both editor roles reached the page edit form with one image, five unit headings and seven list items. Verified the diagram and active tab at 360, 768 and 1280 pixels. All 61 text comparisons, 25 route checks and config status passed. Ready for review.
+
+## Council review 1
+
+Removed the shared heading line and redundant per-section rules. Council page loaded with 17 existing members, cache rebuilt and configuration clean. Next, Council Views fields and cards.

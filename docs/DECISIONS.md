@@ -295,3 +295,7 @@ Person and Leadership role are required single-line text fields on Message spotl
 ## Organogram as a Basic page
 
 The owner requested one Basic page for the entire Organogram. Its ten former content placements are retired. Preserve the original block records unpublished on the existing site. Reuse the chart file in the Basic HTML editor so page text, diagram and lists can be edited together. Retain the shared section banner and navigation. A UUID-scoped edit permission maintains Content editor access without granting edit rights to all Basic pages.
+
+## Section titles
+
+Remove the shared decorative gold line and the old event card side stripe from the Hall theme. Keep navigation underlines and other brand details.

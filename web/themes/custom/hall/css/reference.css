@@ -677,14 +677,6 @@ h3 {
   justify-content: space-between;
   gap: 20px;
 }
-.section-heading h2:after {
-  display: inline-block;
-  width: 46px;
-  height: 2px;
-  margin: 0 0 8px 18px;
-  background: var(--gold);
-  content: "";
-}
 .section-heading>a {
   padding-bottom: 5px;
 }
@@ -692,9 +684,6 @@ h3 {
   display: grid;
   grid-template-columns: minmax(0,1.45fr) minmax(300px,.85fr);
   gap: clamp(45px,7vw,90px);
-}
-.news-section .section-heading h2:after {
-  display: none;
 }
 .news-section .meta,.news-section .featured-news>p:not(.meta) {
   color: #000;
@@ -768,9 +757,6 @@ h3 {
 .events-section .section-heading h2 {
   font-size: clamp(2.25rem,4vw,3.2rem);
 }
-.events-section .section-heading h2:after {
-  display: none;
-}
 .event-list article {
   padding: 4px 0 24px;
   border-bottom: 1px solid #ccd5d1;
@@ -795,7 +781,6 @@ h3 {
   min-height: 112px;
   grid-template-columns: 92px 1fr;
   align-items: stretch;
-  border-left: 5px solid var(--gold);
   background: var(--white);
   box-shadow: var(--shadow);
 }
@@ -854,9 +839,6 @@ h3 {
   grid-template-columns: repeat(12,1fr);
   grid-auto-rows: 145px;
   gap: 18px;
-}
-.facilities .section-heading h2:after {
-  display: none;
 }
 .facility-card {
   position: relative;
@@ -968,9 +950,6 @@ h3 {
   grid-template-columns: repeat(4,1fr);
   grid-template-rows: repeat(2,1fr);
   gap: 12px;
-}
-.gallery .section-heading h2:after {
-  display: none;
 }
 .gallery-item {
   overflow: hidden;
@@ -2798,9 +2777,6 @@ h3 {
   .brand {
     font-size: .88rem;
   }
-  .section-heading h2:after {
-    display: none;
-  }
   .section-heading>a {
     font-size: .73rem;
   }
@@ -3081,9 +3057,6 @@ h3 {
 .jcr-president-section .section-heading,.jcr-executives-section .section-heading {
   margin-bottom: 38px;
 }
-.jcr-page .section-heading h2:after {
-  display: none;
-}
 .jcr-president {
   display: grid;
   grid-template-columns: minmax(260px,390px) minmax(0,1fr);
@@ -3150,9 +3123,6 @@ h3 {
   min-height: 680px;
   padding-block: clamp(90px,9vw,130px);
   background: #fff;
-}
-.home-hall-master .section-heading h2:after {
-  display: none;
 }
 .home-hall-master__grid {
   display: grid;
