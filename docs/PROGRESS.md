@@ -324,3 +324,7 @@ Removed the line beside Welcome from the Hall Master on /management. Verified at
 ## Management tab text
 
 Verified green hover text and underlines on all five links and green active text in Chromium. Cache rebuilt and configuration clean. Ready for review.
+
+## Message spotlight text inputs
+
+Migrated both welcome blocks to manual Person and Leadership role fields with separate Media portraits. Verified typing without lookups as administrator and content editor on both forms. Checked home, Management and JCR output. The migration preserved the Hall Master link in revision 127. A later editor revision 129 cleared it and was left intact. Cache rebuilt and config export clean. Ready for review.

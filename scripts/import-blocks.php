@@ -16,7 +16,7 @@ function importHallBlocks(array $pages, array $refs, bool $missingOnly = FALSE):
       if ($block && ($block->bundle() !== $type || $block->field_source_key->value !== $spec['key'])) {
         throw new RuntimeException("Unexpected block on $path");
       }
-      if ($block && ($missingOnly || $type === 'homepage_announcements')) {
+      if ($block && ($missingOnly || in_array($type, ['homepage_announcements', 'message_spotlight'], TRUE))) {
         continue;
       }
       $block ??= BlockContent::create(['type' => $type, 'uuid' => $spec['uuid'], 'field_source_key' => $spec['key'], 'reusable' => TRUE]);

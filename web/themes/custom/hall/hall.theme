@@ -155,7 +155,10 @@ function hall_section_variables(&$variables, $p, $parent) {
     $slides = $variables['content'][$field] ?? [];
     $variables['slide_count'] = count(Drupal\Core\Render\Element::children($slides));
   }
-  if ($p->hasField('field_image')) {
+  if ($type === 'message_spotlight') {
+    $variables['image'] = hall_media($p->field_image->entity, 'portrait', $p->field_person_name->value);
+  }
+  elseif ($p->hasField('field_image')) {
     $style = $type === 'page_hero' ? 'hero' : 'gallery';
     $variables['image'] = hall_media($p->field_image->entity, $style);
   }
@@ -168,10 +171,6 @@ function hall_section_variables(&$variables, $p, $parent) {
   }
   if ($type === 'page_hero') {
     $variables['heading'] = $p->field_heading->value ?: $parent?->label();
-  }
-  if ($type === 'message_spotlight' && ($person = $p->field_person->entity) && $person->access('view')) {
-    $variables['c'] = hall_card($person, $p->field_group->target_id);
-
   }
 }
 
@@ -240,9 +239,6 @@ function hall_preprocess_views_view_unformatted(&$variables) {
  */
 function hall_block_content_view_alter(&$build, $entity, $display) {
   $build['#cache']['contexts'][] = 'route';
-  if ($entity->bundle() === 'message_spotlight' && ($person = $entity->field_person->entity)) {
-    CacheableMetadata::createFromRenderArray($build)->addCacheableDependency($person)->applyTo($build);
-  }
 }
 
 /** Keep administrative menus on Drupal's standard templates. */

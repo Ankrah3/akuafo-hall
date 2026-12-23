@@ -1742,13 +1742,14 @@
           "type": "message_spotlight",
           "fields": {
             "heading": "Welcome from the Hall Master",
-            "person": "node:63",
             "message": "<p>Welcome to Akuafo Hall, a distinguished residential community of the University of Ghana. Our Hall is founded on scholarship, discipline, service and a strong sense of belonging.</p><p>I invite every resident to participate fully in Hall life, support one another and contribute to the proud legacy that generations of Farmers have built.</p>",
-            "group": "term:Akuafo Hall Management",
             "link": {
               "uri": "internal:/management",
               "title": "View full message"
-            }
+            },
+            "person_name": "Dr. George Kodie Frimpong",
+            "leadership_role": "Hall Master",
+            "image": "media:69a36aadfc9fda07b43e86316461cee0b0ec122c86bde25a208d95f82b033222"
           },
           "key": "shared/hall-master",
           "uuid": "632524f4-be6b-4852-9331-756281e3491f",
@@ -2163,13 +2164,14 @@
           "type": "message_spotlight",
           "fields": {
             "heading": "Welcome from the Hall Master",
-            "person": "node:63",
             "message": "<p>Welcome to Akuafo Hall, a distinguished residential community of the University of Ghana. Our Hall is founded on scholarship, discipline, service and a strong sense of belonging.</p><p>I invite every resident to participate fully in Hall life, support one another and contribute to the proud legacy that generations of Farmers have built.</p>",
-            "group": "term:Akuafo Hall Management",
             "link": {
               "uri": "internal:/management",
               "title": "View full message"
-            }
+            },
+            "person_name": "Dr. George Kodie Frimpong",
+            "leadership_role": "Hall Master",
+            "image": "media:69a36aadfc9fda07b43e86316461cee0b0ec122c86bde25a208d95f82b033222"
           },
           "reuse": true,
           "key": "shared/hall-master",
@@ -2472,10 +2474,11 @@
           "type": "message_spotlight",
           "fields": {
             "heading": "Welcome from the JCR President",
-            "person": "node:99",
             "message": "<p>Welcome to Akuafo Hall, a community built on scholarship, service and friendship. The JCR is committed to representing every resident, supporting student welfare and creating meaningful opportunities for participation and growth.</p><p>As you make Akuafo Hall your home, I encourage you to become involved, uphold our shared values and contribute to the proud legacy of the Hall.</p>",
-            "group": "term:JCR Executives",
-            "link": null
+            "link": null,
+            "person_name": "JCR President",
+            "leadership_role": "JCR President",
+            "image": "media:8a6cf562d6055c453a5ff7bb65e56143f5e570395c0f5d7e8a6418346bd0484c"
           },
           "key": "/jcr/message_spotlight/1",
           "uuid": "4a99690c-6901-4e4c-923f-08758ffc7de8",

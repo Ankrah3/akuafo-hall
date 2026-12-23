@@ -6,10 +6,13 @@ dependencies:
     - block_content.type.message_spotlight
     - field.field.block_content.message_spotlight.field_group
     - field.field.block_content.message_spotlight.field_heading
+    - field.field.block_content.message_spotlight.field_image
+    - field.field.block_content.message_spotlight.field_leadership_role
     - field.field.block_content.message_spotlight.field_link
     - field.field.block_content.message_spotlight.field_message
     - field.field.block_content.message_spotlight.field_needs_review
     - field.field.block_content.message_spotlight.field_person
+    - field.field.block_content.message_spotlight.field_person_name
     - field.field.block_content.message_spotlight.field_source_key
   module:
     - link
@@ -19,12 +22,6 @@ targetEntityType: block_content
 bundle: message_spotlight
 mode: default
 content:
-  field_group:
-    type: options_select
-    weight: 4
-    region: content
-    settings: {  }
-    third_party_settings: {  }
   field_heading:
     type: string_textfield
     weight: 2
@@ -33,9 +30,21 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
+  field_image:
+    type: media_library_widget
+    weight: 5
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_leadership_role:
+    type: string_textfield
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   field_link:
     type: link_default
-    weight: 6
+    weight: 7
     region: content
     settings:
       placeholder_url: ''
@@ -43,7 +52,7 @@ content:
     third_party_settings: {  }
   field_message:
     type: text_textarea
-    weight: 5
+    weight: 6
     region: content
     settings:
       rows: 10
@@ -51,20 +60,16 @@ content:
     third_party_settings: {  }
   field_needs_review:
     type: boolean_checkbox
-    weight: 7
+    weight: 8
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
-  field_person:
-    type: entity_reference_autocomplete
+  field_person_name:
+    type: string_textfield
     weight: 3
     region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+    settings: {  }
     third_party_settings: {  }
   info:
     type: string_textfield
@@ -75,4 +80,6 @@ content:
       placeholder: ''
     third_party_settings: {  }
 hidden:
+  field_group: true
+  field_person: true
   field_source_key: true

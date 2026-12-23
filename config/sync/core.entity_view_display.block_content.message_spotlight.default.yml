@@ -6,10 +6,13 @@ dependencies:
     - block_content.type.message_spotlight
     - field.field.block_content.message_spotlight.field_group
     - field.field.block_content.message_spotlight.field_heading
+    - field.field.block_content.message_spotlight.field_image
+    - field.field.block_content.message_spotlight.field_leadership_role
     - field.field.block_content.message_spotlight.field_link
     - field.field.block_content.message_spotlight.field_message
     - field.field.block_content.message_spotlight.field_needs_review
     - field.field.block_content.message_spotlight.field_person
+    - field.field.block_content.message_spotlight.field_person_name
     - field.field.block_content.message_spotlight.field_source_key
   module:
     - link
@@ -19,14 +22,6 @@ targetEntityType: block_content
 bundle: message_spotlight
 mode: default
 content:
-  field_group:
-    type: entity_reference_label
-    label: hidden
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 2
-    region: content
   field_heading:
     type: string
     label: hidden
@@ -34,6 +29,22 @@ content:
       link_to_entity: false
     third_party_settings: {  }
     weight: 0
+    region: content
+  field_image:
+    type: media_thumbnail
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: hall_portrait
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_leadership_role:
+    type: string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
     region: content
   field_link:
     type: link
@@ -54,14 +65,15 @@ content:
     third_party_settings: {  }
     weight: 4
     region: content
-  field_person:
-    type: entity_reference_label
+  field_person_name:
+    type: string
     label: hidden
-    settings:
-      link: true
+    settings: {  }
     third_party_settings: {  }
-    weight: 1
+    weight: 3
     region: content
 hidden:
+  field_group: true
   field_needs_review: true
+  field_person: true
   field_source_key: true

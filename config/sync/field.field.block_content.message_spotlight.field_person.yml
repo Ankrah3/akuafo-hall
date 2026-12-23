@@ -10,9 +10,9 @@ id: block_content.message_spotlight.field_person
 field_name: field_person
 entity_type: block_content
 bundle: message_spotlight
-label: Person
+label: 'Previous person reference'
 description: ''
-required: true
+required: false
 translatable: true
 default_value: {  }
 default_value_callback: ''

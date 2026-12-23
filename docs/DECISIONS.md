@@ -287,3 +287,7 @@ Hide the decorative line on the Overview welcome heading using the same rule as 
 ## Management tab text
 
 Match the Management tab text to the green underline on hover and on the active tab. Keep the default text color for inactive tabs.
+
+## Manual spotlight names and roles
+
+Person and Leadership role are required single-line text fields on Message spotlight. Keep the portrait as an independent Image Media selection so no directory search is required. Copy the current public name, role and portrait into each block once. Preserve prior revisions by hiding the former optional references. The Hall Master block continues to be shared. JCR uses a separate instance. Directory appointments are unchanged.

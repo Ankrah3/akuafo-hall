@@ -43,7 +43,7 @@ Search Content for the name before creating a Person. Enter the portrait and bio
 - Choose **Past Hall Masters** and enter the printed tenure plus numeric start and end years. Preserve single-year terms.
 - Use **Hall Council Members** for Council cards. A Council role can coexist with a management appointment.
 - On the homepage, hover over the announcements below the Hall Master and choose the pencil → **Edit**. You can also open **Content → Blocks → Homepage announcements**. Choose **Edit** beside a notice, update it, then **Save** the block. Changes to a notice also appear on its detail page. Drag to reorder, add existing notices or create new ones. Removing a row keeps the notice in the archive. The interval is in milliseconds. Only published notices within their display dates appear. The Pin checkbox belongs to the old View.
-- Hover over **Welcome from the Hall Master** on the homepage or Management page and select the pencil → **Edit**. Edit **Message** and save the block. Both pages use the same text. The Person and Group fields determine the portrait, name and role.
+- Hover over **Welcome from the Hall Master** on the homepage or Management page and select the pencil → **Edit**. Edit **Message** and save the block. Both pages use the same text. Type the name in **Person** and the title in **Leadership role**. Both are plain text. Select **Portrait** separately from the Media Library. These edits do not change directory profiles.
 - The JCR President has a separate welcome block with its own **Message**. The older Welcome field on the appointment still identifies the JCR president for the roster filter.
 
 ## Edit a page in place
@@ -65,7 +65,7 @@ Check the library for an existing section before creating one. A single placemen
 | Text and links | Full for prose, Section heading for a label and optional link, Call to action for a welcome or recovery message | Hall Rules, Student Support, the five units heading, homepage welcome and 404 |
 | Feature and image | Full for text beside an image, Figure for a diagram with caption | About, Our Story, homepage story, Organogram |
 | Page hero | Full | Inner page titles and optional banner images. The four Leadership subpages share one placement. |
-| Message spotlight | Full | Hall Master and JCR President. Choose a Person and group for the portrait and role. |
+| Message spotlight | Full | Hall Master and JCR President. Type Person and Leadership role, then choose the Portrait. |
 
 Use the dedicated Homepage banner and Homepage announcements forms for their ordered items. The contact, enquiry, social and branding blocks have their own fields. Leave types labelled Legacy for historical records.
 

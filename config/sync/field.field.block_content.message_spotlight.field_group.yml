@@ -10,9 +10,9 @@ id: block_content.message_spotlight.field_group
 field_name: field_group
 entity_type: block_content
 bundle: message_spotlight
-label: Group
+label: 'Previous group reference'
 description: ''
-required: true
+required: false
 translatable: true
 default_value: {  }
 default_value_callback: ''

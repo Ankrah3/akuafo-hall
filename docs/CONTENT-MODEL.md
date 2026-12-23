@@ -54,7 +54,7 @@ All page blocks have an editor-facing description, an importer key and a review 
 | `page_hero` | Heading override?, intro?, banner image?, link? | Default to page title. Text-only variant for archives and resources. |
 | Feature and image (`feature_split`) | Heading, Text, image, image side, badge, caption, link | Full for About, Our Story and the homepage story. Profile includes the Motto heading, Latin phrase and explanation in the same Text field. Figure for the organogram. |
 | Text and links (`rich_text`) | Heading, subheading toggle, intro, formatted Text, link | Full for prose, Section heading for standalone headings and archive links, Call to action for the homepage welcome and 404. |
-| `message_spotlight` | Heading, person reference, group selector, formatted Message, link? | The block owns the message. The matching appointment supplies the role and portrait override. Home links to Leadership, which displays the same message. JCR uses its president. |
+| `message_spotlight` | Heading, Person (plain text), Leadership role (plain text), Portrait (Image Media), formatted Message, link? | The block owns the name, role, portrait and message. The former references are hidden and optional for revision compatibility. Home and Leadership share the same message with an optional homepage link. JCR uses its president. |
 
 Use About navigation before the banner and Leadership navigation after it through menu block placement. Office and current management detail pages have back links instead. Historical profiles retain About navigation. Reuse the same heading and card rendering for matching displays. No separate timeline, statistics, manual card lists or FAQ accordion is needed for the observed layouts.
 
