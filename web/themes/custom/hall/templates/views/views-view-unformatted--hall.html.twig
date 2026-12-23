@@ -13,7 +13,7 @@
   news_latest:'news-layout', newsletters_latest:'home-newsletters__grid', newsletters_all:'newsletter-library-list',
   events_upcoming:'events-layout', announcements_home:'announcement-carousel__slides',
   facilities_all:'about-facility-grid', facilities_home:'facilities-grid', offices_all:'office-feature-list',
-  people_past:'masters-grid', people_management:'people-grid', people_council:'council-grid',
+  people_management:'people-grid',
   people_staff:'people-grid', people_jcr:'people-grid jcr-executives', faqs_all:'faq-items', downloads_all:'download-items'
 } %}
 <div class="{{ grids[display]|default(mode == 'related' ? 'related-news__grid' : (mode == 'combined' ? 'content-card-grid' : 'news-archive-grid')) }}">

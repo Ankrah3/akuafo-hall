@@ -22,7 +22,7 @@ for page in pages:
     actual = capture.read_text()
     if path in ('/about/past-hall-masters', '/management/hall-council'):
         # Decorative initials replace the shared portrait placeholder.
-        actual = re.sub(r'<div class="(?:master-card__portrait|council-portrait)" aria-hidden="true">.*?</div>', '', actual, flags=re.S)
+        actual = re.sub(r'<div class="hall-feed-card__series hall-feed-card__initials">.*?</div>', '', actual, flags=re.S)
     if path == '/about':
         # The mirror hides the unfinished logo section with CSS. Drupal disables its placement.
         expected = re.sub(r'<section class="about-overview-section about-logo-section">.*?</section>', '', expected, flags=re.S)

@@ -28,7 +28,7 @@ img { height: auto; }
 .announcement-carousel { background-color: var(--hall-green); }
 .announcement-carousel .views-element-container,
 .announcement-carousel .view-content { position: static; }
-.about-facility-grid.container, .masters-grid.container { width: 100%; }
+.about-facility-grid.container { width: 100%; }
 .faq-items h3 { margin-top: 30px; }
 .news-archive-section .hall-list { width: 100%; }
 .section-hero--compact p { max-width: 64ch; }
@@ -91,9 +91,10 @@ html { scroll-padding-top: var(--drupal-displace-offset-top, 0px); }
 .story-page .hall-block:has(.story-hero) + .hall-block .story-chapter {
   margin-top: clamp(40px,8vw,110px);
 }
-.hall-block--views-block .view-hall-people,
+.view-hall-people.container { padding-block: 40px; }
+.hall-block--views-block .view-hall-people:not(.container),
 .hall-block--views-block .view-display-id-combined,
-.hall-block--system-main-block :is(.view-hall-facilities, .view-hall-people, .view-hall-offices, .view-hall-faqs, .view-hall-downloads) {
+.hall-block--system-main-block :is(.view-hall-facilities, .view-hall-people:not(.container), .view-hall-offices, .view-hall-faqs, .view-hall-downloads) {
   width: min(90%, 1280px);
   margin-inline: auto;
   padding-block: 40px;

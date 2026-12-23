@@ -1,0 +1,22 @@
+{{ title_prefix }}{{ title_suffix }}
+{% set name = fields.field_display_name.content ?? fields.title.content %}
+{% set years = [fields.field_start_year.content, fields.field_end_year.content]|filter(year => year)|join('–') %}
+{% set linked = fields.field_profile_link.content|default('')|striptags|trim == '1' %}
+<div class="hall-feed-card__photo" aria-hidden="true">
+  {% if initials %}
+    <div class="hall-feed-card__series hall-feed-card__initials">{{ initials }}</div>
+  {% else %}
+    {{ fields.field_image.content ?? fields.field_photo.content }}
+  {% endif %}
+</div>
+<div class="hall-feed-card__body">
+  <div class="hall-feed-card__date">{{ fields.field_role.content ?? fields.field_tenure.content ?? years }}</div>
+  {% if fields.field_role %}
+    <h3>{{ name }}</h3>
+  {% elseif linked %}
+    <h2><a href="{{ path('entity.node.canonical', {node: row._entity.id}) }}">{{ name }}</a></h2>
+    <span class="text-link">{{ 'View profile'|t }}</span>
+  {% else %}
+    <h2>{{ name }}</h2>
+  {% endif %}
+</div>

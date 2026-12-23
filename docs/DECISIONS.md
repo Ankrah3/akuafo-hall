@@ -303,3 +303,7 @@ Remove the shared decorative gold line and the old event card side stripe from t
 ## Hall Council member directory
 
 Keep Person as the content type and use a Hall Council Members appointment for each position. The Hall people page and block both use Views fields. The Council heading now comes from the display title and the previous standalone heading placement is disabled. Reuse the portrait and display name overrides and initials fallback from Past Hall Masters. The Council form shortcut preselects the group, leaving Role for the editor to type. Keep the public directory free of add buttons.
+
+## Shared Events card layout for people
+
+Hall Council and Past Hall Masters now use the same card wrapper, responsive grid and typography as Events. The people fields template puts the role or tenure above the name. Keep full-width photographs with a higher crop for faces, and initials for missing portraits. Maintain the Past Hall Masters profile links and the contextual edit controls for both directories.

@@ -29,25 +29,25 @@
   font-weight: 700;
 }
 .hall-feed-card__venue { margin-top: 6px; color: var(--muted); }
-.hall-feed-card h3 {
+.hall-feed-card :is(h2, h3) {
   margin: 12px 0;
   color: var(--ug-blue-dark);
   font-size: clamp(1.3rem, 2vw, 1.65rem);
   line-height: 1.24;
 }
-.hall-feed-card h3 a::after {
+.hall-feed-card :is(h2, h3) a::after {
   content: "";
   position: absolute;
   inset: 0;
 }
-.hall-feed-card h3 a:hover { color: var(--hall-green); }
+.hall-feed-card :is(h2, h3) a:hover { color: var(--hall-green); }
 .hall-feed-card p { margin: 0; line-height: 1.6; }
 
 /* Reserve all three desktop columns even when only one or two items are published. */
 @media (min-width: 1024px) {
   .hall-feed { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .hall-feed-card__body { padding: 22px; }
-  .hall-feed-card h3 { font-size: 1.35rem; }
+  .hall-feed-card :is(h2, h3) { font-size: 1.35rem; }
 }
 
 .hall-feed-card__series {
@@ -72,7 +72,7 @@
   gap: clamp(16px, 1.75vw, 24px);
 }
 .view-hall-facilities .hall-feed-card__photo img { aspect-ratio: 4 / 3; }
-.view-hall-facilities .hall-feed-card h3 {
+.view-hall-facilities .hall-feed-card :is(h2, h3) {
   margin: 0;
   color: var(--hall-green);
 }
@@ -83,3 +83,18 @@
 @media (min-width: 1100px) {
   .view-hall-facilities .hall-feed { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
+
+.view-hall-people .hall-feed-card__photo img { object-position: center 12%; }
+.hall-feed-card__initials {
+  background: #e9f3ed;
+  color: var(--hall-green);
+  font: 600 clamp(2.5rem, 5vw, 4rem)/1 Georgia, serif;
+}
+.view-hall-people .hall-feed-card,
+.view-hall-people .hall-feed-card__body {
+  display: flex;
+  flex-direction: column;
+}
+.view-hall-people .hall-feed-card__body { flex: 1; overflow-wrap: anywhere; }
+.view-hall-people .hall-feed-card h2 { flex: 1; }
+.view-hall-people .hall-feed-card .text-link { color: var(--hall-green); }

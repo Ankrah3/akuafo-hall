@@ -183,6 +183,9 @@ function hall_section_variables(&$variables, $p, $parent) {
 
 function hall_preprocess_views_view(&$variables) {
   $view = $variables['view'];
+  if ($view->id() === 'hall_people' && hall_uses_feed_cards($view)) {
+    $variables['attributes']['class'][] = 'container';
+  }
   $council = $view->id() === 'hall_people' && hall_layout_mode($view, $view->current_display) === 'council';
   if ($council || (str_starts_with($view->id(), 'hall_') && in_array($view->current_display, ['block_1', 'combined'], TRUE))) {
     $variables['section_title'] = $view->getTitle();
@@ -218,16 +221,10 @@ function hall_preprocess_views_view_unformatted(&$variables) {
   $variables['display'] = substr($view->id(), 5) . '_' . $mode;
   $variables['mode'] = $mode;
   if (hall_uses_feed_cards($view)) {
-    $card_class = match ($variables['display']) {
-      'people_past' => 'hall-master-row',
-      'people_council' => 'hall-council-card',
-      default => 'hall-feed-card',
-    };
-    $variables['feed'] = $card_class === 'hall-feed-card';
+    $variables['feed'] = TRUE;
     foreach ($view->result as $i => $row) {
       $variables['rows'][$i]['content'] = [
         '#theme' => 'hall_feed_card',
-        '#card_class' => $card_class,
         '#contextual_links' => ['node' => ['route_parameters' => ['node' => $row->_entity->id()]]],
         'content' => $variables['rows'][$i]['content'],
       ];
@@ -271,11 +268,8 @@ function hall_theme_suggestions_node_alter(&$suggestions, $variables) {
 function hall_theme_suggestions_views_view_fields_alter(&$suggestions, $variables) {
   $view = $variables['view'];
   if (hall_uses_feed_cards($view)) {
-    $suggestions[] = match ($view->id() . ':' . hall_layout_mode($view, $view->current_display)) {
-      'hall_people:past' => 'views_view_fields__hall_masters',
-      'hall_people:council' => 'views_view_fields__hall_council',
-      default => 'views_view_fields__hall_feed',
-    };
+    $suggestions[] = $view->id() === 'hall_people'
+      ? 'views_view_fields__hall_people' : 'views_view_fields__hall_feed';
   }
 }
 

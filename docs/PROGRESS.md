@@ -340,3 +340,7 @@ Removed the shared heading line and redundant per-section rules. Council page lo
 ## Council review 2
 
 Converted the Council page and block to Views fields with the heading in the View. Verified all 17 original names, roles and order, 10 portraits and 7 initials. Confirmed desktop, tablet and phone layouts. Both roles saw 17 pencils and a preselected group with an editable role. Draft and published roster checks passed for both Council and Past Hall Masters. All 61 text comparisons passed and config is clean. Ready for review.
+
+## Council and Past Hall Masters Events cards
+
+Replaced both custom card layouts with the shared Events grid, full-width photos, green role or tenure, and name. Verified matching card widths at 360, 768 and 1280 pixels. All 37 members and 20 profile links remain. Both roles had all 37 pencil controls. All 61 text comparisons passed, configuration clean. Ready for review.

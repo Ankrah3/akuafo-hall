@@ -1,7 +1,0 @@
-{{ attach_library('hall/council') }}
-{{ title_prefix }}{{ title_suffix }}
-<div class="council-portrait" aria-hidden="true">
-  {% if initials %}{{ initials }}{% else %}{{ fields.field_image.content ?? fields.field_photo.content }}{% endif %}
-</div>
-<p>{{ fields.field_role.content }}</p>
-<h3>{{ fields.field_display_name.content ?? fields.title.content }}</h3>

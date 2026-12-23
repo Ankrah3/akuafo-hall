@@ -15,11 +15,3 @@ feed:
   css:
     component:
       css/feed.css: {}
-masters:
-  css:
-    theme:
-      css/masters.css: {}
-council:
-  css:
-    theme:
-      css/council.css: {}
